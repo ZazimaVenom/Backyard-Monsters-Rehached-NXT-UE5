@@ -29,6 +29,8 @@ Each upgrade chain has distinct artwork at each level. Related buildings can sti
 
 <img width="3840" height="2160" alt="3" src="https://github.com/user-attachments/assets/1606a117-f276-4a82-a824-13fa4be906fb" />
 
-<img width="2100" height="1155" alt="Rehatched-Inferno-Map-0 5 2" src="https://github.com/user-attachments/assets/cda73613-897e-4f35-836f-a60118ce0a09" />
+<img width="3840" height="2160" alt="Rehatched-Inferno-Preview" src="https://github.com/user-attachments/assets/aff67372-a8c5-49d9-85e0-95f49868921b" />
+
+<img width="2100" height="1155" alt="Rehatched-Inferno-Map-0 5 2" src="https://github.com/user-attachments/assets/c20ae48c-6199-45f9-8452-6c61d104ead9" />
 
 <img width="3840" height="2160" alt="4" src="https://github.com/user-attachments/assets/521d956a-1717-438a-80f6-8c7afdeee866" />
