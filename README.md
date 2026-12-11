@@ -1,25 +1,46 @@
-# Backyard Monsters Rehatched NXT
+# Backyard Monsters Rehatched NXT Unreal Engine 5
 
-## In the game
+The backyard returns in 4K.
+In development for Windows PC. Built with Unreal Engine 5.8.
 
-The build menu retains its 120 × 160 logical cards. The layout, actions, timers and server decisions remain in NXT. Open the surface Map Room once the Town Hall reaches level 2 and the Map Room is complete to explore the planet. Drag or use WASD to move, scroll to zoom and select a hex to view its actions. Home returns the view to your base. The panel can be hidden. Inferno retains its separate map.
+The backyard you remember, rehatched for a new generation.
 
-## Artwork
+Backyard Monsters Rehatched NXT brings Backyard Monsters into Unreal Engine 5 with its defining feature: a complete 4K visual remake using Rehatched assets throughout the game. Buildings, monsters, champions, terrain, world maps, menus, icons and effects receive a coordinated visual overhaul, giving the familiar world a renewed identity while keeping its classic isometric character.
 
-| Native area | Selected textures |
-| --- | ---: |
-| Buildings, decorations, cards, thumbnails and layers | 880 |
-| Monsters, champions, workers and portraits | 492 |
-| HUD, native controls and frames | 298 |
-| Title, event, shop and reward art | 352 |
-| Surface planet, outposts, tribes and Inferno map | 202 |
-| Effects | 49 |
-| Yard terrain and camera margins | 26 |
-| **Total** | **2,299** |
+From individual building upgrades to the creatures wandering through your yard, Rehatched artwork carries across the experience. Detailed environments, refreshed monster designs and a matching interface bring the remake’s 4K presentation together, accompanied by the original NXT music and sound.
 
-The project selects 101 original NXT WAV files alongside the textures. All 202 source audio files are preserved. Two local art tables map the original building levels and sprite actions to the new sheets. The Map Room upgrade requirements reflect the earlier unlock. The bundled art was prepared from BYMR 0.13.1, with new illustrations, UI artwork, variants and effects for missing slots. Technical masks, geometry and the native typefaces retain their roles.
+That renewed world is yours to build, defend and expand. Collect Twigs, Pebbles, Putty and Goo, then decide where to invest: stronger defences, more production, new research or a larger army. Expand your building space, refine your layout and protect what you have built with towers, traps and monster garrisons.
 
-Each upgrade chain has distinct artwork at each level. Related buildings can still share base paintings, with different fitted details. Some worker and champion headings use mirrored poses. Three restored source slots cover two historical effect symbols and an extra locked portrait. The original game determines whether a given effect or portrait is shown. No new gameplay trigger was added.
+Hatch new creatures, improve them through research and unlock special powers that change how they fight. Raise a champion to support your attacks or defend your home, scout rival yards and choose where to unleash your monsters. Beyond your backyard, the surface world map offers resource outposts, strongholds and fortifications to capture and hold.
+
+Deeper challenges await in Inferno, where a separate yard brings its own resources, buildings, monsters and progression. Develop Chaos weapons for your surface invasions, work through quests across both realms and take on Creature Carnage to earn a permanent Vorg unlock.
+
+From the first Hatchery to a network of captured outposts, Rehatched NXT is about building a home for your monsters—and giving them somewhere to cause trouble.
+Key features
+- A complete 4K Rehatched asset overhaul
+  The game’s visual assets are remade using Rehatched artwork throughout: buildings and their upgrade appearances, monsters and champions, terrain, world maps, interface, icons and effects. The entire visual presentation is refreshed around the familiar isometric style.
+- Build, expand and personalise your backyard
+  Construct and upgrade your base, unlock more building space and add decorations. Use the Yard Planner to rearrange buildings and check defensive ranges as your strategy develops.
+- Grow a four-resource economy
+  Produce and collect Twigs, Pebbles, Putty and Goo. Manage storage, workers and timed upgrades while balancing the needs of your yard, research and army.
+- Hatch monsters and unlock special powers
+  Discover creatures through the Monster Locker, train them in the Academy and manage production through your Hatcheries. Research Monster Lab powers, including venom, invisibility and rockets, to give your army new options in battle.
+- Build defences that fight back
+  Protect your yard with defensive towers, hidden traps, Railguns and Monster Bunker garrisons. Use your layout and the strengths of each defence to make attackers work for their loot.
+- Raise powerful champions
+  Feed and evolve Gorgo, Drull or Fomor through six evolution stages. Bring your active champion into an invasion or let it defend your home yard.
+- Raid rivals and capture territory
+  Scout the yards of players and AI rivals, choose your deployment positions and raid for resources. Compete for ranking points in rival battles, then extend your influence by capturing resource outposts, strongholds and fortifications on the surface world map.
+- Descend into Inferno
+  Establish a second yard with its own economy, buildings and monster army. Gather Bone, Coal, Sulfur and Magma, fight through the Descent and challenge Moloch’s camps and rival Inferno yards.
+- Bring Chaos weapons to battle
+  Research and manufacture special weapons through the Chaos Lab and Chaos Factory. Use resources earned in Inferno to add new tactical options to your surface invasions.
+- Complete quests and face Creature Carnage
+  Progress through 67 surface quests and 31 Inferno quests. Take on Creature Carnage’s ten-stage challenge and earn a permanent Vorg unlock by completing the event.
+- Face rivals that develop alongside you
+  Computer-controlled rivals gather resources, construct buildings, train armies and launch attacks through the game’s progression rules. A dedicated beginner-rival group helps newer players find starter opponents.
+- Build your place in a persistent hosted world
+  Host or join a world with player accounts, saved yards, progression and rankings. Configurable world settings and host administration tools support community-run games.
 
 ## Screenshots
 
