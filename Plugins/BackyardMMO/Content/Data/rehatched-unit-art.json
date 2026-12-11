@@ -1,0 +1,3689 @@
+{
+  "C1": {
+    "texture": "monsters/sprite.1.v1.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "sourceFrameWidth": 24.0,
+    "sourceFrameHeight": 21.0,
+    "pivotX": 32.0,
+    "pivotY": 55.36,
+    "textureWidth": 2304,
+    "textureHeight": 2016,
+    "atlasFrameWidth": 288,
+    "atlasFrameHeight": 288,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "pokey"
+  },
+  "C2": {
+    "texture": "monsters/octoooze.png",
+    "frameWidth": 76,
+    "frameHeight": 76,
+    "sourceFrameWidth": 39.0,
+    "sourceFrameHeight": 28.0,
+    "pivotX": 38.0,
+    "pivotY": 65.74,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "octo"
+  },
+  "C3": {
+    "texture": "monsters/sprite.3.v2.png",
+    "frameWidth": 69,
+    "frameHeight": 69,
+    "sourceFrameWidth": 30.0,
+    "sourceFrameHeight": 28.0,
+    "pivotX": 34.5,
+    "pivotY": 59.685,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "bolt"
+  },
+  "C4": {
+    "texture": "monsters/fink.png",
+    "frameWidth": 72,
+    "frameHeight": 72,
+    "sourceFrameWidth": 34.0,
+    "sourceFrameHeight": 32.0,
+    "pivotX": 36.0,
+    "pivotY": 62.28,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "fink"
+  },
+  "C5": {
+    "texture": "monsters/eyera.png",
+    "frameWidth": 66,
+    "frameHeight": 66,
+    "sourceFrameWidth": 26.0,
+    "sourceFrameHeight": 23.0,
+    "pivotX": 33.0,
+    "pivotY": 57.09,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "eyera"
+  },
+  "C6": {
+    "texture": "monsters/ichi.png",
+    "frameWidth": 66,
+    "frameHeight": 66,
+    "sourceFrameWidth": 27.0,
+    "sourceFrameHeight": 26.0,
+    "pivotX": 33.0,
+    "pivotY": 57.09,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "ichi"
+  },
+  "C7": {
+    "texture": "monsters/bandito.png",
+    "frameWidth": 68,
+    "frameHeight": 68,
+    "sourceFrameWidth": 29.0,
+    "sourceFrameHeight": 28.0,
+    "pivotX": 34.0,
+    "pivotY": 58.82,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "bandito"
+  },
+  "C8": {
+    "texture": "monsters/fang.png",
+    "frameWidth": 72,
+    "frameHeight": 72,
+    "sourceFrameWidth": 34.0,
+    "sourceFrameHeight": 31.0,
+    "pivotX": 36.0,
+    "pivotY": 62.28,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "fang"
+  },
+  "C9": {
+    "texture": "monsters/brain.v2.png",
+    "frameWidth": 72,
+    "frameHeight": 72,
+    "sourceFrameWidth": 34.0,
+    "sourceFrameHeight": 24.0,
+    "pivotX": 36.0,
+    "pivotY": 62.28,
+    "textureWidth": 1792,
+    "textureHeight": 1792,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 8,
+    "frames": 64,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "invisible": {
+        "rows": [
+          7
+        ],
+        "fps": 0,
+        "loop": true
+      }
+    },
+    "master": "brain"
+  },
+  "C10": {
+    "texture": "monsters/crabatron.png",
+    "frameWidth": 74,
+    "frameHeight": 74,
+    "sourceFrameWidth": 37.0,
+    "sourceFrameHeight": 27.0,
+    "pivotX": 37.0,
+    "pivotY": 64.01,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "crabatron"
+  },
+  "C11": {
+    "texture": "monsters/sprite.11.v2.png",
+    "frameWidth": 82,
+    "frameHeight": 82,
+    "sourceFrameWidth": 48.0,
+    "sourceFrameHeight": 34.0,
+    "pivotX": 41.0,
+    "pivotY": 70.93,
+    "textureWidth": 1920,
+    "textureHeight": 1680,
+    "atlasFrameWidth": 240,
+    "atlasFrameHeight": 240,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "projectx"
+  },
+  "C12": {
+    "texture": "monsters/sprite.12.v2.png",
+    "frameWidth": 86,
+    "frameHeight": 86,
+    "sourceFrameWidth": 53.0,
+    "sourceFrameHeight": 46.0,
+    "pivotX": 43.0,
+    "pivotY": 74.39,
+    "textureWidth": 1984,
+    "textureHeight": 1736,
+    "atlasFrameWidth": 248,
+    "atlasFrameHeight": 248,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "dave"
+  },
+  "C13": {
+    "texture": "monsters/13.png",
+    "frameWidth": 76,
+    "frameHeight": 76,
+    "sourceFrameWidth": 40.0,
+    "sourceFrameHeight": 26.0,
+    "pivotX": 38.0,
+    "pivotY": 65.74,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "wormzer"
+  },
+  "C14": {
+    "texture": "monsters/14.v1.png",
+    "frameWidth": 67,
+    "frameHeight": 67,
+    "sourceFrameWidth": 28.0,
+    "sourceFrameHeight": 28.0,
+    "pivotX": 33.5,
+    "pivotY": 57.955,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "teratorn",
+    "shadowWidth": 44,
+    "shadowHeight": 21,
+    "flightBiasY": -14
+  },
+  "C15": {
+    "texture": "monsters/zafreeti.v2.png",
+    "frameWidth": 99,
+    "frameHeight": 99,
+    "sourceFrameWidth": 56.0,
+    "sourceFrameHeight": 70.0,
+    "pivotX": 49.5,
+    "pivotY": 85.635,
+    "textureWidth": 2240,
+    "textureHeight": 1960,
+    "atlasFrameWidth": 280,
+    "atlasFrameHeight": 280,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "zafreeti",
+    "shadowWidth": 64,
+    "shadowHeight": 32,
+    "flightBiasY": 36.135
+  },
+  "C16": {
+    "texture": "monsters/vorg_anim.png",
+    "frameWidth": 76,
+    "frameHeight": 76,
+    "sourceFrameWidth": 40.0,
+    "sourceFrameHeight": 40.0,
+    "pivotX": 38.0,
+    "pivotY": 65.74,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "vorg",
+    "shadowWidth": 49,
+    "shadowHeight": 24,
+    "flightBiasY": 11.74
+  },
+  "C17": {
+    "texture": "monsters/slimeattikus_anim.png",
+    "frameWidth": 82,
+    "frameHeight": 82,
+    "sourceFrameWidth": 48.0,
+    "sourceFrameHeight": 31.0,
+    "pivotX": 41.0,
+    "pivotY": 70.93,
+    "textureWidth": 1920,
+    "textureHeight": 1680,
+    "atlasFrameWidth": 240,
+    "atlasFrameHeight": 240,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "slimeattikus"
+  },
+  "C18": {
+    "texture": "monsters/slimeattikusmini_anim.png",
+    "frameWidth": 69,
+    "frameHeight": 69,
+    "sourceFrameWidth": 30.0,
+    "sourceFrameHeight": 20.0,
+    "pivotX": 34.5,
+    "pivotY": 59.685,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "slimeattikusmini"
+  },
+  "C19": {
+    "texture": "monsters/rezghul.png",
+    "frameWidth": 82,
+    "frameHeight": 82,
+    "sourceFrameWidth": 48.0,
+    "sourceFrameHeight": 43.0,
+    "pivotX": 41.0,
+    "pivotY": 70.93,
+    "textureWidth": 1920,
+    "textureHeight": 1680,
+    "atlasFrameWidth": 240,
+    "atlasFrameHeight": 240,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "rezghul"
+  },
+  "IC1": {
+    "texture": "monsters/spurtz.png",
+    "frameWidth": 67,
+    "frameHeight": 67,
+    "sourceFrameWidth": 24.0,
+    "sourceFrameHeight": 28.0,
+    "pivotX": 33.5,
+    "pivotY": 57.955,
+    "textureWidth": 1792,
+    "textureHeight": 1568,
+    "atlasFrameWidth": 224,
+    "atlasFrameHeight": 224,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "spurtz"
+  },
+  "IC2": {
+    "texture": "monsters/zagnoid.png",
+    "frameWidth": 95,
+    "frameHeight": 95,
+    "sourceFrameWidth": 64.4,
+    "sourceFrameHeight": 46.0,
+    "pivotX": 47.5,
+    "pivotY": 82.175,
+    "textureWidth": 2176,
+    "textureHeight": 1904,
+    "atlasFrameWidth": 272,
+    "atlasFrameHeight": 272,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "zagnoid"
+  },
+  "IC3": {
+    "texture": "monsters/malphus.png",
+    "frameWidth": 85,
+    "frameHeight": 85,
+    "sourceFrameWidth": 51.0,
+    "sourceFrameHeight": 35.0,
+    "pivotX": 42.5,
+    "pivotY": 73.525,
+    "textureWidth": 1920,
+    "textureHeight": 1680,
+    "atlasFrameWidth": 240,
+    "atlasFrameHeight": 240,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "malphus"
+  },
+  "IC4": {
+    "texture": "monsters/valgos.png",
+    "frameWidth": 88,
+    "frameHeight": 88,
+    "sourceFrameWidth": 55.0,
+    "sourceFrameHeight": 32.0,
+    "pivotX": 44.0,
+    "pivotY": 76.12,
+    "textureWidth": 2048,
+    "textureHeight": 1792,
+    "atlasFrameWidth": 256,
+    "atlasFrameHeight": 256,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "valgos"
+  },
+  "IC5": {
+    "texture": "monsters/balthazar.png",
+    "frameWidth": 89,
+    "frameHeight": 89,
+    "sourceFrameWidth": 56.0,
+    "sourceFrameHeight": 37.0,
+    "pivotX": 44.5,
+    "pivotY": 76.985,
+    "textureWidth": 2048,
+    "textureHeight": 1792,
+    "atlasFrameWidth": 256,
+    "atlasFrameHeight": 256,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "balthazar",
+    "shadowWidth": 58,
+    "shadowHeight": 28
+  },
+  "IC6": {
+    "texture": "monsters/grokus.v2.png",
+    "frameWidth": 89,
+    "frameHeight": 89,
+    "sourceFrameWidth": 57.0,
+    "sourceFrameHeight": 39.0,
+    "pivotX": 44.5,
+    "pivotY": 76.985,
+    "textureWidth": 2048,
+    "textureHeight": 1792,
+    "atlasFrameWidth": 256,
+    "atlasFrameHeight": 256,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "grokus"
+  },
+  "IC7": {
+    "texture": "monsters/sabnox.png",
+    "frameWidth": 78,
+    "frameHeight": 78,
+    "sourceFrameWidth": 42.0,
+    "sourceFrameHeight": 34.0,
+    "pivotX": 39.0,
+    "pivotY": 67.47,
+    "textureWidth": 1920,
+    "textureHeight": 1680,
+    "atlasFrameWidth": 240,
+    "atlasFrameHeight": 240,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "sabnox"
+  },
+  "IC8": {
+    "texture": "monsters/wormzer.png",
+    "frameWidth": 90,
+    "frameHeight": 90,
+    "sourceFrameWidth": 58.0,
+    "sourceFrameHeight": 42.0,
+    "pivotX": 45.0,
+    "pivotY": 77.85,
+    "textureWidth": 2048,
+    "textureHeight": 1792,
+    "atlasFrameWidth": 256,
+    "atlasFrameHeight": 256,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "kingwormzer"
+  },
+  "C12Gold": {
+    "texture": "monsters/sprite.12.gold.png",
+    "frameWidth": 86,
+    "frameHeight": 86,
+    "sourceFrameWidth": 53.0,
+    "sourceFrameHeight": 46.0,
+    "pivotX": 43.0,
+    "pivotY": 74.39,
+    "textureWidth": 1984,
+    "textureHeight": 1736,
+    "atlasFrameWidth": 248,
+    "atlasFrameHeight": 248,
+    "columns": 8,
+    "directions": 8,
+    "rows": 7,
+    "frames": 56,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 22.5,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          2,
+          0
+        ],
+        "fps": 9,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fps": 13,
+        "loop": false
+      }
+    },
+    "master": "dave",
+    "variant": "Warm brass D.A.V.E. armour variant."
+  },
+  "G1_1": {
+    "texture": "monsters/ape_1.png",
+    "frameWidth": 134,
+    "frameHeight": 134,
+    "sourceFrameWidth": 96,
+    "sourceFrameHeight": 69,
+    "pivotX": 67.0,
+    "pivotY": 115.91,
+    "textureWidth": 768,
+    "textureHeight": 3072,
+    "atlasFrameWidth": 384,
+    "atlasFrameHeight": 384,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "gorgo-e1"
+  },
+  "G1_2": {
+    "texture": "monsters/ape_2.png",
+    "frameWidth": 130,
+    "frameHeight": 130,
+    "sourceFrameWidth": 89,
+    "sourceFrameHeight": 73,
+    "pivotX": 65.0,
+    "pivotY": 112.45,
+    "textureWidth": 768,
+    "textureHeight": 3072,
+    "atlasFrameWidth": 384,
+    "atlasFrameHeight": 384,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "gorgo-e2"
+  },
+  "G1_3": {
+    "texture": "monsters/ape_3.png",
+    "frameWidth": 139,
+    "frameHeight": 139,
+    "sourceFrameWidth": 103,
+    "sourceFrameHeight": 88,
+    "pivotX": 69.5,
+    "pivotY": 120.235,
+    "textureWidth": 768,
+    "textureHeight": 3072,
+    "atlasFrameWidth": 384,
+    "atlasFrameHeight": 384,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "gorgo-e3"
+  },
+  "G1_4": {
+    "texture": "monsters/ape_4.png",
+    "frameWidth": 167,
+    "frameHeight": 167,
+    "sourceFrameWidth": 148,
+    "sourceFrameHeight": 127,
+    "pivotX": 83.5,
+    "pivotY": 144.455,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "gorgo-e4"
+  },
+  "G1_5": {
+    "texture": "monsters/ape_5.png",
+    "frameWidth": 175,
+    "frameHeight": 175,
+    "sourceFrameWidth": 160,
+    "sourceFrameHeight": 137,
+    "pivotX": 87.5,
+    "pivotY": 151.375,
+    "textureWidth": 896,
+    "textureHeight": 3584,
+    "atlasFrameWidth": 448,
+    "atlasFrameHeight": 448,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "gorgo-e5"
+  },
+  "G1_6": {
+    "texture": "monsters/ape_6.png",
+    "frameWidth": 162,
+    "frameHeight": 162,
+    "sourceFrameWidth": 140,
+    "sourceFrameHeight": 120,
+    "pivotX": 81.0,
+    "pivotY": 140.13,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "gorgo-e6"
+  },
+  "G2_1": {
+    "texture": "monsters/dragon_1.png",
+    "frameWidth": 114,
+    "frameHeight": 114,
+    "sourceFrameWidth": 64,
+    "sourceFrameHeight": 41,
+    "pivotX": 57.0,
+    "pivotY": 98.61,
+    "textureWidth": 768,
+    "textureHeight": 3072,
+    "atlasFrameWidth": 384,
+    "atlasFrameHeight": 384,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "drull-e1"
+  },
+  "G2_2": {
+    "texture": "monsters/dragon_2.png",
+    "frameWidth": 129,
+    "frameHeight": 129,
+    "sourceFrameWidth": 87,
+    "sourceFrameHeight": 58,
+    "pivotX": 64.5,
+    "pivotY": 111.585,
+    "textureWidth": 768,
+    "textureHeight": 3072,
+    "atlasFrameWidth": 384,
+    "atlasFrameHeight": 384,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "drull-e2"
+  },
+  "G2_3": {
+    "texture": "monsters/dragon_3.png",
+    "frameWidth": 146,
+    "frameHeight": 146,
+    "sourceFrameWidth": 114,
+    "sourceFrameHeight": 85,
+    "pivotX": 73.0,
+    "pivotY": 126.29,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "drull-e3"
+  },
+  "G2_4": {
+    "texture": "monsters/dragon_4.png",
+    "frameWidth": 157,
+    "frameHeight": 157,
+    "sourceFrameWidth": 131,
+    "sourceFrameHeight": 93,
+    "pivotX": 78.5,
+    "pivotY": 135.805,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "drull-e4"
+  },
+  "G2_5": {
+    "texture": "monsters/dragon_5.png",
+    "frameWidth": 172,
+    "frameHeight": 172,
+    "sourceFrameWidth": 156,
+    "sourceFrameHeight": 117,
+    "pivotX": 86.0,
+    "pivotY": 148.78,
+    "textureWidth": 896,
+    "textureHeight": 3584,
+    "atlasFrameWidth": 448,
+    "atlasFrameHeight": 448,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "drull-e5"
+  },
+  "G2_6": {
+    "texture": "monsters/dragon_6.png",
+    "frameWidth": 182,
+    "frameHeight": 182,
+    "sourceFrameWidth": 171,
+    "sourceFrameHeight": 125,
+    "pivotX": 91.0,
+    "pivotY": 157.43,
+    "textureWidth": 896,
+    "textureHeight": 3584,
+    "atlasFrameWidth": 448,
+    "atlasFrameHeight": 448,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "drull-e6"
+  },
+  "G3_1": {
+    "texture": "monsters/fly_1.png",
+    "frameWidth": 107,
+    "frameHeight": 107,
+    "sourceFrameWidth": 53,
+    "sourceFrameHeight": 40,
+    "pivotX": 53.5,
+    "pivotY": 92.555,
+    "textureWidth": 768,
+    "textureHeight": 3072,
+    "atlasFrameWidth": 384,
+    "atlasFrameHeight": 384,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "fomor-e1"
+  },
+  "G3_2": {
+    "texture": "monsters/fly_2.png",
+    "frameWidth": 114,
+    "frameHeight": 114,
+    "sourceFrameWidth": 63,
+    "sourceFrameHeight": 46,
+    "pivotX": 57.0,
+    "pivotY": 98.61,
+    "textureWidth": 768,
+    "textureHeight": 3072,
+    "atlasFrameWidth": 384,
+    "atlasFrameHeight": 384,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "fomor-e2"
+  },
+  "G3_3": {
+    "texture": "monsters/fly_3.png",
+    "frameWidth": 136,
+    "frameHeight": 136,
+    "sourceFrameWidth": 98,
+    "sourceFrameHeight": 81,
+    "pivotX": 68.0,
+    "pivotY": 117.64,
+    "textureWidth": 768,
+    "textureHeight": 3072,
+    "atlasFrameWidth": 384,
+    "atlasFrameHeight": 384,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 4,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "fomor-e3",
+    "shadowWidth": 88,
+    "shadowHeight": 44,
+    "flightPivotY": 90.14
+  },
+  "G3_4": {
+    "texture": "monsters/fly_4.png",
+    "frameWidth": 150,
+    "frameHeight": 150,
+    "sourceFrameWidth": 120,
+    "sourceFrameHeight": 92,
+    "pivotX": 75.0,
+    "pivotY": 129.75,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 4,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "fomor-e4",
+    "shadowWidth": 98,
+    "shadowHeight": 48,
+    "flightPivotY": 100.75
+  },
+  "G3_5": {
+    "texture": "monsters/fly_5.png",
+    "frameWidth": 158,
+    "frameHeight": 158,
+    "sourceFrameWidth": 133,
+    "sourceFrameHeight": 105,
+    "pivotX": 79.0,
+    "pivotY": 136.67,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 4,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "fomor-e5",
+    "shadowWidth": 103,
+    "shadowHeight": 51,
+    "flightPivotY": 110.17
+  },
+  "G3_6": {
+    "texture": "monsters/fly_6.png",
+    "frameWidth": 152,
+    "frameHeight": 152,
+    "sourceFrameWidth": 124,
+    "sourceFrameHeight": 105,
+    "pivotX": 76.0,
+    "pivotY": 131.48,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 4,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "fomor-e6",
+    "shadowWidth": 99,
+    "shadowHeight": 49,
+    "flightPivotY": 107.98
+  },
+  "G4_1": {
+    "texture": "monsters/korath_1.png",
+    "frameWidth": 119,
+    "frameHeight": 119,
+    "sourceFrameWidth": 72,
+    "sourceFrameHeight": 49,
+    "pivotX": 59.5,
+    "pivotY": 102.935,
+    "textureWidth": 768,
+    "textureHeight": 3072,
+    "atlasFrameWidth": 384,
+    "atlasFrameHeight": 384,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "korath-e1"
+  },
+  "G4_2": {
+    "texture": "monsters/korath_2.png",
+    "frameWidth": 149,
+    "frameHeight": 149,
+    "sourceFrameWidth": 119,
+    "sourceFrameHeight": 81,
+    "pivotX": 74.5,
+    "pivotY": 128.885,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "korath-e2"
+  },
+  "G4_3": {
+    "texture": "monsters/korath_3.png",
+    "frameWidth": 155,
+    "frameHeight": 155,
+    "sourceFrameWidth": 128,
+    "sourceFrameHeight": 102,
+    "pivotX": 77.5,
+    "pivotY": 134.075,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "korath-e3"
+  },
+  "G4_4": {
+    "texture": "monsters/korath_4.png",
+    "frameWidth": 170,
+    "frameHeight": 170,
+    "sourceFrameWidth": 153,
+    "sourceFrameHeight": 123,
+    "pivotX": 85.0,
+    "pivotY": 147.05,
+    "textureWidth": 896,
+    "textureHeight": 3584,
+    "atlasFrameWidth": 448,
+    "atlasFrameHeight": 448,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "korath-e4"
+  },
+  "G4_5": {
+    "texture": "monsters/korath_5.png",
+    "frameWidth": 199,
+    "frameHeight": 199,
+    "sourceFrameWidth": 199,
+    "sourceFrameHeight": 162,
+    "pivotX": 99.5,
+    "pivotY": 172.135,
+    "textureWidth": 896,
+    "textureHeight": 3584,
+    "atlasFrameWidth": 448,
+    "atlasFrameHeight": 448,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "korath-e5"
+  },
+  "G4_6": {
+    "texture": "monsters/korath_6.png",
+    "frameWidth": 202,
+    "frameHeight": 202,
+    "sourceFrameWidth": 202,
+    "sourceFrameHeight": 167,
+    "pivotX": 101.0,
+    "pivotY": 174.73,
+    "textureWidth": 896,
+    "textureHeight": 3584,
+    "atlasFrameWidth": 448,
+    "atlasFrameHeight": 448,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "korath-e6"
+  },
+  "G5_1": {
+    "texture": "monsters/krallen_1_rev_65.png",
+    "frameWidth": 156,
+    "frameHeight": 156,
+    "sourceFrameWidth": 130,
+    "sourceFrameHeight": 80,
+    "pivotX": 78.0,
+    "pivotY": 134.94,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "krallen-p0"
+  },
+  "G5_2": {
+    "texture": "monsters/krallen_2_rev_65.png",
+    "frameWidth": 157,
+    "frameHeight": 157,
+    "sourceFrameWidth": 131,
+    "sourceFrameHeight": 90,
+    "pivotX": 78.5,
+    "pivotY": 135.805,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "krallen-p1"
+  },
+  "G5_3": {
+    "texture": "monsters/krallen_3_rev_65.png",
+    "frameWidth": 163,
+    "frameHeight": 163,
+    "sourceFrameWidth": 142,
+    "sourceFrameHeight": 100,
+    "pivotX": 81.5,
+    "pivotY": 140.995,
+    "textureWidth": 832,
+    "textureHeight": 3328,
+    "atlasFrameWidth": 416,
+    "atlasFrameHeight": 416,
+    "columns": 2,
+    "directions": 2,
+    "rows": 8,
+    "frames": 16,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          0,
+          1
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          2,
+          3,
+          3,
+          0,
+          0
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "stomp": {
+        "rows": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "fps": 6,
+        "loop": true
+      }
+    },
+    "master": "krallen-p2"
+  },
+  "worker": {
+    "texture": "monsters/worker.png",
+    "frameWidth": 72,
+    "frameHeight": 72,
+    "sourceFrameWidth": 27.0,
+    "sourceFrameHeight": 27.0,
+    "pivotX": 36.0,
+    "pivotY": 62.28,
+    "textureWidth": 576,
+    "textureHeight": 5184,
+    "atlasFrameWidth": 288,
+    "atlasFrameHeight": 288,
+    "columns": 2,
+    "directions": 2,
+    "rows": 18,
+    "frames": 36,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "work": {
+        "rows": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fps": 8,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": false
+      },
+      "boosted": {
+        "rows": [
+          9
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "boostedWalk": {
+        "rows": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "boostedWork": {
+        "rows": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "fps": 9,
+        "loop": true
+      }
+    },
+    "master": "worker"
+  },
+  "inferno_worker": {
+    "texture": "monsters/inferno_worker.v2.png",
+    "frameWidth": 86,
+    "frameHeight": 86,
+    "sourceFrameWidth": 64.0,
+    "sourceFrameHeight": 55.0,
+    "pivotX": 43.0,
+    "pivotY": 74.39,
+    "textureWidth": 544,
+    "textureHeight": 2448,
+    "atlasFrameWidth": 272,
+    "atlasFrameHeight": 272,
+    "columns": 2,
+    "directions": 2,
+    "rows": 9,
+    "frames": 18,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "work": {
+        "rows": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fps": 8,
+        "loop": true
+      },
+      "death": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": false
+      }
+    },
+    "master": "inferno-worker",
+    "variant": "Scarlet Inferno grub. Nine original burrow, stretch and work poses."
+  },
+  "C200": {
+    "texture": "monsters/looter.png",
+    "frameWidth": 82,
+    "frameHeight": 82,
+    "sourceFrameWidth": 51.0,
+    "sourceFrameHeight": 47.0,
+    "pivotX": 41.0,
+    "pivotY": 70.93,
+    "textureWidth": 512,
+    "textureHeight": 2560,
+    "atlasFrameWidth": 256,
+    "atlasFrameHeight": 256,
+    "columns": 2,
+    "directions": 2,
+    "rows": 10,
+    "frames": 20,
+    "layout": "facing_columns_state_rows",
+    "sourceFacingOffsetDegrees": 90.0,
+    "animations": {
+      "idle": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "walk": {
+        "rows": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "work": {
+        "rows": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fps": 7,
+        "loop": true
+      },
+      "attack": {
+        "rows": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fps": 10,
+        "loop": false
+      },
+      "death": {
+        "rows": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fps": 13,
+        "loop": false
+      },
+      "empty": {
+        "rows": [
+          9
+        ],
+        "fps": 0,
+        "loop": true
+      },
+      "loaded": {
+        "rows": [
+          0
+        ],
+        "fps": 0,
+        "loop": true
+      }
+    },
+    "master": "looter",
+    "variant": "One-eyed lime courier with an independent cargo drop and empty pose."
+  }
+}

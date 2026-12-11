@@ -1,0 +1,32 @@
+// Offline contact sheet of the shipped native quest brushes.
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
+import fs from 'node:fs';
+const plugin=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../../Plugins/BackyardMMO');
+const at=n=>path.join(plugin,'SourceAssets',n),font=n=>path.join(plugin,'Content/UI/Fonts',n+'.ttf');
+const read=n=>JSON.parse(fs.readFileSync(path.join(plugin,'Content/Data',n+'.json'),'utf8')).missions;
+const all=['','inferno-','chaos-'];
+const names=new Map(all.flatMap(k=>read(k+'missions-rules').map(row=>[row.id,row.name])));
+const cards=new Map(all.flatMap(k=>read(k+'mission-art').map(row=>[row.id,row])));
+const args=['-size','1800x1260','gradient:#13383a-#081922','-gravity','NorthWest'];
+const img=(file,x,y,w,h)=>args.push('(',at(file),'-resize',w+'x'+h,')','-gravity','NorthWest','-geometry','+'+x+'+'+y,'-composite','+geometry');
+const text=(s,x,y,pt,color,face='VerdanaBold')=>args.push('-font',font(face),'-fill',color,'-pointsize',pt,'-annotate','+'+x+'+'+y,s);
+img('ui/title.png',52,24,353,110);
+text('Quest artwork',465,28,52,'#ffdb78','GROBOLD');
+text('SURFACE    /    INFERNO    /    CHAOS',468,98,18,'#afdccc');
+text('98 quests',1464,36,36,'#ffdc80','GROBOLD');
+text('196 native images',1464,91,20,'#eaf6d7');
+args.push('-fill','#47726b','-draw','rectangle 52,155 1748,157');
+const selected=['C4','UC2','M2','WM2','IC16','IUC5','IQT3','IUC6','BK4','M4','SW8','SW9'];
+selected.forEach((id,i)=>{
+ const x=53+(i%4)*431,y=186+Math.floor(i/4)*344;
+ const row=cards.get(id);
+ img(row.imageTexture,x,y,392,300);
+ img(row.iconTexture,x+1,y+306,45,35);
+ let name=names.get(id).replace('Upgrade Under Hall to Level 5','Under Hall Level 5');
+ text(name,x+57,y+311,name.length>22?17:19,'#f5eac8');
+});
+text('OFFLINE ART PREVIEW',55,1222,14,'#a5c9bc');
+text('0.5.2',1682,1220,16,'#a5c9bc');
+execFileSync('magick',[...args.map(String),'-strip',process.argv[2]||'Rehatched-Quests.png']);

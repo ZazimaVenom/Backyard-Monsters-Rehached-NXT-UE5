@@ -1,0 +1,27 @@
+{
+  "FileVersion": 3,
+  "Version": 49,
+  "VersionName": "0.5.3-source-preview",
+  "FriendlyName": "Backyard Monsters Rehatched NXT",
+  "Description": "Server-authoritative Backyard Monsters recreation: listen-server accounts, yard simulation and native editor setup.",
+  "Category": "Games",
+  "CreatedBy": "Backyard Monsters Rehatched NXT Project",
+  "CanContainContent": true,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "SupportedTargetPlatforms": [
+    "Win64"
+  ],
+  "Modules": [
+    {
+      "Name": "BackyardMMO",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "BackyardMMOEditor",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

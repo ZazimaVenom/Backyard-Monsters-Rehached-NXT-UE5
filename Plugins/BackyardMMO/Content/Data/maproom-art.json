@@ -1,0 +1,1403 @@
+{
+  "schema": 1,
+  "branch": "MapRoom3",
+  "originalPixelsModified": true,
+  "geometry": {
+    "hexWidth": 104,
+    "hexHeight": 68,
+    "rowStride": 50,
+    "oddRowOffset": 52.0,
+    "edgeLength": 36,
+    "hexVertices": [
+      [
+        52,
+        0
+      ],
+      [
+        104,
+        17
+      ],
+      [
+        104,
+        50
+      ],
+      [
+        52,
+        68
+      ],
+      [
+        0,
+        50
+      ],
+      [
+        0,
+        17
+      ]
+    ]
+  },
+  "background": {
+    "path": "worldmap/background.jpg",
+    "detailPath": "ui/map.v1.jpg",
+    "imageWidth": 1200,
+    "imageHeight": 1200
+  },
+  "tiles": [
+    {
+      "path": "worldmap/tiles/clover01.png",
+      "imageWidth": 128,
+      "imageHeight": 78,
+      "offsetX": -12.0,
+      "offsetY": -10,
+      "minAltitude": 32,
+      "maxAltitude": 35
+    },
+    {
+      "path": "worldmap/tiles/clover02.png",
+      "imageWidth": 128,
+      "imageHeight": 78,
+      "offsetX": -12.0,
+      "offsetY": -10,
+      "minAltitude": 35,
+      "maxAltitude": 38
+    },
+    {
+      "path": "worldmap/tiles/clover03.png",
+      "imageWidth": 167,
+      "imageHeight": 95,
+      "offsetX": -31.5,
+      "offsetY": -27,
+      "minAltitude": 38,
+      "maxAltitude": 41
+    },
+    {
+      "path": "worldmap/tiles/clover04.png",
+      "imageWidth": 153,
+      "imageHeight": 98,
+      "offsetX": -24.5,
+      "offsetY": -30,
+      "minAltitude": 41,
+      "maxAltitude": 44
+    },
+    {
+      "path": "worldmap/tiles/clover05.png",
+      "imageWidth": 133,
+      "imageHeight": 78,
+      "offsetX": -14.5,
+      "offsetY": -10,
+      "minAltitude": 44,
+      "maxAltitude": 47
+    },
+    {
+      "path": "worldmap/tiles/clover06.png",
+      "imageWidth": 171,
+      "imageHeight": 96,
+      "offsetX": -33.5,
+      "offsetY": -28,
+      "minAltitude": 47,
+      "maxAltitude": 50
+    },
+    {
+      "path": "worldmap/tiles/brownplant01.png",
+      "imageWidth": 103,
+      "imageHeight": 80,
+      "offsetX": 0.5,
+      "offsetY": -12,
+      "minAltitude": 50,
+      "maxAltitude": 52
+    },
+    {
+      "path": "worldmap/tiles/brownplant02.png",
+      "imageWidth": 135,
+      "imageHeight": 106,
+      "offsetX": -15.5,
+      "offsetY": -38,
+      "minAltitude": 52,
+      "maxAltitude": 54
+    },
+    {
+      "path": "worldmap/tiles/brownplant03.png",
+      "imageWidth": 157,
+      "imageHeight": 108,
+      "offsetX": -26.5,
+      "offsetY": -40,
+      "minAltitude": 54,
+      "maxAltitude": 56
+    },
+    {
+      "path": "worldmap/tiles/brownplant04.png",
+      "imageWidth": 129,
+      "imageHeight": 135,
+      "offsetX": -12.5,
+      "offsetY": -67,
+      "minAltitude": 56,
+      "maxAltitude": 58
+    },
+    {
+      "path": "worldmap/tiles/brownplant05.png",
+      "imageWidth": 162,
+      "imageHeight": 151,
+      "offsetX": -29.0,
+      "offsetY": -83,
+      "minAltitude": 58,
+      "maxAltitude": 60
+    },
+    {
+      "path": "worldmap/tiles/greenplant01.png",
+      "imageWidth": 103,
+      "imageHeight": 80,
+      "offsetX": 0.5,
+      "offsetY": -12,
+      "minAltitude": 60,
+      "maxAltitude": 62
+    },
+    {
+      "path": "worldmap/tiles/greenplant02.png",
+      "imageWidth": 135,
+      "imageHeight": 106,
+      "offsetX": -15.5,
+      "offsetY": -38,
+      "minAltitude": 62,
+      "maxAltitude": 64
+    },
+    {
+      "path": "worldmap/tiles/greenplant03.png",
+      "imageWidth": 157,
+      "imageHeight": 118,
+      "offsetX": -26.5,
+      "offsetY": -50,
+      "minAltitude": 64,
+      "maxAltitude": 66
+    },
+    {
+      "path": "worldmap/tiles/greenplant04.png",
+      "imageWidth": 129,
+      "imageHeight": 135,
+      "offsetX": -12.5,
+      "offsetY": -67,
+      "minAltitude": 66,
+      "maxAltitude": 68
+    },
+    {
+      "path": "worldmap/tiles/greenplant05.png",
+      "imageWidth": 162,
+      "imageHeight": 151,
+      "offsetX": -29.0,
+      "offsetY": -83,
+      "minAltitude": 68,
+      "maxAltitude": 70
+    },
+    {
+      "path": "worldmap/tiles/spiky01.png",
+      "imageWidth": 129,
+      "imageHeight": 72,
+      "offsetX": -12.5,
+      "offsetY": -4,
+      "minAltitude": 70,
+      "maxAltitude": 71
+    },
+    {
+      "path": "worldmap/tiles/spiky02.png",
+      "imageWidth": 131,
+      "imageHeight": 90,
+      "offsetX": -13.5,
+      "offsetY": -22,
+      "minAltitude": 71,
+      "maxAltitude": 72
+    },
+    {
+      "path": "worldmap/tiles/spiky03.png",
+      "imageWidth": 119,
+      "imageHeight": 73,
+      "offsetX": -7.5,
+      "offsetY": -5,
+      "minAltitude": 72,
+      "maxAltitude": 73
+    },
+    {
+      "path": "worldmap/tiles/spiky04.png",
+      "imageWidth": 141,
+      "imageHeight": 93,
+      "offsetX": -18.5,
+      "offsetY": -25,
+      "minAltitude": 73,
+      "maxAltitude": 75
+    },
+    {
+      "path": "worldmap/tiles/spiky05.png",
+      "imageWidth": 136,
+      "imageHeight": 96,
+      "offsetX": -16.0,
+      "offsetY": -28,
+      "minAltitude": 75,
+      "maxAltitude": 77
+    },
+    {
+      "path": "worldmap/tiles/spiky06.png",
+      "imageWidth": 132,
+      "imageHeight": 95,
+      "offsetX": -14.0,
+      "offsetY": -27,
+      "minAltitude": 77,
+      "maxAltitude": 79
+    },
+    {
+      "path": "worldmap/tiles/spiky07.png",
+      "imageWidth": 146,
+      "imageHeight": 91,
+      "offsetX": -21.0,
+      "offsetY": -23,
+      "minAltitude": 78,
+      "maxAltitude": 80
+    },
+    {
+      "path": "worldmap/tiles/borderplant01.png",
+      "imageWidth": 129,
+      "imageHeight": 135,
+      "offsetX": -12.5,
+      "offsetY": -67,
+      "minAltitude": 99,
+      "maxAltitude": 100
+    },
+    {
+      "path": "worldmap/tiles/borderplant02.png",
+      "imageWidth": 162,
+      "imageHeight": 151,
+      "offsetX": -29.0,
+      "offsetY": -83,
+      "minAltitude": 99,
+      "maxAltitude": 100
+    },
+    {
+      "path": "worldmap/tiles/borderplant03.png",
+      "imageWidth": 129,
+      "imageHeight": 135,
+      "offsetX": -12.5,
+      "offsetY": -67,
+      "minAltitude": 99,
+      "maxAltitude": 100
+    },
+    {
+      "path": "worldmap/tiles/borderplant04.png",
+      "imageWidth": 162,
+      "imageHeight": 151,
+      "offsetX": -29.0,
+      "offsetY": -83,
+      "minAltitude": 99,
+      "maxAltitude": 100
+    },
+    {
+      "path": "worldmap/tiles/borderplant05.png",
+      "imageWidth": 132,
+      "imageHeight": 95,
+      "offsetX": -14.0,
+      "offsetY": -27,
+      "minAltitude": 99,
+      "maxAltitude": 100
+    }
+  ],
+  "altitudeRanges": [
+    {
+      "start": 32,
+      "end": 35,
+      "tileIndices": [
+        0
+      ]
+    },
+    {
+      "start": 35,
+      "end": 38,
+      "tileIndices": [
+        1
+      ]
+    },
+    {
+      "start": 38,
+      "end": 41,
+      "tileIndices": [
+        2
+      ]
+    },
+    {
+      "start": 41,
+      "end": 44,
+      "tileIndices": [
+        3
+      ]
+    },
+    {
+      "start": 44,
+      "end": 47,
+      "tileIndices": [
+        4
+      ]
+    },
+    {
+      "start": 47,
+      "end": 50,
+      "tileIndices": [
+        5
+      ]
+    },
+    {
+      "start": 50,
+      "end": 52,
+      "tileIndices": [
+        6
+      ]
+    },
+    {
+      "start": 52,
+      "end": 54,
+      "tileIndices": [
+        7
+      ]
+    },
+    {
+      "start": 54,
+      "end": 56,
+      "tileIndices": [
+        8
+      ]
+    },
+    {
+      "start": 56,
+      "end": 58,
+      "tileIndices": [
+        9
+      ]
+    },
+    {
+      "start": 58,
+      "end": 60,
+      "tileIndices": [
+        10
+      ]
+    },
+    {
+      "start": 60,
+      "end": 62,
+      "tileIndices": [
+        11
+      ]
+    },
+    {
+      "start": 62,
+      "end": 64,
+      "tileIndices": [
+        12
+      ]
+    },
+    {
+      "start": 64,
+      "end": 66,
+      "tileIndices": [
+        13
+      ]
+    },
+    {
+      "start": 66,
+      "end": 68,
+      "tileIndices": [
+        14
+      ]
+    },
+    {
+      "start": 68,
+      "end": 70,
+      "tileIndices": [
+        15
+      ]
+    },
+    {
+      "start": 70,
+      "end": 71,
+      "tileIndices": [
+        16
+      ]
+    },
+    {
+      "start": 71,
+      "end": 72,
+      "tileIndices": [
+        17
+      ]
+    },
+    {
+      "start": 72,
+      "end": 73,
+      "tileIndices": [
+        18
+      ]
+    },
+    {
+      "start": 73,
+      "end": 75,
+      "tileIndices": [
+        19
+      ]
+    },
+    {
+      "start": 75,
+      "end": 77,
+      "tileIndices": [
+        20
+      ]
+    },
+    {
+      "start": 77,
+      "end": 78,
+      "tileIndices": [
+        21
+      ]
+    },
+    {
+      "start": 78,
+      "end": 79,
+      "tileIndices": [
+        21,
+        22
+      ]
+    },
+    {
+      "start": 79,
+      "end": 80,
+      "tileIndices": [
+        22
+      ]
+    },
+    {
+      "start": 80,
+      "end": 99,
+      "tileIndices": []
+    },
+    {
+      "start": 99,
+      "end": 100,
+      "tileIndices": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    }
+  ],
+  "blockedAltitude": 51,
+  "borderAltitude": 100,
+  "icons": {
+    "playerBase": {
+      "path": "worldmap/icons/player_base.png",
+      "imageWidth": 72,
+      "imageHeight": 100,
+      "offsetX": 16,
+      "offsetY": -16
+    },
+    "resourceCell": {
+      "path": "worldmap/icons/resource_cell.png",
+      "imageWidth": 90,
+      "imageHeight": 94,
+      "offsetX": 7,
+      "offsetY": -13
+    },
+    "stronghold": {
+      "path": "worldmap/icons/guard_tower.png",
+      "imageWidth": 104,
+      "imageHeight": 128,
+      "offsetX": 0,
+      "offsetY": -30
+    },
+    "wildMonsterBase": {
+      "path": "worldmap/icons/wild_monster_base_v2.png",
+      "imageWidth": 58,
+      "imageHeight": 61,
+      "offsetX": 23,
+      "offsetY": 4
+    },
+    "damageProtection": {
+      "path": "worldmap/icons/damage_protection.png",
+      "imageWidth": 104,
+      "imageHeight": 106,
+      "offsetX": 0,
+      "offsetY": -19
+    },
+    "fortification": {
+      "path": "worldmap/icons/fortification_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "fortificationEast": {
+      "path": "worldmap/icons/fortification_east_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "fortificationWest": {
+      "path": "worldmap/icons/fortification_west_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "fortificationNorthEast": {
+      "path": "worldmap/icons/fortification_north_east_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "fortificationNorthWest": {
+      "path": "worldmap/icons/fortification_north_west_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "fortificationSouthEast": {
+      "path": "worldmap/icons/fortification_south_east_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "fortificationSouthWest": {
+      "path": "worldmap/icons/fortification_south_west_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "fullyFortifiedBack": {
+      "path": "worldmap/icons/fully_fortified_back.png",
+      "imageWidth": 91,
+      "imageHeight": 67,
+      "offsetX": 7,
+      "offsetY": 1
+    },
+    "fullyFortifiedFront": {
+      "path": "worldmap/icons/fully_fortified_front.png",
+      "imageWidth": 126,
+      "imageHeight": 94,
+      "offsetX": -11,
+      "offsetY": -13
+    }
+  },
+  "overlays": {
+    "self": {
+      "path": "worldmap/overlays/glow_blue.png",
+      "imageWidth": 104,
+      "imageHeight": 68
+    },
+    "ally": {
+      "path": "worldmap/overlays/glow_green.png",
+      "imageWidth": 104,
+      "imageHeight": 68
+    },
+    "neutral": {
+      "path": "worldmap/overlays/glow_yellow.png",
+      "imageWidth": 104,
+      "imageHeight": 68
+    },
+    "enemy": {
+      "path": "worldmap/overlays/glow_red.png",
+      "imageWidth": 104,
+      "imageHeight": 68
+    }
+  },
+  "fortificationLights": {
+    "self": {
+      "path": "worldmap/icons/fortification_light_blue_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "ally": {
+      "path": "worldmap/icons/fortification_light_green_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "neutral": {
+      "path": "worldmap/icons/fortification_light_yellow_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    },
+    "enemy": {
+      "path": "worldmap/icons/fortification_light_red_v2.png",
+      "imageWidth": 90,
+      "imageHeight": 61,
+      "offsetX": 7,
+      "offsetY": 4
+    }
+  },
+  "strongholdEffects": {
+    "neutral": {
+      "path": "worldmap/icons/guard_tower_buff_effect.v2.png",
+      "imageWidth": 4000,
+      "imageHeight": 110,
+      "frames": 40,
+      "frameWidth": 100,
+      "frameHeight": 110,
+      "offsetX": 2,
+      "offsetY": -41
+    },
+    "enemy": {
+      "path": "worldmap/icons/guard_tower_buff_effect_enemy.v3.png",
+      "imageWidth": 4000,
+      "imageHeight": 110,
+      "frames": 40,
+      "frameWidth": 100,
+      "frameHeight": 110,
+      "offsetX": 2,
+      "offsetY": -41
+    },
+    "player": {
+      "path": "worldmap/icons/guard_tower_buff_effect_player.v3.png",
+      "imageWidth": 4000,
+      "imageHeight": 110,
+      "frames": 40,
+      "frameWidth": 100,
+      "frameHeight": 110,
+      "offsetX": 2,
+      "offsetY": -41
+    },
+    "mixed": {
+      "path": "worldmap/icons/guard_tower_buff_effect_mixed.v3.png",
+      "imageWidth": 4000,
+      "imageHeight": 110,
+      "frames": 40,
+      "frameWidth": 100,
+      "frameHeight": 110,
+      "offsetX": 2,
+      "offsetY": -41
+    }
+  },
+  "damageBar": {
+    "path": "worldmap/cell_health_bar.png",
+    "imageWidth": 41,
+    "imageHeight": 68,
+    "frameWidth": 41,
+    "frameHeight": 4,
+    "frames": 17
+  },
+  "hud": {
+    "zoomIn": {
+      "path": "worldmap/hud/options/button_zoom_in.png",
+      "imageWidth": 26,
+      "imageHeight": 26
+    },
+    "zoomOut": {
+      "path": "worldmap/hud/options/button_zoom_out.png",
+      "imageWidth": 26,
+      "imageHeight": 26
+    },
+    "fullScreen": {
+      "path": "worldmap/hud/options/button_full_screen.png",
+      "imageWidth": 26,
+      "imageHeight": 26
+    },
+    "buttonsBackground": {
+      "path": "worldmap/hud/buttons_background.png",
+      "imageWidth": 276,
+      "imageHeight": 54
+    },
+    "coordinatesBackground": {
+      "path": "worldmap/hud/coordinates_background.png",
+      "imageWidth": 122,
+      "imageHeight": 39
+    },
+    "bookmarkResource": {
+      "path": "worldmap/hud/bookmark_thumbnail_resource.png",
+      "imageWidth": 40,
+      "imageHeight": 32
+    },
+    "bookmarkStronghold": {
+      "path": "worldmap/hud/bookmark_thumbnail_stronghold.png",
+      "imageWidth": 40,
+      "imageHeight": 32
+    },
+    "mouseoverBackground": {
+      "path": "worldmap/rollover/background.png",
+      "imageWidth": 200,
+      "imageHeight": 55
+    },
+    "buttonBackground": {
+      "path": "worldmap/rollover/button_background.png",
+      "imageWidth": 36,
+      "imageHeight": 36
+    },
+    "enter": {
+      "path": "worldmap/rollover/button_enter.png",
+      "imageWidth": 36,
+      "imageHeight": 36
+    },
+    "enterHover": {
+      "path": "worldmap/rollover/button_enter_rollover.png",
+      "imageWidth": 36,
+      "imageHeight": 36
+    },
+    "scoutAttack": {
+      "path": "worldmap/rollover/button_scout_attack.png",
+      "imageWidth": 36,
+      "imageHeight": 36
+    },
+    "scoutAttackHover": {
+      "path": "worldmap/rollover/button_scout_attack_rollover.png",
+      "imageWidth": 36,
+      "imageHeight": 36
+    },
+    "bookmarkAdd": {
+      "path": "worldmap/rollover/button_bookmark_add.png",
+      "imageWidth": 36,
+      "imageHeight": 36
+    },
+    "bookmarkAddHover": {
+      "path": "worldmap/rollover/button_bookmark_add_rollover.png",
+      "imageWidth": 36,
+      "imageHeight": 36
+    },
+    "bookmarkRemove": {
+      "path": "worldmap/rollover/button_bookmark_remove.png",
+      "imageWidth": 36,
+      "imageHeight": 36
+    },
+    "bookmarkRemoveHover": {
+      "path": "worldmap/rollover/button_bookmark_remove_rollover.png",
+      "imageWidth": 36,
+      "imageHeight": 36
+    }
+  },
+  "selection": {
+    "rangeRule": "Require height >= first start; use first range with end >= height; empty options means no plant tile.",
+    "index": "cellY * mapWidth + cellX",
+    "hash": "uint32 v=index; v^=v<<21; v^=v>>3; v^=v<<4; abs(int64(int32(v))) % optionCount",
+    "notes": "AS3 shift counts wrap modulo32; >>>35 is >>>3. Preserve overlapping/spare source ranges rather than rounding altitude to a made-up tile."
+  },
+  "inputs": {
+    "worldmap/background.jpg": {
+      "sha256": "717463f834baa5e3df3f2bb30cc520494c5368d0ec23c173ff2c77c0db6fa6f1",
+      "bytes": 27958600,
+      "width": 7840,
+      "height": 5015,
+      "mode": "RGB",
+      "originalSourceSha256": "5175e887e80d2a671168e34abf9f677540435bb312229f45fb4f45886808c234"
+    },
+    "worldmap/cell_health_bar.png": {
+      "sha256": "b73fb62fed6f8313b325d09e2553299aa2c75c1e2a4fa9e6f52896cbaf6a3123",
+      "bytes": 2974,
+      "width": 164,
+      "height": 272,
+      "mode": "RGBA",
+      "originalSourceSha256": "31c1f31a8379dd718294925c5f238ffaee9c818dcbf0179e920962926a3508a2"
+    },
+    "worldmap/hud/bookmark_thumbnail_resource.png": {
+      "sha256": "53869e419c5bebf3cfd2ff9aa72f61ad2a98edd9739258a6f9dc3eea2fa2d85c",
+      "bytes": 91707,
+      "width": 320,
+      "height": 256,
+      "mode": "RGBA",
+      "originalSourceSha256": "2c4798301f4e007dfbd816a1849aaa3d7f90dce7ccbaaf21c4ed992dc9ca9e7c"
+    },
+    "worldmap/hud/bookmark_thumbnail_stronghold.png": {
+      "sha256": "4dd944db0be82165567b1d03ddc6737b2b9afecf44529828088e14da02a7dacc",
+      "bytes": 93829,
+      "width": 320,
+      "height": 256,
+      "mode": "RGBA",
+      "originalSourceSha256": "71f311584a86fefea3c5041cb431e7896377fcb1df4c7dabd2a70e7145390ab5"
+    },
+    "worldmap/hud/buttons_background.png": {
+      "sha256": "00807ea133000e540da77e3d54124e2175f70f58b91c2e8abeff4fc3f6a1d204",
+      "bytes": 4220,
+      "width": 1104,
+      "height": 216,
+      "mode": "RGBA",
+      "originalSourceSha256": "8e01105f980285fc72befc5887ed7e9d944b272ce32246914d2ce893700ed9b8"
+    },
+    "worldmap/hud/coordinates_background.png": {
+      "sha256": "2a0a2ed668c994e6c32eb3de12fd667d27f60278ed8c6c9e3737a5ff2635ada7",
+      "bytes": 3361,
+      "width": 488,
+      "height": 156,
+      "mode": "RGBA",
+      "originalSourceSha256": "a78a013c1785b4d29c9da5200d1ab8cba46acc915c2a0144d9645e64b8b0850a"
+    },
+    "worldmap/hud/options/button_full_screen.png": {
+      "sha256": "3f71ef61ac5579f15f2488aca17ecba7fd7e58502e73ceb62f29e1ce49a7fab0",
+      "bytes": 6690,
+      "width": 208,
+      "height": 208,
+      "mode": "RGBA",
+      "originalSourceSha256": "11dfcb21b7f614b803b20ce9cac8e2f4b4b82474022448d8091a9c353a30926d"
+    },
+    "worldmap/hud/options/button_zoom_in.png": {
+      "sha256": "32be7ae4d0d4a54a0274a4dd7b31671016b369ac64a015be60c4cc62f5886166",
+      "bytes": 6470,
+      "width": 208,
+      "height": 208,
+      "mode": "RGBA",
+      "originalSourceSha256": "3f286a155570814f0ba1242c59d6a4f6ddb353f2dc28c6fc15623f11dc5100ce"
+    },
+    "worldmap/hud/options/button_zoom_out.png": {
+      "sha256": "84312137edb114e8c7cc35c83c07c283b91d7689db5b48bc56910277fef006b2",
+      "bytes": 6030,
+      "width": 208,
+      "height": 208,
+      "mode": "RGBA",
+      "originalSourceSha256": "357e4226a8bcbcfffb863f5b12a726f9334760d281a5cd024cf1055cf6531e3e"
+    },
+    "worldmap/icons/damage_protection.png": {
+      "sha256": "50aee006433e3f83f8c04b1e24e9c1ce0b44193424e7d8d2fb3cab5233f0a776",
+      "bytes": 39317,
+      "width": 416,
+      "height": 424,
+      "mode": "RGBA",
+      "originalSourceSha256": "4a7116a84fa50f80e14c8035c4985c5aa161bec4c681fd3aa6635ac1c6deebbb"
+    },
+    "worldmap/icons/fortification_east_v2.png": {
+      "sha256": "2bc17f228ad21bbf8fdedc45b5f00ed34a3d50db735435dabb649b8aa4194244",
+      "bytes": 83908,
+      "width": 540,
+      "height": 366,
+      "mode": "RGBA",
+      "originalSourceSha256": "bc86620485d7fd06ead39a4539fd7819921d90dea3a455f14b0f8c2643359ffe"
+    },
+    "worldmap/icons/fortification_light_blue_v2.png": {
+      "sha256": "67043ed5dd4c6871ad1847d2bdecb7c28ceced174fec78097cf189430c0577d6",
+      "bytes": 5230,
+      "width": 360,
+      "height": 244,
+      "mode": "RGBA",
+      "originalSourceSha256": "8ca94f4681d30410d22e3e38c3f188e95ad7e23c39de5e822915c0d6d9ee23ae"
+    },
+    "worldmap/icons/fortification_light_green_v2.png": {
+      "sha256": "68a65568f480670f3aa7600a1d87beb9d1f6654c2c14ef47f8b5135c0f77fd12",
+      "bytes": 5134,
+      "width": 360,
+      "height": 244,
+      "mode": "RGBA",
+      "originalSourceSha256": "09ec1108190ffeac948f932765f5a01774d86fd24414f6750f57d15034013b3b"
+    },
+    "worldmap/icons/fortification_light_red_v2.png": {
+      "sha256": "cbf4c7eaa43cd8a5c748afc682173735fbf3c2df9a6baf5bba0ff585a860cd18",
+      "bytes": 5046,
+      "width": 360,
+      "height": 244,
+      "mode": "RGBA",
+      "originalSourceSha256": "bce197b8fd25c9d174130e9b8161d9f9d8b25b7ca3d3b0929257e6907abef54c"
+    },
+    "worldmap/icons/fortification_light_yellow_v2.png": {
+      "sha256": "f667113da114287a06d9f6e47809684e6b2acb0f10721810f92696369d5fd5f0",
+      "bytes": 5070,
+      "width": 360,
+      "height": 244,
+      "mode": "RGBA",
+      "originalSourceSha256": "44d61b737f836a18191a07ff47ef9f00f50c0f30d2f5cd2a17c4a453d9136057"
+    },
+    "worldmap/icons/fortification_north_east_v2.png": {
+      "sha256": "baf468f14b653cfc6008f70131a6fa2063e6eae8f8cfd5d521630fc4f2f51c26",
+      "bytes": 82771,
+      "width": 540,
+      "height": 366,
+      "mode": "RGBA",
+      "originalSourceSha256": "a63d2229023169e457e3274a0357db2ea67f4936f7fc5587a228c7e9a30328f1"
+    },
+    "worldmap/icons/fortification_north_west_v2.png": {
+      "sha256": "7d873e8be75314147ec104abc047f367a5d1d47415f02c6f87f2c23832340824",
+      "bytes": 83163,
+      "width": 540,
+      "height": 366,
+      "mode": "RGBA",
+      "originalSourceSha256": "ea2514ea111b71db1f1bd2acbd8eba3630f0b9855c903684cb2e6e42eb14381c"
+    },
+    "worldmap/icons/fortification_south_east_v2.png": {
+      "sha256": "a9c7b20b37bb04d4cdd6263347816af90733a40dd71de5ed053ff4f8606e4bb2",
+      "bytes": 82877,
+      "width": 540,
+      "height": 366,
+      "mode": "RGBA",
+      "originalSourceSha256": "05974cbad7071d41e70902a63d73cb84a25b5bae3bb46302b9c61e6dd7f85140"
+    },
+    "worldmap/icons/fortification_south_west_v2.png": {
+      "sha256": "ec3ae2014bb969fc2f064eac8167d9b4d26e57f9a8b977628e9da78a65123604",
+      "bytes": 82822,
+      "width": 540,
+      "height": 366,
+      "mode": "RGBA",
+      "originalSourceSha256": "30b2e7713004dd2bf74c823789776d380e89f2259d3941fb312fb528c75aa932"
+    },
+    "worldmap/icons/fortification_v2.png": {
+      "sha256": "26e7bcbb03423547910f246fc80749f2acc01fb1b243552b69fbb4e2464134f6",
+      "bytes": 71927,
+      "width": 540,
+      "height": 366,
+      "mode": "RGBA",
+      "originalSourceSha256": "8dfd1e3c8bd4d7e28117c11fa22ce40b07502c412f76e62d3b464ca1a9e4af86"
+    },
+    "worldmap/icons/fortification_west_v2.png": {
+      "sha256": "9dd31743008987bebbbf074ce3243d22002b7b80ae7a89bd6c1e7ccfb3004695",
+      "bytes": 84336,
+      "width": 540,
+      "height": 366,
+      "mode": "RGBA",
+      "originalSourceSha256": "a0321f1b54ec41cc0461025ddde175543cd7ee357bfe2aff6018dde6aeec355b"
+    },
+    "worldmap/icons/fully_fortified_back.png": {
+      "sha256": "d7d012e7744ef04714bf447d2290533a193593a410082d38d21502632bf9adc1",
+      "bytes": 75568,
+      "width": 546,
+      "height": 402,
+      "mode": "RGBA",
+      "originalSourceSha256": "7fc6dbc7154ae708072192cd592be4a9969c3d505c35802b86930617cfed00f4"
+    },
+    "worldmap/icons/fully_fortified_front.png": {
+      "sha256": "1147613ac54d2f528959ae33d26c2af1002529f3caa29f37ece7f228cbd6dc6e",
+      "bytes": 77546,
+      "width": 756,
+      "height": 564,
+      "mode": "RGBA",
+      "originalSourceSha256": "ca50f1ef4b6b782b3c3b0e3e8410d4b7fab60d43e51b879b15774c55df531a53"
+    },
+    "worldmap/icons/guard_tower.png": {
+      "sha256": "45d73a224e326401add9e7c757dbd2a9f16dc82978bdaba58ae334cb0ac74176",
+      "bytes": 332696,
+      "width": 832,
+      "height": 1024,
+      "mode": "RGBA",
+      "originalSourceSha256": "1d589d12e4cbb7cd6dfdff269d1ac44ef9e78169e27da665a53c610ae7740236"
+    },
+    "worldmap/icons/guard_tower_buff_effect.v2.png": {
+      "sha256": "57ce54e1729ff205681984e2878cf91752a056073d8250e6cfcf2d03347ac747",
+      "bytes": 410531,
+      "width": 8000,
+      "height": 220,
+      "mode": "RGBA",
+      "originalSourceSha256": "36f75c21bd2b291638ad4b8e15813da71d1f15a36b93f79d5be3d294571bdcc0"
+    },
+    "worldmap/icons/guard_tower_buff_effect_enemy.v3.png": {
+      "sha256": "5711333331159731dc8aa63ef6d4f5e86d2efac00e6188ab7cb593f0b68adc0f",
+      "bytes": 415702,
+      "width": 8000,
+      "height": 220,
+      "mode": "RGBA",
+      "originalSourceSha256": "254766929db8ca7cb18504ee37323bfed3bb21705f4fa9425d33123463751470"
+    },
+    "worldmap/icons/guard_tower_buff_effect_mixed.v3.png": {
+      "sha256": "bd9fad1eb287c39d4685c16a7db6d0f2cfd3404bf172ab2be275303bcf32df4c",
+      "bytes": 425324,
+      "width": 8000,
+      "height": 220,
+      "mode": "RGBA",
+      "originalSourceSha256": "ccd3702faa12153664b7fd472b7250438153a32e27e10a899ea49ea2e862f008"
+    },
+    "worldmap/icons/guard_tower_buff_effect_player.v3.png": {
+      "sha256": "6fb8af279b5ca4c89dbbf620b7e8bf5189a986963f600c62a7509e5790abf243",
+      "bytes": 410959,
+      "width": 8000,
+      "height": 220,
+      "mode": "RGBA",
+      "originalSourceSha256": "441d6ccbab37f06e67862e135a34a46e0903f9805c259a0c612e5c37357f23cc"
+    },
+    "worldmap/icons/player_base.png": {
+      "sha256": "269e2c54c34efef5ab00ce1c5da4cb9041841d3ffaa275c26a426f99d2b12442",
+      "bytes": 257935,
+      "width": 576,
+      "height": 800,
+      "mode": "RGBA",
+      "originalSourceSha256": "af044ee974ca68ca564d475ae5f01d9488eaf82f4de293d998636da7fe6d451f"
+    },
+    "worldmap/icons/resource_cell.png": {
+      "sha256": "c29a9dfaac8e7fad2a6cf0c537edcd9af0ca5270fd00831e9731f317721f5d04",
+      "bytes": 245230,
+      "width": 720,
+      "height": 752,
+      "mode": "RGBA",
+      "originalSourceSha256": "e6e34a5acd271cd9540477711df3c45c8e667e668d10a167b58dc38e473fc918"
+    },
+    "worldmap/icons/wild_monster_base_v2.png": {
+      "sha256": "7512f707deaa1884842dac96ba8818d2751ac18fa9f81a904fa819d74a91128f",
+      "bytes": 187880,
+      "width": 464,
+      "height": 488,
+      "mode": "RGBA",
+      "originalSourceSha256": "fb3a3ecfd8c5993a3c7733a2fb91ac45e92a8e8e4bcbff9e727ed0c11084ce83"
+    },
+    "worldmap/overlays/glow_blue.png": {
+      "sha256": "5b53afb2284771b9f0d428196890170a5992b0cc5da25c0bb57f476e1fc23e7e",
+      "bytes": 17361,
+      "width": 416,
+      "height": 272,
+      "mode": "RGBA",
+      "originalSourceSha256": "fbbe8435f3173b55e1571f58a8ee71e714076ff7386d00886dc1fbe86f5a4355"
+    },
+    "worldmap/overlays/glow_green.png": {
+      "sha256": "5e99afbb838b17b522f6ffc8eb7294b41df8998832a2a2a1b5fc65cb1ff360cd",
+      "bytes": 16964,
+      "width": 416,
+      "height": 272,
+      "mode": "RGBA",
+      "originalSourceSha256": "19f843929b4bafd3f45c6a103c4a6077a7a20a4971db6cb2c944d10bfedf1748"
+    },
+    "worldmap/overlays/glow_red.png": {
+      "sha256": "73eb12977eee26c31d21f04b3f111293734575af3153214d3bc5c8f8ff9eb757",
+      "bytes": 16734,
+      "width": 416,
+      "height": 272,
+      "mode": "RGBA",
+      "originalSourceSha256": "a1930752a13167e578bd9b1d6b0f8c05f7314ace24f6dc2e1d5e88a409832d7a"
+    },
+    "worldmap/overlays/glow_yellow.png": {
+      "sha256": "3ee3ccc1123e8ae378275f13159cec717de8381b3c4cedba2fd3c006398a0e04",
+      "bytes": 16525,
+      "width": 416,
+      "height": 272,
+      "mode": "RGBA",
+      "originalSourceSha256": "c413f6877e819cc2680d7ec044e535ba8b637994f3601fe1b479ca043ca69b9f"
+    },
+    "worldmap/rollover/background.png": {
+      "sha256": "83c7c1a885e7ccac989be3412f1c3972064d404e5c8fa401066181de3c461791",
+      "bytes": 3981,
+      "width": 800,
+      "height": 220,
+      "mode": "RGBA",
+      "originalSourceSha256": "df877922f71f4d1be24b96d9d4c4e83343ad3967adcb4492a423839cc32dd916"
+    },
+    "worldmap/rollover/button_background.png": {
+      "sha256": "c23109deb8a1b8ba86318bcabfa4c4ed92cead4cab1ec2b9fe1ab474f215e75b",
+      "bytes": 2930,
+      "width": 144,
+      "height": 144,
+      "mode": "RGBA",
+      "originalSourceSha256": "c7658a9151b4d7f1e643bccf9813cbd8345315d6ab6590448a55aeae82645272"
+    },
+    "worldmap/rollover/button_bookmark_add.png": {
+      "sha256": "2d7fd71dde7595691205c2323c19d290ae61cef64ec7daad695164be178391c3",
+      "bytes": 8116,
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "originalSourceSha256": "ca30a46e5964d91b299ec5f31fdf2219df4bdf2b189f5280f18722490fe190e8"
+    },
+    "worldmap/rollover/button_bookmark_add_rollover.png": {
+      "sha256": "cdf25571c871a5ceee52ad8bebf9d54ec7fe6b9bfdcea2cf7099d7df5ca35390",
+      "bytes": 8035,
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "originalSourceSha256": "397f32dabad2dd628a1c4988a98553df38e1bddef4b8d8da5759fd869efc6b20"
+    },
+    "worldmap/rollover/button_bookmark_remove.png": {
+      "sha256": "f2e9235b87bb3c8eec13729053bc0fa394d3f8898a1f4770b2345668dc20edd5",
+      "bytes": 7806,
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "originalSourceSha256": "5e57989042e011226592f30d8af51efc9a269829c6d264770781b3a321a50063"
+    },
+    "worldmap/rollover/button_bookmark_remove_rollover.png": {
+      "sha256": "f2e9235b87bb3c8eec13729053bc0fa394d3f8898a1f4770b2345668dc20edd5",
+      "bytes": 7806,
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "originalSourceSha256": "06481da814af76c936591c7c18722c56b51557e294eba57816ec3a01cd5b068a"
+    },
+    "worldmap/rollover/button_enter.png": {
+      "sha256": "f2db68bf25a1aa3b895692f01462e883bcf9cc513ad63e5be793d1a589a836fa",
+      "bytes": 7028,
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "originalSourceSha256": "279867b2f4cd534518f04b95b1ea6cd6cdcd1ca2ea9eeb5c1a354c6270d5c92c"
+    },
+    "worldmap/rollover/button_enter_rollover.png": {
+      "sha256": "dd7da72fac15f73f225dc738999229f1c70379d552285f739271689e32346107",
+      "bytes": 6928,
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "originalSourceSha256": "d58ac8cb810fdbbbd2b0de2d82eb718bfc759b545662d85f6c9481112115698e"
+    },
+    "worldmap/rollover/button_scout_attack.png": {
+      "sha256": "93c538f7bc724801ec6c6b26e52f171bab65dadfba6028a79dc5391ce58ca0be",
+      "bytes": 13822,
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "originalSourceSha256": "4529888541e4730a875ceed56403fe9f598ae9d2659c9848262dac3b858b8dc4"
+    },
+    "worldmap/rollover/button_scout_attack_rollover.png": {
+      "sha256": "b51f56e32e0035fea0354e50f70dac35d9b64a38e987ec1e40572324b2eb239c",
+      "bytes": 13390,
+      "width": 216,
+      "height": 216,
+      "mode": "RGBA",
+      "originalSourceSha256": "be74ffa134468b8a98cd870f53374bf8f0c41d995fc3eefd0a4cf983fd679d4d"
+    },
+    "worldmap/tiles/borderplant01.png": {
+      "sha256": "fbaeabf66c986646719da2ba8c90cc344eafaf764ce533be031d385ff909437f",
+      "bytes": 58947,
+      "width": 516,
+      "height": 540,
+      "mode": "RGBA",
+      "originalSourceSha256": "6ffdbcc14327183a92b8e63268b90e3cbbce55e7c6d4c7b8cc37e92193ad6fd0"
+    },
+    "worldmap/tiles/borderplant02.png": {
+      "sha256": "744398ccdc917e357a4fa22c943162a7fbaddd11e9517283318eb20500c185c8",
+      "bytes": 82286,
+      "width": 648,
+      "height": 604,
+      "mode": "RGBA",
+      "originalSourceSha256": "1c93603dc0505580753aad9bd3c737a27922157d1c77f4e1325317e12b129c09"
+    },
+    "worldmap/tiles/borderplant03.png": {
+      "sha256": "00134991867e4b9b6aad6e80423af967e11f7018b67309ba58bad7e47c9ed294",
+      "bytes": 99883,
+      "width": 516,
+      "height": 540,
+      "mode": "RGBA",
+      "originalSourceSha256": "c32999c0c148f0d8919370f05c88f6b780f3113c703ace5d41fe43ec4f7eefb8"
+    },
+    "worldmap/tiles/borderplant04.png": {
+      "sha256": "e82e6b6771ebc9ee3eafbf4d6a4eaafda03c30db11d9a317a8c352245ad3091d",
+      "bytes": 66199,
+      "width": 648,
+      "height": 604,
+      "mode": "RGBA",
+      "originalSourceSha256": "de809fb733dee956ff1257f2aa6785424b2a93dfa98c1e110593517722bc41aa"
+    },
+    "worldmap/tiles/borderplant05.png": {
+      "sha256": "e24cda586675acc5e88edfbb204f8ade489978d4416c40044471422d0dd1d89f",
+      "bytes": 78478,
+      "width": 528,
+      "height": 380,
+      "mode": "RGBA",
+      "originalSourceSha256": "617ea30c54bd82c3e1c5898bcb877d6ad36e8c10d2fdb08916ab813d2e694e5e"
+    },
+    "worldmap/tiles/brownplant01.png": {
+      "sha256": "380090ef17c607f4093154a5a229d4d4cee8976f778e0ea93ef35b09534cdffe",
+      "bytes": 39542,
+      "width": 412,
+      "height": 320,
+      "mode": "RGBA",
+      "originalSourceSha256": "275188cd18a668b19aca28240712916f1cd2725705d86f071c56a015bfda1e51"
+    },
+    "worldmap/tiles/brownplant02.png": {
+      "sha256": "86a2e443dd66d9b1f38784abc0c8e8ae219462d972611458fe591772ca2bbfef",
+      "bytes": 60129,
+      "width": 540,
+      "height": 424,
+      "mode": "RGBA",
+      "originalSourceSha256": "237671283a9598e08f7e0588a163b91bde80f58a9b61cb64cd988fedf58e71e6"
+    },
+    "worldmap/tiles/brownplant03.png": {
+      "sha256": "ddcd465cd9c8f36f47f0d1da94afdd2e822b6872a2bf1e3178061b623785b0dd",
+      "bytes": 57192,
+      "width": 628,
+      "height": 432,
+      "mode": "RGBA",
+      "originalSourceSha256": "187ee84b43cc7e555d5cedb814d8dd1c3007f50d132415294730a6472ed00ec3"
+    },
+    "worldmap/tiles/brownplant04.png": {
+      "sha256": "284d4e4629e026165a63ccfd773390bdcd9f82ffd016718da41bb4781e369205",
+      "bytes": 55067,
+      "width": 516,
+      "height": 540,
+      "mode": "RGBA",
+      "originalSourceSha256": "6ffdbcc14327183a92b8e63268b90e3cbbce55e7c6d4c7b8cc37e92193ad6fd0"
+    },
+    "worldmap/tiles/brownplant05.png": {
+      "sha256": "39924ee9c1f8d3b5ae7f1f261d690eb44651e66ad7bbc09da7883e9bcbfe219f",
+      "bytes": 60111,
+      "width": 648,
+      "height": 604,
+      "mode": "RGBA",
+      "originalSourceSha256": "1c93603dc0505580753aad9bd3c737a27922157d1c77f4e1325317e12b129c09"
+    },
+    "worldmap/tiles/clover01.png": {
+      "sha256": "f4098862a28b161f60e4ad672fd18b385e3b275c52580a7e5b8670f73b1caf55",
+      "bytes": 8699,
+      "width": 512,
+      "height": 312,
+      "mode": "RGBA",
+      "originalSourceSha256": "e96e780f7d9169b983aa3ef4567a7981977306f7cfafa38344e172484e7139f9"
+    },
+    "worldmap/tiles/clover02.png": {
+      "sha256": "f6392ab56cd5f37cbcacf4013a77586a2dcba3f79e331fd28269d649fc846794",
+      "bytes": 12489,
+      "width": 512,
+      "height": 312,
+      "mode": "RGBA",
+      "originalSourceSha256": "f46888c985c6fe14d492e34abd68d500022958b0514278df7472ebbb7b3ea711"
+    },
+    "worldmap/tiles/clover03.png": {
+      "sha256": "6630f6a1ab83bd69616503bda3a484d2171fb83c721b8c6d8150f37ab4fae2fb",
+      "bytes": 11599,
+      "width": 668,
+      "height": 380,
+      "mode": "RGBA",
+      "originalSourceSha256": "cef3452b509312ea68bc47577960e7ae41741eaefbc530d7b7d73cde0ff7a9b2"
+    },
+    "worldmap/tiles/clover04.png": {
+      "sha256": "8cde1edcdbc8b3c8a658b637910e8ff9a6adbe69ccb5b484d76f5c149dd2f109",
+      "bytes": 14420,
+      "width": 612,
+      "height": 392,
+      "mode": "RGBA",
+      "originalSourceSha256": "0fc62743ce40510969369194e1c14b289e1e83a2d624eac831c9f0f9aeb9a60d"
+    },
+    "worldmap/tiles/clover05.png": {
+      "sha256": "1d7c0707fa6cfc919f04c58f877933547c62684c2f03534bc0b331624cf37a3e",
+      "bytes": 12424,
+      "width": 532,
+      "height": 312,
+      "mode": "RGBA",
+      "originalSourceSha256": "f09d93dbfc3ea123908440b48712c474ccf8ec3b6cdafc0348890776bcba8174"
+    },
+    "worldmap/tiles/clover06.png": {
+      "sha256": "3cd8e97e9ea47d3b2f5bb368f44b075e97ef69128dc7ab204c0dca67c705bab5",
+      "bytes": 18376,
+      "width": 684,
+      "height": 384,
+      "mode": "RGBA",
+      "originalSourceSha256": "7a651767fcfe5a4f03f79cac40caa1c66b84b10692174f4391be25d071d9c01a"
+    },
+    "worldmap/tiles/greenplant01.png": {
+      "sha256": "8c8bc36da5e82da19058adb6242a507804a9ba820f8c3aaf651cc33686581e85",
+      "bytes": 48774,
+      "width": 412,
+      "height": 320,
+      "mode": "RGBA",
+      "originalSourceSha256": "28951d0a11ef29d4ffe9f3a3a31a1b2b6ccad8c4443c6f1c87a461c6a8a37f09"
+    },
+    "worldmap/tiles/greenplant02.png": {
+      "sha256": "1531f5b96672d346af98bca4fabb35414ebd399b86c1f298a9490dc9239a1bc0",
+      "bytes": 55207,
+      "width": 540,
+      "height": 424,
+      "mode": "RGBA",
+      "originalSourceSha256": "88eb9a85b868b44447a989738276854353aff593402a7eb81797080c37cadeae"
+    },
+    "worldmap/tiles/greenplant03.png": {
+      "sha256": "bd6b7131d013d0aee7c19e658750b302e780bf472b53806b09e79c79bd119bd9",
+      "bytes": 71973,
+      "width": 628,
+      "height": 472,
+      "mode": "RGBA",
+      "originalSourceSha256": "7e0ee5e9644448b04872259184e6dcc6888c64f1156c6e17d1d866799615bd04"
+    },
+    "worldmap/tiles/greenplant04.png": {
+      "sha256": "c8f6ec1fe134eb24d3e911660fe0bf738e1ceb75bfbd67a8599360f7fbf9951c",
+      "bytes": 49575,
+      "width": 516,
+      "height": 540,
+      "mode": "RGBA",
+      "originalSourceSha256": "c32999c0c148f0d8919370f05c88f6b780f3113c703ace5d41fe43ec4f7eefb8"
+    },
+    "worldmap/tiles/greenplant05.png": {
+      "sha256": "652a602141c24a1ca882ff6de3a75a7b1f3cdb4b6f9708d71df69dbac6b85b41",
+      "bytes": 64306,
+      "width": 648,
+      "height": 604,
+      "mode": "RGBA",
+      "originalSourceSha256": "de809fb733dee956ff1257f2aa6785424b2a93dfa98c1e110593517722bc41aa"
+    },
+    "worldmap/tiles/spiky01.png": {
+      "sha256": "f075701e84e8531509be4afc91e949f138bea5db403413a53044c0b3936cb047",
+      "bytes": 45016,
+      "width": 516,
+      "height": 288,
+      "mode": "RGBA",
+      "originalSourceSha256": "995973744b10741e0e253ec022a7f57f9ee21da8123bb388bdd6f8d907624084"
+    },
+    "worldmap/tiles/spiky02.png": {
+      "sha256": "3d7700b06a2914d002180e38199f0e53b7fa7aea43efef54634e035ad2f62fbe",
+      "bytes": 59548,
+      "width": 524,
+      "height": 360,
+      "mode": "RGBA",
+      "originalSourceSha256": "1a92551a937381541d237e67d4de5e3071de256840b4994ae81eb5f512fb84f7"
+    },
+    "worldmap/tiles/spiky03.png": {
+      "sha256": "78b7b3c8c0ac9e7d0523387f006b240f3384b288bc8c09da5fa92a4e3f70c561",
+      "bytes": 55516,
+      "width": 476,
+      "height": 292,
+      "mode": "RGBA",
+      "originalSourceSha256": "397d98eac5c46ac9a84cb1b41e71276788f75101fb2150ecaaeb146a9a25bc98"
+    },
+    "worldmap/tiles/spiky04.png": {
+      "sha256": "a7cd64c148c171fe1e7e8580fe37bbe84c5fc6970d8788b78b0563c3f780b62c",
+      "bytes": 51238,
+      "width": 564,
+      "height": 372,
+      "mode": "RGBA",
+      "originalSourceSha256": "c7ad98f801ef173cb55ce8c0c9345fbcbe636a7c20a482ca747e490256e939e7"
+    },
+    "worldmap/tiles/spiky05.png": {
+      "sha256": "8693487365bac792cd2aaee7e52de5edceb6ddf9d880fdaa4df957138303ea51",
+      "bytes": 58361,
+      "width": 544,
+      "height": 384,
+      "mode": "RGBA",
+      "originalSourceSha256": "93711cba6560817219bc9039590ed07518eccd1c0222906883a20c4a7e83179f"
+    },
+    "worldmap/tiles/spiky06.png": {
+      "sha256": "0d328f8bc80f89e9620fffec0e45632d2bbd3431132946a64a44e1139a615a34",
+      "bytes": 54506,
+      "width": 528,
+      "height": 380,
+      "mode": "RGBA",
+      "originalSourceSha256": "617ea30c54bd82c3e1c5898bcb877d6ad36e8c10d2fdb08916ab813d2e694e5e"
+    },
+    "worldmap/tiles/spiky07.png": {
+      "sha256": "2d1e572d5fd88d7a5c2176b735df17b2b1953b7d479e0ef0c05f474817b10535",
+      "bytes": 50880,
+      "width": 584,
+      "height": 364,
+      "mode": "RGBA",
+      "originalSourceSha256": "fbdcd2ec44183eaf10adda832b3c87bf218473b9911f13e1912fa4f9f0f2877a"
+    }
+  },
+  "sourceReferences": [
+    {
+      "path": "client/scripts/com/monsters/maproom3/MapRoom3AssetCache.as",
+      "sha256": "e27f9c406ab3e63671a204234737be3bf4282fbcac511344c534d1d997738ab1"
+    },
+    {
+      "path": "client/scripts/com/monsters/maproom3/MapRoom3CellGraphic.as",
+      "sha256": "a00022f554130a4b541b57fbe11d87916cf94689d6bfb60a76fbd548ae4bf719"
+    },
+    {
+      "path": "client/scripts/com/monsters/maproom3/MapRoom3Window.as",
+      "sha256": "d86f4200ea54586e21210464388090ea80d6629155f64dd032f4be194158f4ef"
+    },
+    {
+      "path": "client/scripts/com/monsters/maproom3/MapRoom3WindowHUD.as",
+      "sha256": "94e4a252192fb794a81f256c5158434f80e9f3fcb4be812a1255c86b0b9d797c"
+    },
+    {
+      "path": "client/scripts/com/monsters/maproom3/tiles/MapRoom3TileSetManager.as",
+      "sha256": "97a8439cfad8c4fbee3d7ead9c311a47ed23b69bca92c0388617f820ddcf06e6"
+    },
+    {
+      "path": "client/scripts/com/monsters/maproom3/tiles/MapRoom3TileSet.as",
+      "sha256": "ae1cf85bc4bc13e11cdc22bd7b63a68535df98a8ba76b61f91f6a76035028eeb"
+    },
+    {
+      "path": "client/scripts/com/monsters/maproom3/tiles/MapRoom3TileSetRange.as",
+      "sha256": "7517ed4a0993ed29a537bbc38af11d82fef4a3d71261f33d050784b035310c21"
+    }
+  ],
+  "excluded": [
+    "Inferno-only worldmap/tiles/tests/lava.png is absent from the supplied assets and is not used by ordinary Map Room 3.",
+    "Hellraiser event icons and alliance/truce/message controls remain preserved source assets; this metadata does not claim their gameplay is implemented."
+  ],
+  "releaseArt": "Rehatched NXT 0.5.3. Source traces describe historical input. The installed texture hashes and dimensions are in asset-manifest.json."
+}

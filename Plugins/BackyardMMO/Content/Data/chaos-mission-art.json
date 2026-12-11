@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "resourceDomain": "surface",
+  "missions": [
+    {
+      "id": "SW4",
+      "iconTexture": "rehatched/quests/SW4_icon.png",
+      "imageTexture": "rehatched/quests/SW4_detail.png",
+      "requestedIcon": "missionicon/icon_siegeweapon_decoy.v2.png",
+      "requestedImage": "popups/siegeweapon_decoy.jpg",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/siege-decoy.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "SW5",
+      "iconTexture": "rehatched/quests/SW5_icon.png",
+      "imageTexture": "rehatched/quests/SW5_detail.png",
+      "requestedIcon": "missionicon/icon_siegeweapon_vacuum.v2.png",
+      "requestedImage": "popups/siegeweapon_vacuum.jpg",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/siege-vacuum.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "SW6",
+      "iconTexture": "rehatched/quests/SW6_icon.png",
+      "imageTexture": "rehatched/quests/SW6_detail.png",
+      "requestedIcon": "missionicon/icon_siegeweapon_jars.v2.png",
+      "requestedImage": "popups/siegeweapon_jars.jpg",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/siege-jars.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "SW7",
+      "iconTexture": "rehatched/quests/SW7_icon.png",
+      "imageTexture": "rehatched/quests/SW7_detail.png",
+      "requestedIcon": "missionicon/icon_siegeweapon_decoy.v2.png",
+      "requestedImage": "popups/siegeweapon_decoy.jpg",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/siege-decoy.png",
+      "paintedLevel": 5
+    },
+    {
+      "id": "SW8",
+      "iconTexture": "rehatched/quests/SW8_icon.png",
+      "imageTexture": "rehatched/quests/SW8_detail.png",
+      "requestedIcon": "missionicon/icon_siegeweapon_vacuum.v2.png",
+      "requestedImage": "popups/siegeweapon_vacuum.jpg",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/siege-vacuum.png",
+      "paintedLevel": 5
+    },
+    {
+      "id": "SW9",
+      "iconTexture": "rehatched/quests/SW9_icon.png",
+      "imageTexture": "rehatched/quests/SW9_detail.png",
+      "requestedIcon": "missionicon/icon_siegeweapon_jars.v2.png",
+      "requestedImage": "popups/siegeweapon_jars.jpg",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/siege-jars.png",
+      "paintedLevel": 5
+    },
+    {
+      "id": "SW10",
+      "iconTexture": "rehatched/quests/SW10_icon.png",
+      "imageTexture": "rehatched/quests/SW10_detail.png",
+      "requestedIcon": "missionicon/icon_siegeweapon_decoy.v2.png",
+      "requestedImage": "popups/siegeweapon_decoy.jpg",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/siege-decoy.png",
+      "paintedLevel": 10
+    },
+    {
+      "id": "SW11",
+      "iconTexture": "rehatched/quests/SW11_icon.png",
+      "imageTexture": "rehatched/quests/SW11_detail.png",
+      "requestedIcon": "missionicon/icon_siegeweapon_vacuum.v2.png",
+      "requestedImage": "popups/siegeweapon_vacuum.jpg",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/siege-vacuum.png",
+      "paintedLevel": 10
+    },
+    {
+      "id": "SW12",
+      "iconTexture": "rehatched/quests/SW12_icon.png",
+      "imageTexture": "rehatched/quests/SW12_detail.png",
+      "requestedIcon": "missionicon/icon_siegeweapon_jars.v2.png",
+      "requestedImage": "popups/siegeweapon_jars.jpg",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/siege-jars.png",
+      "paintedLevel": 10
+    }
+  ],
+  "inputs": {
+    "missionicon/icon_siegeweapon_decoy.v2.png": {
+      "sha256": "2d8736deefdf3df49278cb9dfa157346ef98c2624c797ef5a4c36e0f8c3ab06d",
+      "width": 120,
+      "height": 96,
+      "originalSourceSha256": "fbd88607583413690aa4c2bb959015349552ad44ebc8eba4509155f686baac2d"
+    },
+    "popups/siege_icon_decoy.png": {
+      "sha256": "fc000dabe5a4d1754d75ee6c0ac823c840f5e7d1d29d876413c050f50f369bf6",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "ee0cf66e0fabee9083a489cf2a404b983f9b00360c4d96e206811009193b46be"
+    },
+    "missionicon/icon_siegeweapon_vacuum.v2.png": {
+      "sha256": "c1024d474e7faa71de6cd98b5bc0fa03267f63025b745a3c21a8581801ba9409",
+      "width": 120,
+      "height": 96,
+      "originalSourceSha256": "80f1d1ff5153fddb9e755cee922756505be75a0c25ad1b016bf9f5af216bd424"
+    },
+    "popups/siege_icon_vacuum.png": {
+      "sha256": "194f9a4fbcd591204d64a28a52ac8838d8b5031cda8b9a2f7edf33faa70893f2",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "e7605f0243f6fcbe7cce0748fa2432f3e3ae00d6d031a928f785555807da3bec"
+    },
+    "missionicon/icon_siegeweapon_jars.v2.png": {
+      "sha256": "28c2eaeb649d710d299c9771da7224081633dc75a51231f7a40cd21d1e89e25f",
+      "width": 120,
+      "height": 96,
+      "originalSourceSha256": "d8dd447152c57ae434087be7865c4bc34dd1a813d8a24093a549d3ac48092a0b"
+    },
+    "popups/siege_icon_jars.png": {
+      "sha256": "4cda6bd1acb9a5fa3e00ebd5b1ef0640775880ee70329aa2d6fe7d0f424b50ec",
+      "width": 240,
+      "height": 240,
+      "originalSourceSha256": "4c278a15aeedd6acea414c6053086e634de62f88c2679f7dc7b19d0915fd6fc3"
+    },
+    "rehatched/quests/SW4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "9bce3724a8aa263b291e5d12eefdabdcf7a80632e2b931d20cfda810a79ab024",
+      "master": "art/siege-decoy.png"
+    },
+    "rehatched/quests/SW4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "510f654cbf7544c1eb626b84bb41f027ac5f777d62911c038ee5050260e1baf1",
+      "master": "art/siege-decoy.png"
+    },
+    "rehatched/quests/SW5_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "2fbe13d85cf1b29061e69dcad9a4d884b71f2e2e68c87abd7b00a801b0e30cc8",
+      "master": "art/siege-vacuum.png"
+    },
+    "rehatched/quests/SW5_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "08b0e8ea3c5bea6483584f24c0e462a07173ff9f8f6098888456d9d60274b650",
+      "master": "art/siege-vacuum.png"
+    },
+    "rehatched/quests/SW6_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "ac23e78b6f5e4b2736f9de895e40a986c38b1c5fff886573e7f27f5cba7c1e01",
+      "master": "art/siege-jars.png"
+    },
+    "rehatched/quests/SW6_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "ef83fdfda2e1f176fef5d6aa9c23fa603d2692bff9d91a6e6c5dacecee21c56e",
+      "master": "art/siege-jars.png"
+    },
+    "rehatched/quests/SW7_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "04c5f25f259b5add9e8b35a2559b0c2082f6bbedf632b8304a1207fa3bf85b8c",
+      "master": "art/siege-decoy.png"
+    },
+    "rehatched/quests/SW7_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "093af041ec31dca3a59f25779890e1e668972d06ca7c164d72e0d9cabe713a80",
+      "master": "art/siege-decoy.png"
+    },
+    "rehatched/quests/SW8_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "7d898ee7c7904486e79fd1849c92a0b87811cf68a8eb0c9c54e19be1aeeec1df",
+      "master": "art/siege-vacuum.png"
+    },
+    "rehatched/quests/SW8_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "bdd0ea5e2236bc35d664e6677aefc5634f2fb705cb9bcfa3387813ea6225e2b3",
+      "master": "art/siege-vacuum.png"
+    },
+    "rehatched/quests/SW9_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "0ada310ab26c9505a55b41080520691481361f45bbde5d69283a7605cb603f3d",
+      "master": "art/siege-jars.png"
+    },
+    "rehatched/quests/SW9_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "040005bd2576fb2bd28fd4911724a17ce363e6e82fc7b48e3c1af795b7ffd080",
+      "master": "art/siege-jars.png"
+    },
+    "rehatched/quests/SW10_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "f6ce115e9856469da594283d998fe31b45005afaf9ecee2423e74fb4806ae62c",
+      "master": "art/siege-decoy.png"
+    },
+    "rehatched/quests/SW10_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "2ccc0f149d716d6ad1c7d3194b0650e484fd9b1327325d3508c73569fb35f162",
+      "master": "art/siege-decoy.png"
+    },
+    "rehatched/quests/SW11_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "10c1413f7e82e9f0677988665e390affab1c22b98210027a1edc040636cbbbf1",
+      "master": "art/siege-vacuum.png"
+    },
+    "rehatched/quests/SW11_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "4ace180244c7766ba95d7f11c71b96a35d4b95eddb10ac21746247525f983051",
+      "master": "art/siege-vacuum.png"
+    },
+    "rehatched/quests/SW12_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "2d561a93c04439b56aa273c87f3394c713ad428e8bf89f5c191f9ac891cac56e",
+      "master": "art/siege-jars.png"
+    },
+    "rehatched/quests/SW12_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "43f17dac3bea894b68c20e79b23bbcb58bcbad6120f09bb2500e13dc6fe8381f",
+      "master": "art/siege-jars.png"
+    }
+  },
+  "originalPixelsModified": true,
+  "engineRenderingVerified": false,
+  "releaseArt": "Rehatched NXT 0.5.2. Source traces describe historical input. The installed texture hashes and dimensions are in asset-manifest.json.",
+  "fallbackCount": {
+    "icons": 0,
+    "illustrations": 0
+  },
+  "policy": "Rehatched NXT 0.5.2. Source traces describe historical input. The installed texture hashes and dimensions are in asset-manifest.json."
+}

@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "output": [
+    "18 zoom and viewport combinations, registered 4K coverage, edge alpha and detail fallback passed.",
+    "actual zoom=1",
+    "standard meshes=185 triangles=19700 boxes=274 labels=1",
+    "verified center selections=327",
+    "actual zoom=0.65",
+    "overview meshes=246 triangles=19634 boxes=342 labels=1",
+    "verified center selections=417",
+    "actual zoom=2.25",
+    "detail meshes=43 triangles=15136 boxes=72 labels=10",
+    "verified center selections=27",
+    "Verified 16 live tier, identity and condition changes in place.",
+    "All three 40-frame stronghold strips, damaged site, long name, wide range, capture loss, late/empty replacement covered.",
+    "OK total selections=780 view events=85 sprite lookups=63"
+  ],
+  "asan_ubsan": true,
+  "scope": "Compile the complete production planet widget against a small test-only API.\n\nChecks input mapping, state changes, finite geometry, UV/index bounds and source\npaths. The substitute uses an identity transform, approximate font metrics and\nsimulated capture. Run Unreal for real Slate layout, focus, DPI and GPU output.\n"
+}

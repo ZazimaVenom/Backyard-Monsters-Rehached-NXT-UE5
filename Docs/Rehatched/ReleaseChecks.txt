@@ -1,0 +1,176 @@
+Checking check_baseline.py
+{
+  "map_access_production_changes": 3,
+  "map_access_test_changes": 2,
+  "map_access_data_changes": 2,
+  "audio": 202,
+  "waves": 101,
+  "gameplay_and_network_source": 135,
+  "game_rules_and_world": 24,
+  "unchanged_gameplay_tests": 106,
+  "replaced_images": 1341,
+  "new_images": 958
+}
+Checking validate_source.py
+PASS: offline source/asset validation only
+85086 checks; 7661 assets; 140 surface building records; 135 Inferno building records; 28 monster records
+WARNING: Surface catalog records without usable building art: 112, 122, 123, 124, 125, 126, 128, 130. This warning applies only to catalog.buildings; separate Inferno definitions are checked independently.
+WARNING: Unreal Engine compilation, editor import, packaged gameplay, network security and 100-client/5,000-bot performance were NOT tested by this script.
+Unreal compilation and runtime tests: NOT RUN
+Checking check_board_buildings.py
+PASS: 254 dedicated build cards, including 10 local overrides.
+PASS: 592 native building levels, 8880 placement and health states, including all subsidiary layers and cleanup.
+Checking check_board_effects.py
+PASS: 38 native FX descriptors, 580 cell bounds, loading retry, padded and invalid layouts.
+Checking check_board_units.py
+PASS 58 Rehatched sheets, 2082 native Board UV samples, death timing, worker boosts, realm switch and battle visibility.
+Checking check_buildings.py
+test_dedicated_menu_art (__main__.BuildingVisualTests.test_dedicated_menu_art) ... ok
+test_images_and_clocks (__main__.BuildingVisualTests.test_images_and_clocks) ... ok
+test_native_levels (__main__.BuildingVisualTests.test_native_levels) ... ok
+test_registration_matches_051 (__main__.BuildingVisualTests.test_registration_matches_051) ... ok
+test_states (__main__.BuildingVisualTests.test_states) ... ok
+test_texture_density (__main__.BuildingVisualTests.test_texture_density) ... ok
+test_twig_patches (__main__.BuildingVisualTests.test_twig_patches) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 9.040s
+
+OK
+Checking check_damage.py
+test_decal_coverage_and_ruins (__main__.DamageChecks.test_decal_coverage_and_ruins) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 5.964s
+
+OK
+Checking check_effects.py
+....
+----------------------------------------------------------------------
+Ran 4 tests in 1.592s
+
+OK
+Checking check_frontier_widget.py
+PASS: 5 marker clicks, 18 texture paths, miniature, key, wheel, drag and capture loss. Offline Slate substitute only.
+Checking check_hud.py
+test_alpha_and_geometry (__main__.HUDChecks.test_alpha_and_geometry) ... ok
+test_complete_high_density_pack (__main__.HUDChecks.test_complete_high_density_pack) ... ok
+test_distinguishable_states (__main__.HUDChecks.test_distinguishable_states) ... ok
+test_editable_controls (__main__.HUDChecks.test_editable_controls) ... ok
+test_frame_corners_leave_room_for_fillers (__main__.HUDChecks.test_frame_corners_leave_room_for_fillers) ... ok
+test_logical_brush_size_and_quest_lines (__main__.HUDChecks.test_logical_brush_size_and_quest_lines) ... ok
+test_native_bindings_and_logo (__main__.HUDChecks.test_native_bindings_and_logo) ... ok
+test_placement_coverage (__main__.HUDChecks.test_placement_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.565s
+
+OK
+Checking check_map.py
+test_buff_and_damage_strip_uv_layout (__main__.MapChecks.test_buff_and_damage_strip_uv_layout) ... ok
+test_cavern_registration (__main__.MapChecks.test_cavern_registration) ... ok
+test_cavern_roles_and_region (__main__.MapChecks.test_cavern_roles_and_region) ... ok
+test_landscape_registration_and_fine_detail (__main__.MapChecks.test_landscape_registration_and_fine_detail) ... ok
+test_site_and_terrain_slots (__main__.MapChecks.test_site_and_terrain_slots) ... ok
+test_site_tiers_and_tribes (__main__.MapChecks.test_site_tiers_and_tribes) ... ok
+test_uhd_coverage_and_budget (__main__.MapChecks.test_uhd_coverage_and_budget) ... ok
+test_zoom_crop_registration (__main__.MapChecks.test_zoom_crop_registration) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.093s
+
+OK
+Checking check_planner_widget.py
+PASS: Native planner at all 3 zoom steps, tier aspect, 113 dedicated fallback thumbnails, range, drag, move and cancel. Offline Slate substitute only.
+Checking check_quests.py
+PASS 98 missions, 196 distinct native icons and detail illustrations. No fallback bindings.
+Checking check_runtime.py
+{'hud': 298, 'units': 492, 'rewards': 352, 'buildings': 880, 'effects': 49, 'map': 202, 'terrain': 26, 'NXT audio': 101} empty masks ['source_client/shapes/59.png']
+PASS 2400 unique runtime packages, 1871 distinct direct or data references. Dynamic selections are checked by the Board and widget tests.
+Checking check_slate_sizes.py
+4 Slate image-size checks passed.
+2299 Slate image-size checks passed.
+Checking check_terrain.py
+387096 board placements passed using the production C++ on math adapters.
+derived/terrain wrap-X 3.027 mean internal step 2.714
+derived/terrain wrap-Y 2.848 mean internal step 2.874
+derived/terrain mean centre one-texel contrast 1.402
+derived/inferno/terrain wrap-X 1.014 mean internal step 1.027
+derived/inferno/terrain wrap-Y 1.254 mean internal step 1.151
+derived/inferno/terrain mean centre one-texel contrast 0.755
+Both 6144 x 4096 clearings, two 4096 x 2048 margins, four wrap seams and 22 UHD terrain samples passed.
+Checking check_tiers.py
+PASS 592 building levels. All 338 successive upgrades in 63 level chains have distinct decoded artwork. All 96 fitted and totem textures are bound.
+Checking check_uhd.py
+buildings     880    83,044,518 ->  334,717,254 pixels
+effects        49     3,264,823 ->   36,688,834 pixels
+hud           298     5,709,545 ->   35,433,402 pixels
+map           202    19,128,119 ->  127,254,780 pixels
+rewards       352    18,214,624 ->   74,898,041 pixels
+terrain        26     4,585,728 ->   74,148,864 pixels
+units         492    51,516,620 ->  255,721,264 pixels
+PASS 2299/2299 larger on both axes. 185,463,977 -> 938,862,439 pixels, 5.06x. All decoded as RGBA8 would take 3.498 GiB, excluding overhead.
+PASS 187904 projected sample bounds including reversed UVs. Unreal shader compilation remains a platform test.
+Checking check_units.py
+test_airborne_and_cloak_registration (__main__.UnitArtChecks.test_airborne_and_cloak_registration) ... ok
+test_client_bindings (__main__.UnitArtChecks.test_client_bindings) ... ok
+test_every_physical_cell (__main__.UnitArtChecks.test_every_physical_cell) ... ok
+test_overview_silhouettes (__main__.UnitArtChecks.test_overview_silhouettes) ... ok
+test_pose_timing_and_screen_heading (__main__.UnitArtChecks.test_pose_timing_and_screen_heading) ... ok
+test_size_budget_and_inventory (__main__.UnitArtChecks.test_size_budget_and_inventory) ... ok
+test_special_characters_and_cargo (__main__.UnitArtChecks.test_special_characters_and_cargo) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.915s
+
+OK
+Checking test_maproom_source.py
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.308s
+
+OK
+Checking test_ui_layout_assets.py
+test_all_ui_png_dimensions_match_original_source_and_are_importable (__main__.UILayoutAssetTests.test_all_ui_png_dimensions_match_original_source_and_are_importable) ... ok
+test_canonical_resource_bars_agree_with_retained_ui_provenance (__main__.UILayoutAssetTests.test_canonical_resource_bars_agree_with_retained_ui_provenance) ... ok
+test_logo_preserves_original_wide_aspect_before_texture_readiness (__main__.UILayoutAssetTests.test_logo_preserves_original_wide_aspect_before_texture_readiness) ... ok
+test_stretchable_skin_sizes_match_original_ui (__main__.UILayoutAssetTests.test_stretchable_skin_sizes_match_original_ui) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.055s
+
+OK
+Checking check_automation_overloads.py
+Original expression: ambiguous overload reproduced
+30 worker-cell assertions, 0 failures
+{"passed": true, "source_sha256": "be911858a9c7ecd943ce85ed5e887eff40559532e21421f5b8f0ac42283bc794", "unreal_execution": false}
+Checking check_planet_hud.py
+{
+  "result": "PASS",
+  "output": "531 planet HUD assertions passed",
+  "icons": 14,
+  "viewport_dpi_combinations": 120,
+  "scope": "Compile the production Map Room selection, details, command, quote and\ncontrol-scale methods. The clock, locale, modal navigation, pointer wrapper\nand command transport are substituted. This does not paint or compile Slate."
+}
+Checking check_planet_widget.py
+{
+  "result": "PASS",
+  "output": [
+    "18 zoom and viewport combinations, registered 4K coverage, edge alpha and detail fallback passed.",
+    "actual zoom=1",
+    "standard meshes=185 triangles=19700 boxes=274 labels=1",
+    "verified center selections=327",
+    "actual zoom=0.65",
+    "overview meshes=246 triangles=19634 boxes=342 labels=1",
+    "verified center selections=417",
+    "actual zoom=2.25",
+    "detail meshes=43 triangles=15136 boxes=72 labels=10",
+    "verified center selections=27",
+    "Verified 16 live tier, identity and condition changes in place.",
+    "All three 40-frame stronghold strips, damaged site, long name, wide range, capture loss, late/empty replacement covered.",
+    "OK total selections=780 view events=85 sprite lookups=63"
+  ],
+  "asan_ubsan": false,
+  "scope": "Compile the complete production planet widget against a small test-only API.\n\nChecks input mapping, state changes, finite geometry, UV/index bounds and source\npaths. The substitute uses an identity transform, approximate font metrics and\nsimulated capture. Run Unreal for real Slate layout, focus, DPI and GPU output.\n"
+}
+All selected offline checks passed.

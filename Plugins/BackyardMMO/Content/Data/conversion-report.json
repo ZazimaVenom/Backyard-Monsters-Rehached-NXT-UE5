@@ -1,0 +1,30 @@
+{
+  "assetFiles": 7661,
+  "importableAssets": 7549,
+  "sourceBytes": 1136017105,
+  "buildings": 140,
+  "buildingLevels": 327,
+  "monsters": 28,
+  "sprites": 65,
+  "conversionIssues": 15,
+  "originalVisualAudioFontFiles": 6273,
+  "originalAssetsMapped": 6273,
+  "missingBuildingTextures": [
+    112,
+    122,
+    123,
+    124,
+    125,
+    126,
+    128,
+    130
+  ],
+  "originalCatalogCounts": {
+    "YARD_PROPS.as": 140,
+    "INFERNOYARDPROPS.as": 135,
+    "OUTPOST_YARD_PROPS.as": 135
+  },
+  "runtimeAssets": 2400,
+  "runtimeTextures": 2299,
+  "runtimeWaves": 101
+}

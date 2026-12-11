@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "code": "creatureCarnage",
+  "title": {
+    "texture": "events/creatureCarnage/creatureCarnage_logo.v3.png",
+    "pixelWidth": 141,
+    "pixelHeight": 33,
+    "sha256": "baa74761e66b22209bbb42146e6c0eefc2959c2062b5b9e250dbd2d48a55b3fe",
+    "bytes": 17386,
+    "source": "server/public/assets/events/creatureCarnage/creatureCarnage_logo.v3.png",
+    "originalSourceSha256": "262940817e994effcd0dde73ebdef1cb198f6eaaa81f9163529070bdec20cd3c"
+  },
+  "illustration": {
+    "texture": "events/creatureCarnage/creatureCarnage_event.v3.png",
+    "pixelWidth": 96,
+    "pixelHeight": 80,
+    "sha256": "17a49b9772ab2ec371076cb13eb30ca78eee595d83e022f38689e55e63ed5189",
+    "bytes": 79716,
+    "source": "server/public/assets/events/creatureCarnage/creatureCarnage_event.v3.png",
+    "originalSourceSha256": "f6a5be8cccdfe01e6d1d39bbc3fb21ad4d2fc44f22582009a48f2aef513e60d7"
+  },
+  "reward": {
+    "texture": "popups/front_page/fp_event1reward.v2.jpg",
+    "pixelWidth": 620,
+    "pixelHeight": 340,
+    "sha256": "cd8e3d0db52bf531effb2ffb1ad6b1ad3c0ba50255795af6f2b0fe3ba44ff76d",
+    "bytes": 473418,
+    "source": "server/public/assets/popups/front_page/fp_event1reward.v2.jpg",
+    "originalSourceSha256": "2c45823d1c90125306729274e0d21567898c1ad35dc129d3a7d03531617b59bc"
+  },
+  "rewardPortrait": {
+    "texture": "popups/monster16.v2.png",
+    "pixelWidth": 150,
+    "pixelHeight": 125,
+    "sha256": "449c34c508fe28379d8b75868f68c65e1c38ae45ca38ec44353fcf43601b4173",
+    "bytes": 143061,
+    "source": "server/public/assets/popups/monster16.v2.png",
+    "originalSourceSha256": "1c339a8607e9308628ec947eca766726f0b89ce1943751ca5ec0f0779c936d3d"
+  },
+  "start": {
+    "texture": "popups/front_page/fp_event1start.v2.jpg",
+    "pixelWidth": 620,
+    "pixelHeight": 340,
+    "sha256": "9b6a27cd8624aad4bdef6d9b814c08449a794dd2b5fca0ba08ae235318204cdd",
+    "bytes": 488927,
+    "source": "server/public/assets/popups/front_page/fp_event1start.v2.jpg",
+    "originalSourceSha256": "3675061c6538254a0829231138d7cdce224c51e4ce0bfca0ccdec2e97ef0346c"
+  },
+  "end": {
+    "texture": "popups/front_page/fp_event1end.v2.jpg",
+    "pixelWidth": 620,
+    "pixelHeight": 340,
+    "sha256": "383fb2c00673b7c9a9ac0bb10fe5d0b5dd7ee7089a4410592db6de16073c43dd",
+    "bytes": 347269,
+    "source": "server/public/assets/popups/front_page/fp_event1end.v2.jpg",
+    "originalSourceSha256": "2c45823d1c90125306729274e0d21567898c1ad35dc129d3a7d03531617b59bc"
+  },
+  "promo1": {
+    "texture": "popups/front_page/fp_event1pop1.v2.jpg",
+    "pixelWidth": 620,
+    "pixelHeight": 340,
+    "sha256": "8f2ef223c9c7ac5eff6cbf4b76af31b465f5739966f56438985d6d040570d2a5",
+    "bytes": 355359,
+    "source": "server/public/assets/popups/front_page/fp_event1pop1.v2.jpg",
+    "originalSourceSha256": "7fe8118c34b0d3dd8ba1bf8fc17660105c648f79eff2a1e2563fcae61009a70c"
+  },
+  "promo2": {
+    "texture": "popups/front_page/fp_event1pop2.v2.jpg",
+    "pixelWidth": 620,
+    "pixelHeight": 340,
+    "sha256": "6ec7906da9ac8108ff160f838d6b8f261ac7f49ad9037b7212386a75d76535ed",
+    "bytes": 500282,
+    "source": "server/public/assets/popups/front_page/fp_event1pop2.v2.jpg",
+    "originalSourceSha256": "2c45823d1c90125306729274e0d21567898c1ad35dc129d3a7d03531617b59bc"
+  },
+  "promo3": {
+    "texture": "popups/front_page/fp_event1pop3.v2.jpg",
+    "pixelWidth": 620,
+    "pixelHeight": 340,
+    "sha256": "1b1172710e0a05a5ff40ac8a0e79a8a7a7cfd322dd96363ae75e62c15c51e421",
+    "bytes": 357918,
+    "source": "server/public/assets/popups/front_page/fp_event1pop3.v2.jpg",
+    "originalSourceSha256": "2c45823d1c90125306729274e0d21567898c1ad35dc129d3a7d03531617b59bc"
+  },
+  "sourceImageCount": 9,
+  "derivedImages": [],
+  "originalPixelsModified": true,
+  "engineRenderingVerified": false,
+  "nativeShell": {
+    "frame": "Existing original bone-frame composition from BYMHUD::BoneFrame",
+    "buttonTextures": [
+      "ui/stone1.png",
+      "ui/stone2.png",
+      "ui/stone3.png"
+    ]
+  },
+  "policy": "Rehatched NXT 0.5.2. Source traces describe historical input. The installed texture hashes and dimensions are in asset-manifest.json.",
+  "releaseArt": "Rehatched NXT 0.5.2. Source traces describe historical input. The installed texture hashes and dimensions are in asset-manifest.json."
+}

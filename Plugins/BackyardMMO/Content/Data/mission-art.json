@@ -1,0 +1,4768 @@
+{
+  "schema": 1,
+  "missions": [
+    {
+      "id": "U1",
+      "iconTexture": "rehatched/quests/U1_icon.png",
+      "imageTexture": "rehatched/quests/U1_detail.png",
+      "requestedIcon": "missionicon/cat_construction.png",
+      "requestedImage": "popups/nextlevel.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q13",
+      "paintedLevel": 0
+    },
+    {
+      "id": "T1",
+      "iconTexture": "rehatched/quests/T1_icon.png",
+      "imageTexture": "rehatched/quests/T1_detail.png",
+      "requestedIcon": "missionicon/icon_sniper.png",
+      "requestedImage": "popups/building-sniper.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/sniper.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "CR3",
+      "iconTexture": "rehatched/quests/CR3_icon.png",
+      "imageTexture": "rehatched/quests/CR3_detail.png",
+      "requestedIcon": "missionicon/icon_housing.png",
+      "requestedImage": "popups/building-housing.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/housing.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "C18",
+      "iconTexture": "rehatched/quests/C18_icon.png",
+      "imageTexture": "rehatched/quests/C18_detail.png",
+      "requestedIcon": "missionicon/icon_flinger.png",
+      "requestedImage": "popups/building-flinger.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/flinger.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "C17",
+      "iconTexture": "rehatched/quests/C17_icon.png",
+      "imageTexture": "rehatched/quests/C17_detail.png",
+      "requestedIcon": "missionicon/icon_maproom.png",
+      "requestedImage": "popups/building-map.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/maproom.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "WM1",
+      "iconTexture": "rehatched/quests/WM1_icon.png",
+      "imageTexture": "rehatched/quests/WM1_detail.png",
+      "requestedIcon": "missionicon/icon_tribe_legonnaire.png",
+      "requestedImage": "popups/tribe_legionnaire.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "popups/tribe_legionnaire.v2.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "CR2",
+      "iconTexture": "rehatched/quests/CR2_icon.png",
+      "imageTexture": "rehatched/quests/CR2_detail.png",
+      "requestedIcon": "missionicon/icon_hatchery.png",
+      "requestedImage": "popups/building-hatchery.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/hatchery.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "C3",
+      "iconTexture": "rehatched/quests/C3_icon.png",
+      "imageTexture": "rehatched/quests/C3_detail.png",
+      "requestedIcon": "missionicon/icon_nextlevel.png",
+      "requestedImage": "popups/nextlevel2.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/new3",
+      "paintedLevel": 0
+    },
+    {
+      "id": "M1",
+      "iconTexture": "rehatched/quests/M1_icon.png",
+      "imageTexture": "rehatched/quests/M1_detail.png",
+      "requestedIcon": "missionicon/icon_mushroomsoup.png",
+      "requestedImage": "popups/mushroomsoup.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q7",
+      "paintedLevel": 0
+    },
+    {
+      "id": "T2",
+      "iconTexture": "rehatched/quests/T2_icon.png",
+      "imageTexture": "rehatched/quests/T2_detail.png",
+      "requestedIcon": "missionicon/icon_cannon.png",
+      "requestedImage": "popups/building-cannon.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/cannon.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "S1",
+      "iconTexture": "rehatched/quests/S1_icon.png",
+      "imageTexture": "rehatched/quests/S1_detail.png",
+      "requestedIcon": "missionicon/icon_storage.png",
+      "requestedImage": "popups/building-storage.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/storage.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "C13",
+      "iconTexture": "rehatched/quests/C13_icon.png",
+      "imageTexture": "rehatched/quests/C13_detail.png",
+      "requestedIcon": "missionicon/icon_TH-L2.png",
+      "requestedImage": "popups/building-townhall.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_townhall_2.png",
+      "paintedLevel": 2
+    },
+    {
+      "id": "WM2",
+      "iconTexture": "rehatched/quests/WM2_icon.png",
+      "imageTexture": "rehatched/quests/WM2_detail.png",
+      "requestedIcon": "missionicon/icon_tribe_kozu.png",
+      "requestedImage": "popups/tribe_kozu.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "popups/tribe_kozu.v2.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "CR1",
+      "iconTexture": "rehatched/quests/CR1_icon.png",
+      "imageTexture": "rehatched/quests/CR1_detail.png",
+      "requestedIcon": "missionicon/icon_monsterlocker.png",
+      "requestedImage": "popups/building-monsterlocker.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/locker.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "UC2",
+      "iconTexture": "rehatched/quests/UC2_icon.png",
+      "imageTexture": "rehatched/quests/UC2_detail.png",
+      "requestedIcon": "missionicon/icon_C2.png",
+      "requestedImage": "popups/monster2.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/octo.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "UC3",
+      "iconTexture": "rehatched/quests/UC3_icon.png",
+      "imageTexture": "rehatched/quests/UC3_detail.png",
+      "requestedIcon": "missionicon/icon_C3.png",
+      "requestedImage": "popups/monster3.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/bolt.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "UC4",
+      "iconTexture": "rehatched/quests/UC4_icon.png",
+      "imageTexture": "rehatched/quests/UC4_detail.png",
+      "requestedIcon": "missionicon/icon_C4.png",
+      "requestedImage": "popups/monster4.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/fink.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "C9",
+      "iconTexture": "rehatched/quests/C9_icon.png",
+      "imageTexture": "rehatched/quests/C9_detail.png",
+      "requestedIcon": "missionicon/icon_B1-L3.png",
+      "requestedImage": "popups/building-twig-L3.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_twig_2.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "C10",
+      "iconTexture": "rehatched/quests/C10_icon.png",
+      "imageTexture": "rehatched/quests/C10_detail.png",
+      "requestedIcon": "missionicon/icon_B2-L3.png",
+      "requestedImage": "popups/building-pebbles-L3.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_pebble_2.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "C11",
+      "iconTexture": "rehatched/quests/C11_icon.png",
+      "imageTexture": "rehatched/quests/C11_detail.png",
+      "requestedIcon": "missionicon/icon_B3-L3.png",
+      "requestedImage": "popups/building-putty-L3.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_putty_2.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "C12",
+      "iconTexture": "rehatched/quests/C12_icon.png",
+      "imageTexture": "rehatched/quests/C12_detail.png",
+      "requestedIcon": "missionicon/icon_B4-L3.png",
+      "requestedImage": "popups/building-goo-L3.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_goo_2.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "S2",
+      "iconTexture": "rehatched/quests/S2_icon.png",
+      "imageTexture": "rehatched/quests/S2_detail.png",
+      "requestedIcon": "missionicon/icon_storage.png",
+      "requestedImage": "popups/building-storage.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/surface_6_2.png",
+      "paintedLevel": 2
+    },
+    {
+      "id": "BK1",
+      "iconTexture": "rehatched/quests/BK1_icon.png",
+      "imageTexture": "rehatched/quests/BK1_detail.png",
+      "requestedIcon": "missionicon/icon_gatherer.png",
+      "requestedImage": "popups/gatherer.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q3",
+      "paintedLevel": 0
+    },
+    {
+      "id": "C4",
+      "iconTexture": "rehatched/quests/C4_icon.png",
+      "imageTexture": "rehatched/quests/C4_detail.png",
+      "requestedIcon": "missionicon/icon_B1-L3.png",
+      "requestedImage": "popups/building-twig-L3.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/surface_1_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "C5",
+      "iconTexture": "rehatched/quests/C5_icon.png",
+      "imageTexture": "rehatched/quests/C5_detail.png",
+      "requestedIcon": "missionicon/icon_B2-L3.png",
+      "requestedImage": "popups/building-pebbles-L3.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/surface_2_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "C6",
+      "iconTexture": "rehatched/quests/C6_icon.png",
+      "imageTexture": "rehatched/quests/C6_detail.png",
+      "requestedIcon": "missionicon/icon_B3-L3.png",
+      "requestedImage": "popups/building-putty-L3.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/surface_3_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "C7",
+      "iconTexture": "rehatched/quests/C7_icon.png",
+      "imageTexture": "rehatched/quests/C7_detail.png",
+      "requestedIcon": "missionicon/icon_B4-L3.png",
+      "requestedImage": "popups/building-goo-L3.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/surface_4_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "WM3",
+      "iconTexture": "rehatched/quests/WM3_icon.png",
+      "imageTexture": "rehatched/quests/WM3_detail.png",
+      "requestedIcon": "missionicon/icon_tribe_abunakki.png",
+      "requestedImage": "popups/tribe_abunakki.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "popups/tribe_abunakki.v2.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "S3",
+      "iconTexture": "rehatched/quests/S3_icon.png",
+      "imageTexture": "rehatched/quests/S3_detail.png",
+      "requestedIcon": "missionicon/icon_storage.png",
+      "requestedImage": "popups/building-storage.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_storage_2.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "C14",
+      "iconTexture": "rehatched/quests/C14_icon.png",
+      "imageTexture": "rehatched/quests/C14_detail.png",
+      "requestedIcon": "missionicon/icon_TH-L3.png",
+      "requestedImage": "popups/building-townhall-L3.v4.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_townhall_3.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "C51",
+      "iconTexture": "rehatched/quests/C51_icon.png",
+      "imageTexture": "rehatched/quests/C51_detail.png",
+      "requestedIcon": "missionicon/icon_catapult.png",
+      "requestedImage": "popups/building-catapult.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/catapult.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "S4",
+      "iconTexture": "rehatched/quests/S4_icon.png",
+      "imageTexture": "rehatched/quests/S4_detail.png",
+      "requestedIcon": "missionicon/icon_storage.png",
+      "requestedImage": "popups/building-storage.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/surface_6_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "S5",
+      "iconTexture": "rehatched/quests/S5_icon.png",
+      "imageTexture": "rehatched/quests/S5_detail.png",
+      "requestedIcon": "missionicon/icon_storage.png",
+      "requestedImage": "popups/building-storage.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_storage_3.png",
+      "paintedLevel": 5
+    },
+    {
+      "id": "UC5",
+      "iconTexture": "rehatched/quests/UC5_icon.png",
+      "imageTexture": "rehatched/quests/UC5_detail.png",
+      "requestedIcon": "missionicon/icon_C5.png",
+      "requestedImage": "popups/monster5.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/eyera.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "UC6",
+      "iconTexture": "rehatched/quests/UC6_icon.png",
+      "imageTexture": "rehatched/quests/UC6_detail.png",
+      "requestedIcon": "missionicon/icon_C6.png",
+      "requestedImage": "popups/monster6.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/ichi.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "UC7",
+      "iconTexture": "rehatched/quests/UC7_icon.png",
+      "imageTexture": "rehatched/quests/UC7_detail.png",
+      "requestedIcon": "missionicon/icon_C7.png",
+      "requestedImage": "popups/monster7.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/bandito.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "UC8",
+      "iconTexture": "rehatched/quests/UC8_icon.png",
+      "imageTexture": "rehatched/quests/UC8_detail.png",
+      "requestedIcon": "missionicon/icon_C8.png",
+      "requestedImage": "popups/monster8.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/fang.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "BK2",
+      "iconTexture": "rehatched/quests/BK2_icon.png",
+      "imageTexture": "rehatched/quests/BK2_detail.png",
+      "requestedIcon": "missionicon/icon_trenchcoat.png",
+      "requestedImage": "popups/trenchcoat.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q2",
+      "paintedLevel": 0
+    },
+    {
+      "id": "BL1",
+      "iconTexture": "rehatched/quests/BL1_icon.png",
+      "imageTexture": "rehatched/quests/BL1_detail.png",
+      "requestedIcon": "missionicon/icon_monsterjuice.png",
+      "requestedImage": "popups/monsterjuice.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q8",
+      "paintedLevel": 0
+    },
+    {
+      "id": "C15",
+      "iconTexture": "rehatched/quests/C15_icon.png",
+      "imageTexture": "rehatched/quests/C15_detail.png",
+      "requestedIcon": "missionicon/icon_TH-L4.png",
+      "requestedImage": "popups/building-townhall-L4.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_townhall_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "T3",
+      "iconTexture": "rehatched/quests/T3_icon.png",
+      "imageTexture": "rehatched/quests/T3_detail.png",
+      "requestedIcon": "missionicon/icon_tesla.png",
+      "requestedImage": "popups/building-tesla.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/tesla.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "UC9",
+      "iconTexture": "rehatched/quests/UC9_icon.png",
+      "imageTexture": "rehatched/quests/UC9_detail.png",
+      "requestedIcon": "missionicon/icon_C9.png",
+      "requestedImage": "popups/monster9.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/brain.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "UC10",
+      "iconTexture": "rehatched/quests/UC10_icon.png",
+      "imageTexture": "rehatched/quests/UC10_detail.png",
+      "requestedIcon": "missionicon/icon_C10.png",
+      "requestedImage": "popups/monster10.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/crabatron.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "UC11",
+      "iconTexture": "rehatched/quests/UC11_icon.png",
+      "imageTexture": "rehatched/quests/UC11_detail.png",
+      "requestedIcon": "missionicon/icon_C11.png",
+      "requestedImage": "popups/monster11.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/projectx.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "WM4",
+      "iconTexture": "rehatched/quests/WM4_icon.png",
+      "imageTexture": "rehatched/quests/WM4_detail.png",
+      "requestedIcon": "missionicon/icon_tribe_deadnaut.png",
+      "requestedImage": "popups/tribe_dreadnaut.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "popups/tribe_dreadnaut.v2.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "C16",
+      "iconTexture": "rehatched/quests/C16_icon.png",
+      "imageTexture": "rehatched/quests/C16_detail.png",
+      "requestedIcon": "missionicon/icon_TH-L5.png",
+      "requestedImage": "popups/building-townhall-L5.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/surface_townhall_5.png",
+      "paintedLevel": 5
+    },
+    {
+      "id": "UC13",
+      "iconTexture": "rehatched/quests/UC13_icon.png",
+      "imageTexture": "rehatched/quests/UC13_detail.png",
+      "requestedIcon": "missionicon/icon_C13.png",
+      "requestedImage": "popups/monster13.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/wormzer.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "UC12",
+      "iconTexture": "rehatched/quests/UC12_icon.png",
+      "imageTexture": "rehatched/quests/UC12_detail.png",
+      "requestedIcon": "missionicon/icon_C12.png",
+      "requestedImage": "popups/monster12.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/dave.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "BK3",
+      "iconTexture": "rehatched/quests/BK3_icon.png",
+      "imageTexture": "rehatched/quests/BK3_detail.png",
+      "requestedIcon": "missionicon/icon_wallstreet.png",
+      "requestedImage": "popups/wallstreet.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q0",
+      "paintedLevel": 0
+    },
+    {
+      "id": "BK4",
+      "iconTexture": "rehatched/quests/BK4_icon.png",
+      "imageTexture": "rehatched/quests/BK4_detail.png",
+      "requestedIcon": "missionicon/icon_mogul.png",
+      "requestedImage": "popups/mogul.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/new2",
+      "paintedLevel": 0
+    },
+    {
+      "id": "BL2",
+      "iconTexture": "rehatched/quests/BL2_icon.png",
+      "imageTexture": "rehatched/quests/BL2_detail.png",
+      "requestedIcon": "missionicon/icon_smoothie.png",
+      "requestedImage": "popups/smoothie.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q10",
+      "paintedLevel": 0
+    },
+    {
+      "id": "BL3",
+      "iconTexture": "rehatched/quests/BL3_icon.png",
+      "imageTexture": "rehatched/quests/BL3_detail.png",
+      "requestedIcon": "missionicon/icon_monstershake.png",
+      "requestedImage": "popups/monstershake.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q9",
+      "paintedLevel": 0
+    },
+    {
+      "id": "BL4",
+      "iconTexture": "rehatched/quests/BL4_icon.png",
+      "imageTexture": "rehatched/quests/BL4_detail.png",
+      "requestedIcon": "missionicon/icon_magarita.png",
+      "requestedImage": "popups/margarita.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q11",
+      "paintedLevel": 0
+    },
+    {
+      "id": "M4",
+      "iconTexture": "rehatched/quests/M4_icon.png",
+      "imageTexture": "rehatched/quests/M4_detail.png",
+      "requestedIcon": "missionicon/icon_mushroombooty.png",
+      "requestedImage": "popups/mushroombooty.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/new1",
+      "paintedLevel": 0
+    },
+    {
+      "id": "M2",
+      "iconTexture": "rehatched/quests/M2_icon.png",
+      "imageTexture": "rehatched/quests/M2_detail.png",
+      "requestedIcon": "missionicon/icon_mushroompizza.png",
+      "requestedImage": "popups/mushroompizza.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/new0",
+      "paintedLevel": 0
+    },
+    {
+      "id": "M5",
+      "iconTexture": "rehatched/quests/M5_icon.png",
+      "imageTexture": "rehatched/quests/M5_detail.png",
+      "requestedIcon": "missionicon/icon_mushroombling.png",
+      "requestedImage": "popups/mushroombling.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q6",
+      "paintedLevel": 0
+    },
+    {
+      "id": "M6",
+      "iconTexture": "rehatched/quests/M6_icon.png",
+      "imageTexture": "rehatched/quests/M6_detail.png",
+      "requestedIcon": "missionicon/icon_slotmachine.png",
+      "requestedImage": "popups/slotmachine.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q5",
+      "paintedLevel": 0
+    },
+    {
+      "id": "M3",
+      "iconTexture": "rehatched/quests/M3_icon.png",
+      "imageTexture": "rehatched/quests/M3_detail.png",
+      "requestedIcon": "missionicon/icon_burger.png",
+      "requestedImage": "popups/burger.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q4",
+      "paintedLevel": 0
+    }
+  ],
+  "ui": {
+    "detailFrame": {
+      "texture": "source_client/shapes/1.png",
+      "shape": 1,
+      "bounds": [
+        -0.5,
+        760.5,
+        -0.5,
+        520.5
+      ],
+      "pixelWidth": 762,
+      "pixelHeight": 522
+    },
+    "check": {
+      "texture": "source_client/shapes/134.png",
+      "shape": 134,
+      "bounds": [
+        0,
+        20,
+        0,
+        16
+      ],
+      "pixelWidth": 21,
+      "pixelHeight": 17
+    },
+    "rowOn": {
+      "texture": "source_client/shapes/1911.png",
+      "shape": 1911,
+      "bounds": [
+        0,
+        350,
+        0,
+        32
+      ],
+      "pixelWidth": 351,
+      "pixelHeight": 33
+    },
+    "canvas": {
+      "texture": "source_client/shapes/1912.png",
+      "shape": 1912,
+      "bounds": [
+        0,
+        350,
+        0,
+        240
+      ],
+      "pixelWidth": 351,
+      "pixelHeight": 241
+    },
+    "canvasGlare": {
+      "texture": "source_client/shapes/1914.png",
+      "shape": 1914,
+      "bounds": [
+        0,
+        350,
+        0,
+        239.95
+      ],
+      "pixelWidth": 351,
+      "pixelHeight": 240
+    },
+    "canvasOutline": {
+      "texture": "source_client/shapes/1916.png",
+      "shape": 1916,
+      "bounds": [
+        -0.5,
+        350.5,
+        -0.5,
+        240.5
+      ],
+      "pixelWidth": 352,
+      "pixelHeight": 242
+    },
+    "border": {
+      "texture": "source_client/shapes/1919.png",
+      "shape": 1919,
+      "bounds": [
+        0,
+        380,
+        0,
+        276
+      ],
+      "pixelWidth": 381,
+      "pixelHeight": 277
+    },
+    "header": {
+      "texture": "source_client/shapes/1926.png",
+      "shape": 1926,
+      "bounds": [
+        0,
+        380,
+        0,
+        30
+      ],
+      "pixelWidth": 381,
+      "pixelHeight": 31
+    },
+    "arrowUp": {
+      "texture": "source_client/shapes/1930.png",
+      "shape": 1930,
+      "bounds": [
+        -10,
+        10,
+        -10,
+        7
+      ],
+      "pixelWidth": 21,
+      "pixelHeight": 18
+    },
+    "arrowDisabled": {
+      "texture": "source_client/shapes/1931.png",
+      "shape": 1931,
+      "bounds": [
+        -10,
+        10,
+        -10,
+        7
+      ],
+      "pixelWidth": 21,
+      "pixelHeight": 18
+    },
+    "toggleEnabled": {
+      "texture": "source_client/shapes/1935.png",
+      "shape": 1935,
+      "bounds": [
+        -1.2,
+        17.55,
+        -0.95,
+        17.8
+      ],
+      "pixelWidth": 19,
+      "pixelHeight": 19
+    },
+    "toggleClosed": {
+      "texture": "source_client/shapes/1936.png",
+      "shape": 1936,
+      "bounds": [
+        -1.2,
+        17.55,
+        -0.95,
+        17.8
+      ],
+      "pixelWidth": 19,
+      "pixelHeight": 19
+    },
+    "toggleWaiting": {
+      "texture": "source_client/shapes/1937.png",
+      "shape": 1937,
+      "bounds": [
+        -1.2,
+        17.55,
+        -0.95,
+        17.8
+      ],
+      "pixelWidth": 19,
+      "pixelHeight": 19
+    },
+    "toggleDown": {
+      "texture": "source_client/shapes/1938.png",
+      "shape": 1938,
+      "bounds": [
+        -1.2,
+        17.55,
+        -0.95,
+        17.8
+      ],
+      "pixelWidth": 19,
+      "pixelHeight": 19
+    },
+    "footer": {
+      "texture": "source_client/shapes/1945.png",
+      "shape": 1945,
+      "bounds": [
+        0,
+        380,
+        0,
+        42
+      ],
+      "pixelWidth": 381,
+      "pixelHeight": 43
+    },
+    "rowOff": {
+      "texture": "source_client/shapes/2567.png",
+      "shape": 2567,
+      "bounds": [
+        0,
+        350,
+        0,
+        32
+      ],
+      "pixelWidth": 351,
+      "pixelHeight": 33
+    },
+    "rowCollect": {
+      "texture": "source_client/shapes/2568.png",
+      "shape": 2568,
+      "bounds": [
+        0,
+        350,
+        0,
+        32
+      ],
+      "pixelWidth": 351,
+      "pixelHeight": 33
+    },
+    "rowPriority": {
+      "texture": "source_client/shapes/2569.png",
+      "shape": 2569,
+      "bounds": [
+        0,
+        350,
+        0,
+        32
+      ],
+      "pixelWidth": 351,
+      "pixelHeight": 33
+    },
+    "readyIconCover": {
+      "texture": "source_client/shapes/2574.png",
+      "shape": 2574,
+      "bounds": [
+        0,
+        40,
+        0.15,
+        32.15
+      ],
+      "pixelWidth": 41,
+      "pixelHeight": 33
+    },
+    "disabledOverlay": {
+      "texture": "source_client/shapes/2575.png",
+      "shape": 2575,
+      "bounds": [
+        0,
+        350,
+        0.15,
+        32.15
+      ],
+      "pixelWidth": 351,
+      "pixelHeight": 33
+    },
+    "rowOutline": {
+      "texture": "source_client/shapes/2576.png",
+      "shape": 2576,
+      "bounds": [
+        -1,
+        351,
+        -1,
+        33
+      ],
+      "pixelWidth": 353,
+      "pixelHeight": 35
+    },
+    "rewardTwigs": {
+      "texture": "source_client/shapes/2026.png",
+      "shape": 2026,
+      "bounds": [
+        -3,
+        55.5,
+        -10,
+        32.5
+      ],
+      "pixelWidth": 59,
+      "pixelHeight": 43
+    },
+    "rewardPebbles": {
+      "texture": "source_client/shapes/2029.png",
+      "shape": 2029,
+      "bounds": [
+        -3,
+        55.5,
+        -12,
+        32.5
+      ],
+      "pixelWidth": 59,
+      "pixelHeight": 45
+    },
+    "rewardPutty": {
+      "texture": "source_client/shapes/2030.png",
+      "shape": 2030,
+      "bounds": [
+        -3,
+        55.5,
+        -10,
+        32.5
+      ],
+      "pixelWidth": 59,
+      "pixelHeight": 43
+    },
+    "rewardGoo": {
+      "texture": "source_client/shapes/2031.png",
+      "shape": 2031,
+      "bounds": [
+        -0.5,
+        55.5,
+        -12,
+        32.5
+      ],
+      "pixelWidth": 57,
+      "pixelHeight": 45
+    },
+    "rewardShiny": {
+      "texture": "source_client/shapes/2032.png",
+      "shape": 2032,
+      "bounds": [
+        -0.5,
+        55.5,
+        -0.5,
+        32.5
+      ],
+      "pixelWidth": 57,
+      "pixelHeight": 34
+    }
+  },
+  "layout": {
+    "width": 380,
+    "height": 208,
+    "rowWidthProperty": 340,
+    "rowArtWidth": 350,
+    "rowHeight": 32,
+    "rowPadding": 2,
+    "defaultSlots": 4,
+    "slotsWithoutPriority": 5,
+    "pendingRows": 10,
+    "priorityRows": 1,
+    "screenAnchor": "right bottom - 30 pixels",
+    "headerHeight": 30,
+    "rowNamePosition": [
+      42,
+      2
+    ],
+    "rowDescriptionPosition": [
+      42,
+      15.5
+    ],
+    "sourceDetailFrameSize": [
+      340,
+      410
+    ],
+    "toggleSeconds": 0.5
+  },
+  "sourceTrace": {
+    "shapes": {
+      "1": {
+        "bounds": [
+          -0.5,
+          760.5,
+          -0.5,
+          520.5
+        ]
+      },
+      "134": {
+        "bounds": [
+          0,
+          20,
+          0,
+          16
+        ]
+      },
+      "1911": {
+        "bounds": [
+          0,
+          350,
+          0,
+          32
+        ]
+      },
+      "1912": {
+        "bounds": [
+          0,
+          350,
+          0,
+          240
+        ]
+      },
+      "1914": {
+        "bounds": [
+          0,
+          350,
+          0,
+          239.95
+        ]
+      },
+      "1916": {
+        "bounds": [
+          -0.5,
+          350.5,
+          -0.5,
+          240.5
+        ]
+      },
+      "1919": {
+        "bounds": [
+          0,
+          380,
+          0,
+          276
+        ]
+      },
+      "1926": {
+        "bounds": [
+          0,
+          380,
+          0,
+          30
+        ]
+      },
+      "1930": {
+        "bounds": [
+          -10,
+          10,
+          -10,
+          7
+        ]
+      },
+      "1931": {
+        "bounds": [
+          -10,
+          10,
+          -10,
+          7
+        ]
+      },
+      "1935": {
+        "bounds": [
+          -1.2,
+          17.55,
+          -0.95,
+          17.8
+        ]
+      },
+      "1936": {
+        "bounds": [
+          -1.2,
+          17.55,
+          -0.95,
+          17.8
+        ]
+      },
+      "1937": {
+        "bounds": [
+          -1.2,
+          17.55,
+          -0.95,
+          17.8
+        ]
+      },
+      "1938": {
+        "bounds": [
+          -1.2,
+          17.55,
+          -0.95,
+          17.8
+        ]
+      },
+      "1945": {
+        "bounds": [
+          0,
+          380,
+          0,
+          42
+        ]
+      },
+      "2026": {
+        "bounds": [
+          -3,
+          55.5,
+          -10,
+          32.5
+        ]
+      },
+      "2029": {
+        "bounds": [
+          -3,
+          55.5,
+          -12,
+          32.5
+        ]
+      },
+      "2030": {
+        "bounds": [
+          -3,
+          55.5,
+          -10,
+          32.5
+        ]
+      },
+      "2031": {
+        "bounds": [
+          -0.5,
+          55.5,
+          -12,
+          32.5
+        ]
+      },
+      "2032": {
+        "bounds": [
+          -0.5,
+          55.5,
+          -0.5,
+          32.5
+        ]
+      },
+      "2567": {
+        "bounds": [
+          0,
+          350,
+          0,
+          32
+        ]
+      },
+      "2568": {
+        "bounds": [
+          0,
+          350,
+          0,
+          32
+        ]
+      },
+      "2569": {
+        "bounds": [
+          0,
+          350,
+          0,
+          32
+        ]
+      },
+      "2574": {
+        "bounds": [
+          0,
+          40,
+          0.15,
+          32.15
+        ]
+      },
+      "2575": {
+        "bounds": [
+          0,
+          350,
+          0.15,
+          32.15
+        ]
+      },
+      "2576": {
+        "bounds": [
+          -1,
+          351,
+          -1,
+          33
+        ]
+      }
+    },
+    "sprites": {
+      "2": {
+        "frames": [
+          {
+            "1": {
+              "id": 1,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "135": {
+        "frames": [
+          {
+            "1": {
+              "id": 134,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "1913": {
+        "frames": [
+          {
+            "1": {
+              "id": 1911,
+              "matrix": [
+                1,
+                0,
+                0,
+                7.5,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 1912,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "1915": {
+        "frames": [
+          {
+            "1": {
+              "id": 1914,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "1917": {
+        "frames": [
+          {
+            "1": {
+              "id": 1913,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "canvas"
+            },
+            "3": {
+              "id": 1915,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "glare"
+            },
+            "5": {
+              "id": 1916,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "1922": {
+        "frames": [
+          {
+            "1": {
+              "id": 1919,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 1921,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "1929": {
+        "frames": [
+          {
+            "1": {
+              "id": 1926,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 1928,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "1934": {
+        "frames": [
+          {
+            "1": {
+              "id": 1930,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 1931,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 1932,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 1933,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {
+          "1": "on1",
+          "2": "off1",
+          "3": "on2",
+          "4": "off2"
+        }
+      },
+      "1941": {
+        "frames": [
+          {
+            "2": {
+              "id": 1935,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "2": {
+              "id": 1936,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "2": {
+              "id": 1937,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "2": {
+              "id": 1938,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "2": {
+              "id": 1939,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "2": {
+              "id": 1940,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "2": {
+              "id": 1937,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "2": {
+              "id": 1938,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {
+          "1": "on1",
+          "2": "close1",
+          "3": "wait1",
+          "4": "down1",
+          "5": "on2",
+          "6": "close2",
+          "7": "wait2",
+          "8": "down2"
+        }
+      },
+      "1943": {
+        "frames": [
+          {
+            "1": {
+              "id": 1917,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                16,
+                30
+              ],
+              "name": "mcScreen"
+            },
+            "7": {
+              "id": 1922,
+              "matrix": [
+                0.999969482421875,
+                0,
+                0,
+                1,
+                0,
+                4
+              ],
+              "name": "border"
+            },
+            "9": {
+              "id": 1924,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                16,
+                30
+              ],
+              "name": "mcMask"
+            },
+            "11": {
+              "id": 1929,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "header"
+            },
+            "13": {
+              "id": 1934,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                340,
+                16
+              ],
+              "name": "arrowUp"
+            },
+            "15": {
+              "id": 1934,
+              "matrix": [
+                -1,
+                0,
+                0,
+                -1,
+                322,
+                13
+              ],
+              "name": "arrowDown"
+            },
+            "17": {
+              "id": 1941,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                355.85,
+                6
+              ],
+              "name": "mcToggle"
+            },
+            "20": {
+              "id": 1942,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                78,
+                7
+              ],
+              "name": "tTitle"
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "1947": {
+        "frames": [
+          {
+            "1": {
+              "id": 1945,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 1946,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "1948": {
+        "frames": [
+          {
+            "1": {
+              "id": 1910,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "clipDepth": 25
+            },
+            "2": {
+              "id": 1943,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "frame"
+            },
+            "23": {
+              "id": 1947,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                130
+              ],
+              "name": "footer"
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "2039": {
+        "frames": [
+          {
+            "2": {
+              "id": 2026,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "3": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "name": "tValue"
+            },
+            "4": {
+              "id": 2028,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                15.5,
+                1
+              ],
+              "name": "tTitle"
+            }
+          },
+          {
+            "2": {
+              "id": 2029,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "3": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "name": "tValue"
+            },
+            "4": {
+              "id": 2028,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                15.5,
+                1
+              ],
+              "name": "tTitle"
+            }
+          },
+          {
+            "2": {
+              "id": 2030,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "3": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "name": "tValue"
+            },
+            "4": {
+              "id": 2028,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                15.5,
+                1
+              ],
+              "name": "tTitle"
+            }
+          },
+          {
+            "2": {
+              "id": 2031,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "3": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "name": "tValue"
+            },
+            "4": {
+              "id": 2028,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                15.5,
+                1
+              ],
+              "name": "tTitle"
+            }
+          },
+          {
+            "1": {
+              "id": 2032,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "2": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "ratio": 4,
+              "name": "tValue"
+            },
+            "3": {
+              "id": 2033,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                2.75,
+                1
+              ],
+              "ratio": 4,
+              "name": "tTitle"
+            }
+          },
+          {
+            "1": {
+              "id": 2034,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "2": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "ratio": 4,
+              "name": "tValue"
+            },
+            "3": {
+              "id": 2033,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                2.75,
+                1
+              ],
+              "ratio": 4,
+              "name": "tTitle"
+            }
+          },
+          {
+            "2": {
+              "id": 2035,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "3": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "ratio": 6,
+              "name": "tValue"
+            },
+            "4": {
+              "id": 2028,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                15.5,
+                1
+              ],
+              "ratio": 6,
+              "name": "tTitle"
+            }
+          },
+          {
+            "2": {
+              "id": 2036,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "3": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "ratio": 6,
+              "name": "tValue"
+            },
+            "4": {
+              "id": 2028,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                15.5,
+                1
+              ],
+              "ratio": 6,
+              "name": "tTitle"
+            }
+          },
+          {
+            "2": {
+              "id": 2037,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "3": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "ratio": 6,
+              "name": "tValue"
+            },
+            "4": {
+              "id": 2028,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                15.5,
+                1
+              ],
+              "ratio": 6,
+              "name": "tTitle"
+            }
+          },
+          {
+            "2": {
+              "id": 2038,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "3": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "ratio": 6,
+              "name": "tValue"
+            },
+            "4": {
+              "id": 2028,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                15.5,
+                1
+              ],
+              "ratio": 6,
+              "name": "tTitle"
+            }
+          },
+          {
+            "1": {
+              "id": 2032,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "2": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "ratio": 10,
+              "name": "tValue"
+            },
+            "3": {
+              "id": 2033,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                2.75,
+                1
+              ],
+              "ratio": 10,
+              "name": "tTitle"
+            }
+          },
+          {
+            "1": {
+              "id": 2034,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "2": {
+              "id": 2027,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                3.25,
+                17
+              ],
+              "ratio": 10,
+              "name": "tValue"
+            },
+            "3": {
+              "id": 2033,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                2.75,
+                1
+              ],
+              "ratio": 10,
+              "name": "tTitle"
+            }
+          }
+        ],
+        "labels": {
+          "1": "twig",
+          "2": "pebble",
+          "3": "putty",
+          "4": "goo",
+          "5": "shiny",
+          "6": "time",
+          "7": "bone",
+          "8": "coal",
+          "9": "sulfur",
+          "10": "magma",
+          "11": "shiny2",
+          "12": "time2"
+        }
+      },
+      "2571": {
+        "frames": [
+          {
+            "1": {
+              "id": 1911,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 2567,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 2568,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 2569,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 97,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 2570,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 2568,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 2569,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {
+          "1": "on1",
+          "2": "off1",
+          "3": "collect1",
+          "4": "shiny1",
+          "5": "on2",
+          "6": "off2",
+          "7": "collect2",
+          "8": "shiny2"
+        }
+      },
+      "2577": {
+        "frames": [
+          {
+            "1": {
+              "id": 2571,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "bg"
+            },
+            "3": {
+              "id": 2572,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                2
+              ],
+              "name": "tName"
+            },
+            "4": {
+              "id": 2573,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                15.5
+              ],
+              "name": "tDesc"
+            },
+            "5": {
+              "id": 1188,
+              "matrix": [
+                0.379150390625,
+                0,
+                0,
+                0.375,
+                19.9,
+                16
+              ],
+              "name": "mcLoading"
+            },
+            "7": {
+              "id": 60,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "mcImage"
+            }
+          },
+          {
+            "1": {
+              "id": 2571,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "bg"
+            },
+            "3": {
+              "id": 2572,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                2
+              ],
+              "name": "tName"
+            },
+            "4": {
+              "id": 2573,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                15.5
+              ],
+              "name": "tDesc"
+            },
+            "5": {
+              "id": 1188,
+              "matrix": [
+                0.379150390625,
+                0,
+                0,
+                0.375,
+                19.9,
+                16
+              ],
+              "name": "mcLoading"
+            },
+            "7": {
+              "id": 60,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "mcImage"
+            },
+            "9": {
+              "id": 2574,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "10": {
+              "id": 135,
+              "matrix": [
+                1.4996185302734375,
+                0,
+                0,
+                1.4999847412109375,
+                4.9,
+                4
+              ],
+              "ratio": 1,
+              "name": "mcCheck"
+            }
+          },
+          {
+            "1": {
+              "id": 2571,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "bg"
+            },
+            "3": {
+              "id": 2572,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                2
+              ],
+              "name": "tName"
+            },
+            "4": {
+              "id": 2573,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                15.5
+              ],
+              "name": "tDesc"
+            },
+            "5": {
+              "id": 1188,
+              "matrix": [
+                0.379150390625,
+                0,
+                0,
+                0.375,
+                19.9,
+                16
+              ],
+              "name": "mcLoading"
+            },
+            "7": {
+              "id": 60,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "mcImage"
+            },
+            "9": {
+              "id": 2575,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            "10": {
+              "id": 135,
+              "matrix": [
+                1.4996185302734375,
+                0,
+                0,
+                1.4999847412109375,
+                4.9,
+                4
+              ],
+              "ratio": 1,
+              "name": "mcCheck",
+              "colorTransform": [
+                [
+                  0.5,
+                  0.5,
+                  0.5,
+                  1
+                ],
+                [
+                  81,
+                  81,
+                  81,
+                  0
+                ]
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 2571,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "bg"
+            },
+            "3": {
+              "id": 2572,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                2
+              ],
+              "name": "tName"
+            },
+            "4": {
+              "id": 2573,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                15.5
+              ],
+              "name": "tDesc"
+            },
+            "5": {
+              "id": 1188,
+              "matrix": [
+                0.379150390625,
+                0,
+                0,
+                0.375,
+                19.9,
+                16
+              ],
+              "name": "mcLoading"
+            },
+            "7": {
+              "id": 60,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "mcImage"
+            },
+            "9": {
+              "id": 2575,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "1": {
+              "id": 2571,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "bg"
+            },
+            "3": {
+              "id": 2572,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                2
+              ],
+              "name": "tName"
+            },
+            "4": {
+              "id": 2573,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                42,
+                15.5
+              ],
+              "name": "tDesc"
+            },
+            "5": {
+              "id": 1188,
+              "matrix": [
+                0.379150390625,
+                0,
+                0,
+                0.375,
+                19.9,
+                16
+              ],
+              "name": "mcLoading"
+            },
+            "7": {
+              "id": 60,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "name": "mcImage"
+            },
+            "9": {
+              "id": 2576,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "labels": {}
+      },
+      "2850": {
+        "frames": [
+          {
+            "1": {
+              "id": 2,
+              "matrix": [
+                0.4473724365234375,
+                0,
+                0,
+                0.7884521484375,
+                -170,
+                -205
+              ],
+              "name": "mcFrame"
+            },
+            "3": {
+              "id": 2848,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                -146,
+                -184
+              ],
+              "name": "tDescription"
+            },
+            "4": {
+              "id": 2024,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                -146,
+                29
+              ],
+              "name": "tHint"
+            },
+            "5": {
+              "id": 13,
+              "matrix": [
+                1.5384521484375,
+                0,
+                0,
+                1,
+                44,
+                150
+              ],
+              "name": "bCollect"
+            },
+            "8": {
+              "id": 2849,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                -148,
+                79
+              ],
+              "name": "tReward"
+            },
+            "9": {
+              "id": 2039,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                -146,
+                96
+              ],
+              "name": "R1"
+            },
+            "14": {
+              "id": 2039,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                -86.5,
+                96
+              ],
+              "name": "R2"
+            },
+            "19": {
+              "id": 2039,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                -27.5,
+                96
+              ],
+              "name": "R3"
+            },
+            "24": {
+              "id": 2039,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                31,
+                96
+              ],
+              "name": "R4"
+            },
+            "29": {
+              "id": 2039,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                89.95,
+                96
+              ],
+              "name": "R5"
+            },
+            "34": {
+              "id": 2040,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                -16.75,
+                147
+              ],
+              "name": "mcArrow"
+            },
+            "36": {
+              "id": 60,
+              "matrix": [
+                1,
+                0,
+                0,
+                1,
+                -74,
+                -137
+              ],
+              "name": "mcImage"
+            }
+          }
+        ],
+        "labels": {}
+      }
+    },
+    "text": {
+      "1942": {
+        "bounds": [
+          -2,
+          222.9,
+          -2,
+          23.85
+        ],
+        "flags": {
+          "HasText": true,
+          "WordWrap": false,
+          "Multiline": false,
+          "Password": false,
+          "ReadOnly": true,
+          "HasTextColor": true,
+          "HasMaxLength": false,
+          "HasFont": true,
+          "HasFontClass": false,
+          "AutoSize": false,
+          "HasLayout": true,
+          "NoSelect": true,
+          "Border": false,
+          "WasStatic": false,
+          "HTML": true,
+          "UseOutlines": true
+        },
+        "fontId": 31,
+        "fontPixels": 16,
+        "colorRGBA": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "align": 2,
+        "marginsIndentLeadingTwips": [
+          0,
+          0,
+          0,
+          40
+        ],
+        "variableName": "",
+        "authoredText": "<p align=\"center\"><font face=\"Groboldov\" size=\"16\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\"><b>&gt;QUESTS</b></font></p>"
+      },
+      "2024": {
+        "bounds": [
+          -2,
+          291,
+          -2,
+          54
+        ],
+        "flags": {
+          "HasText": true,
+          "WordWrap": true,
+          "Multiline": true,
+          "Password": false,
+          "ReadOnly": true,
+          "HasTextColor": true,
+          "HasMaxLength": false,
+          "HasFont": true,
+          "HasFontClass": false,
+          "AutoSize": false,
+          "HasLayout": true,
+          "NoSelect": true,
+          "Border": false,
+          "WasStatic": false,
+          "HTML": true,
+          "UseOutlines": true
+        },
+        "fontId": 36,
+        "fontPixels": 11,
+        "colorRGBA": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "align": 0,
+        "marginsIndentLeadingTwips": [
+          0,
+          0,
+          0,
+          40
+        ],
+        "variableName": "",
+        "authoredText": "<p align=\"left\"><font face=\"Verdana\" size=\"11\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Hint: </b><font face=\"Verdana\">Hint Quest Hint Quest Hint Quest Hint Quest Hint Quest Hint Quest Hint Quest Hint Quest Hint</font></font></p>"
+      },
+      "2027": {
+        "bounds": [
+          -2,
+          50,
+          -2,
+          13
+        ],
+        "flags": {
+          "HasText": true,
+          "WordWrap": true,
+          "Multiline": true,
+          "Password": false,
+          "ReadOnly": true,
+          "HasTextColor": true,
+          "HasMaxLength": false,
+          "HasFont": true,
+          "HasFontClass": false,
+          "AutoSize": false,
+          "HasLayout": true,
+          "NoSelect": true,
+          "Border": false,
+          "WasStatic": false,
+          "HTML": true,
+          "UseOutlines": true
+        },
+        "fontId": 36,
+        "fontPixels": 9,
+        "colorRGBA": [
+          51,
+          51,
+          51,
+          255
+        ],
+        "align": 2,
+        "marginsIndentLeadingTwips": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "variableName": "",
+        "authoredText": "<p align=\"center\"><font face=\"Verdana\" size=\"9\" color=\"#333333\" letterSpacing=\"0.000000\" kerning=\"0\"><b>000,000</b></font></p>"
+      },
+      "2028": {
+        "bounds": [
+          -2,
+          39.25,
+          -2,
+          12
+        ],
+        "flags": {
+          "HasText": true,
+          "WordWrap": true,
+          "Multiline": true,
+          "Password": false,
+          "ReadOnly": true,
+          "HasTextColor": true,
+          "HasMaxLength": false,
+          "HasFont": true,
+          "HasFontClass": false,
+          "AutoSize": false,
+          "HasLayout": true,
+          "NoSelect": true,
+          "Border": false,
+          "WasStatic": false,
+          "HTML": true,
+          "UseOutlines": true
+        },
+        "fontId": 36,
+        "fontPixels": 8,
+        "colorRGBA": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "align": 2,
+        "marginsIndentLeadingTwips": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "variableName": "",
+        "authoredText": "<p align=\"center\"><font face=\"Verdana\" size=\"8\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Pebbles</b></font></p>"
+      },
+      "2033": {
+        "bounds": [
+          -2,
+          51,
+          -2,
+          12
+        ],
+        "flags": {
+          "HasText": true,
+          "WordWrap": true,
+          "Multiline": true,
+          "Password": false,
+          "ReadOnly": true,
+          "HasTextColor": true,
+          "HasMaxLength": false,
+          "HasFont": true,
+          "HasFontClass": false,
+          "AutoSize": false,
+          "HasLayout": true,
+          "NoSelect": true,
+          "Border": false,
+          "WasStatic": false,
+          "HTML": true,
+          "UseOutlines": true
+        },
+        "fontId": 36,
+        "fontPixels": 8,
+        "colorRGBA": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "align": 2,
+        "marginsIndentLeadingTwips": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "variableName": "",
+        "authoredText": "<p align=\"center\"><font face=\"Verdana\" size=\"8\" color=\"#ffffff\" letterSpacing=\"0.000000\" kerning=\"1\"><b>Title</b></font></p>"
+      },
+      "2572": {
+        "bounds": [
+          -2,
+          308,
+          -2,
+          15.35
+        ],
+        "flags": {
+          "HasText": true,
+          "WordWrap": true,
+          "Multiline": true,
+          "Password": false,
+          "ReadOnly": true,
+          "HasTextColor": true,
+          "HasMaxLength": false,
+          "HasFont": true,
+          "HasFontClass": false,
+          "AutoSize": false,
+          "HasLayout": true,
+          "NoSelect": true,
+          "Border": false,
+          "WasStatic": false,
+          "HTML": true,
+          "UseOutlines": true
+        },
+        "fontId": 36,
+        "fontPixels": 11,
+        "colorRGBA": [
+          51,
+          51,
+          51,
+          255
+        ],
+        "align": 0,
+        "marginsIndentLeadingTwips": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "variableName": "",
+        "authoredText": "<p align=\"left\"><font face=\"Verdana\" size=\"11\" color=\"#333333\" letterSpacing=\"0.000000\" kerning=\"1\"><b>MISSION 1: </b></font></p>"
+      },
+      "2573": {
+        "bounds": [
+          -2,
+          308,
+          -2,
+          15.35
+        ],
+        "flags": {
+          "HasText": true,
+          "WordWrap": true,
+          "Multiline": true,
+          "Password": false,
+          "ReadOnly": true,
+          "HasTextColor": true,
+          "HasMaxLength": false,
+          "HasFont": true,
+          "HasFontClass": false,
+          "AutoSize": false,
+          "HasLayout": true,
+          "NoSelect": true,
+          "Border": false,
+          "WasStatic": false,
+          "HTML": true,
+          "UseOutlines": true
+        },
+        "fontId": 4,
+        "fontPixels": 11,
+        "colorRGBA": [
+          51,
+          51,
+          51,
+          255
+        ],
+        "align": 0,
+        "marginsIndentLeadingTwips": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "variableName": "",
+        "authoredText": "<p align=\"left\"><font face=\"Verdana\" size=\"11\" color=\"#333333\" letterSpacing=\"0.000000\" kerning=\"1\">Mission Description this can hold 40 chars</font></p>"
+      },
+      "2848": {
+        "bounds": [
+          -2,
+          290,
+          -2,
+          63
+        ],
+        "flags": {
+          "HasText": true,
+          "WordWrap": true,
+          "Multiline": true,
+          "Password": false,
+          "ReadOnly": true,
+          "HasTextColor": true,
+          "HasMaxLength": false,
+          "HasFont": true,
+          "HasFontClass": false,
+          "AutoSize": false,
+          "HasLayout": true,
+          "NoSelect": true,
+          "Border": false,
+          "WasStatic": false,
+          "HTML": true,
+          "UseOutlines": true
+        },
+        "fontId": 4,
+        "fontPixels": 12,
+        "colorRGBA": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "align": 0,
+        "marginsIndentLeadingTwips": [
+          0,
+          0,
+          0,
+          40
+        ],
+        "variableName": "",
+        "authoredText": "<p align=\"left\"><font face=\"Verdana\" size=\"12\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\">Quest Name Quest Name Quest Name Quest Name Quest Name</font></p>"
+      },
+      "2849": {
+        "bounds": [
+          -2,
+          291,
+          -2,
+          15.35
+        ],
+        "flags": {
+          "HasText": true,
+          "WordWrap": false,
+          "Multiline": false,
+          "Password": false,
+          "ReadOnly": true,
+          "HasTextColor": true,
+          "HasMaxLength": false,
+          "HasFont": true,
+          "HasFontClass": false,
+          "AutoSize": false,
+          "HasLayout": true,
+          "NoSelect": true,
+          "Border": false,
+          "WasStatic": false,
+          "HTML": true,
+          "UseOutlines": true
+        },
+        "fontId": 36,
+        "fontPixels": 11,
+        "colorRGBA": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "align": 0,
+        "marginsIndentLeadingTwips": [
+          0,
+          0,
+          0,
+          40
+        ],
+        "variableName": "",
+        "authoredText": "<p align=\"left\"><font face=\"Verdana\" size=\"11\" color=\"#000000\" letterSpacing=\"0.000000\" kerning=\"1\"><b>&gt;Reward:</b></font></p>"
+      }
+    }
+  },
+  "sourceFiles": {
+    "client/scripts/_assets/assets.swf": {
+      "sha256": "fee7571c96bd536ce32384b433ce88bdbacbf762cac5d51dc244ca8f57428820",
+      "bytes": 2242443
+    },
+    "client/scripts/UI_MISSIONMENU_CLIP.as": {
+      "sha256": "8088786f1c5fd09a21a361b953125d117069cec64aef35efb730dae9a9b338e6",
+      "bytes": 362
+    },
+    "client/scripts/UI_MISSIONS_ITEM_CLIP.as": {
+      "sha256": "974eeb126f1821ba86bec521bc7a685a70f0c5ca3679880a890149ea0fb404c7",
+      "bytes": 601
+    },
+    "client/scripts/MISSIONS_INFO_CLIP.as": {
+      "sha256": "d47ead0a20dbb1607a49beb92d367d25660c8d0d89973daa81111f05cdf5ea6b",
+      "bytes": 913
+    },
+    "client/scripts/com/monsters/missions/UI_MISSIONMENU.as": {
+      "sha256": "ba8c4ee210ddbacb800c1cda77d558ef35941d84fd0b8ceb2aa47455dae9959f",
+      "bytes": 25159
+    },
+    "client/scripts/com/monsters/missions/MISSIONS_ITEM.as": {
+      "sha256": "e9d95dd55912613f757e71754989c9ac3c7276e035d287187ab4da0994ec3375",
+      "bytes": 5076
+    },
+    "client/scripts/com/monsters/missions/MISSIONS_INFO.as": {
+      "sha256": "99d9b002cb7429f4b7d6b28fd49a68f33c2463f6592ce8c8e8102513854f1f70",
+      "bytes": 7670
+    },
+    "client/scripts/com/monsters/ui/UI_BOTTOM.as": {
+      "sha256": "8683d63e94f2d26371149ecb51670ed28ea245e8d96b849e5a51e43851140b8d",
+      "bytes": 7548
+    }
+  },
+  "inputs": {
+    "missionicon/cat_construction.png": {
+      "sha256": "1af86e97987c85ee1e2fff001b13d0a2b4228dd0fb1b620829054bad9c49fbc0",
+      "width": 120,
+      "height": 96,
+      "source": "server/public/assets/missionicon/cat_construction.png",
+      "originalSourceSha256": "0d541eb0ece0d11167032122e392c1a42189d77c0b0ccccf95914a487761d843"
+    },
+    "popups/nextlevel.v2.png": {
+      "sha256": "ed50a2c8ea61961e0edff74c3369c72dd01dc1487b2ce2af3e06184f9ac1e9e4",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/nextlevel.v2.png",
+      "originalSourceSha256": "f61ace96cd5bf677ce721c7a6ea172d6e96ab85843a48189a1a406fa23c78b7d"
+    },
+    "missionicon/icon_sniper.png": {
+      "sha256": "a9664eae077348bd281a1294712fceffb8df30856a905ded9b5cdae42e217d28",
+      "width": 120,
+      "height": 96,
+      "source": "server/public/assets/missionicon/icon_sniper.png",
+      "originalSourceSha256": "6dee33fd912e419a3b199c8fa653bfe8236c4e87a985494d707100560e296908"
+    },
+    "buildingthumbs/21.png": {
+      "sha256": "c46578d8c43f7c4a29c77f6059b7688d5da4d936d2a4112dda3041a5ea832639",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/21.png",
+      "originalSourceSha256": "979b7cb8184ca03f6343b2517e76373768cad7851c0faca84fdbecbfcdae8371"
+    },
+    "missionicon/icon_housing.png": {
+      "sha256": "9bec3feac35c0155aa1cc7a098409f297c443e37f6f6b7585f43854a5c90200a",
+      "width": 120,
+      "height": 96,
+      "source": "server/public/assets/missionicon/icon_housing.png",
+      "originalSourceSha256": "c926c6c4e0d8896d14c84602a9efee6f085ecd745a53d1ac4a6a2a511f1e92d2"
+    },
+    "popups/building-housing.png": {
+      "sha256": "3aa7fc769bc905b67422a94907afa75889c321f6db184d6d6d60a9f0c403e49d",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-housing.png",
+      "originalSourceSha256": "be3467708a7b37c0386bc39dd950d57fb9b9f548ad563a1f4e5141d3b356d944"
+    },
+    "missionicon/icon_flinger.png": {
+      "sha256": "66ce6abc66e75bc0b6c2f7afb7cc30e5ec6a8807489855749c567bbc7897350d",
+      "width": 120,
+      "height": 96,
+      "source": "server/public/assets/missionicon/icon_flinger.png",
+      "originalSourceSha256": "9b23fed680493dcde4317ca2df142f270bc273da55dc700f66f7bcb091104224"
+    },
+    "popups/building-flinger.png": {
+      "sha256": "384df13bceb4fa3186de8a3f9bd08b385b9e3c3968894562c2e5f399fe7ea403",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-flinger.png",
+      "originalSourceSha256": "ed45751e226a8bdc6b28a3ee1cc65bc6298a299d9126940963803d1921fefac4"
+    },
+    "missionicon/icon_maproom.png": {
+      "sha256": "e59ec23ed02730cc4113ce73a511311a4bcc0283b9163c11725a3b1320841dc2",
+      "width": 120,
+      "height": 96,
+      "source": "server/public/assets/missionicon/icon_maproom.png",
+      "originalSourceSha256": "4f193d382b67a2a4db40e72156872c233b3c177435de617b0e0d33a070be7cd3"
+    },
+    "popups/building-map.png": {
+      "sha256": "5ec70e22732b4625f8ca2a62179191ccb6852aa2b5a00702bd83ebcd4f789d10",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-map.png",
+      "originalSourceSha256": "95260db7b4b3831716d5d7547e80977f3717a6885d8f2ad19fdb253bebb4d210"
+    },
+    "monsters/tribe_legionnaire_50.jpg": {
+      "sha256": "ff96eb973b0c5e551e1e37a8a02e9501878dc554b8e138d38babd411bf5e8a52",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/monsters/tribe_legionnaire_50.jpg",
+      "originalSourceSha256": "7af22125fc1324b20f0a989f0094e72191ad507824808c0306752a5d4df81834"
+    },
+    "popups/tribe_legionnaire.v2.png": {
+      "sha256": "d685664d1388bea51c3f6dfe14d70f88e07b336fcb9139b0bf264f01b1240f17",
+      "width": 720,
+      "height": 720,
+      "source": "server/public/assets/popups/tribe_legionnaire.v2.png",
+      "originalSourceSha256": "196ba228caa16ac6f79e20c3526774f499b3dd61cf0830c5a5d724ad90954e92"
+    },
+    "buildingthumbs/13.1.png": {
+      "sha256": "c3d9fb4ee8e6fa3d2c46eb98346864b95b13385171afaa09fa28394cac62567b",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/13.1.png",
+      "originalSourceSha256": "ff6060b9d79feae0ae86ac0e2ae353c72978f403f7d03a81981d29e42a06fe8d"
+    },
+    "popups/building-hatchery.png": {
+      "sha256": "2ef1ac9b5ddbffed82b64bf2f79962dec5d106152802007d1b5c01533064b04a",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-hatchery.png",
+      "originalSourceSha256": "eb64914025dea6b2e0f251361776b0686fec69b6daed1ba36bb0f9d9c1e52d9b"
+    },
+    "popups/nextlevel2.v2.png": {
+      "sha256": "0ef170a160e4b1a9da68244f4d5ef8f03c6078b51b8b02e59bac70a7dd502be5",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/nextlevel2.v2.png",
+      "originalSourceSha256": "5ee91a98eaf52c45ccf72890dab7681d0674f7234ef356f3df6f6ecc281dacef"
+    },
+    "popups/mushroomsoup.png": {
+      "sha256": "62f4eb2b00cb122ef80ab1fdbe51420444eda3ca7493329e0b48c0e9b62e53e5",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/mushroomsoup.png",
+      "originalSourceSha256": "82da0a2ca82e60f9ed8ef5dec5d274ad23ac23a6af2c1d799a6bb1fdc0b8f138"
+    },
+    "buildingthumbs/20.png": {
+      "sha256": "59d71ed4b64c41a6d9c4fe72942f4cb3c4c77627bc042f077c772229ebbf19d5",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/20.png",
+      "originalSourceSha256": "54387ff4e659b9745c66d08470f5ea3836a728ea837cd43a6307c6f7f89a39a4"
+    },
+    "popups/building-cannon.png": {
+      "sha256": "331e1621efe91720c91d41a6b6c0c6d235d517d666996234f9067b35350eb4bb",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-cannon.png",
+      "originalSourceSha256": "3cc35953a4adb3287d232704de185c1d1667ab466f58978921a5603e0f96533a"
+    },
+    "buildingthumbs/6.png": {
+      "sha256": "aabc8fc9e50ea9e2ead4b3484ef453b1065ff3b21f19dc6b4b1a5d5fbffcb956",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/6.png",
+      "originalSourceSha256": "37a5ffc6a7bd62d8c2ac7e685d3f142fb55ed1213f03ee0f1807fe69df5b78f6"
+    },
+    "popups/building-storage.v2.png": {
+      "sha256": "cc7c250461e54dc23ca17c5148c57aeab54cc40f1136ee7f16c62fad0e895d26",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-storage.v2.png",
+      "originalSourceSha256": "5e29cf1f03f4b8cdac7d59c05243ce893d540bc04fd16c40140a7e28ec394e41"
+    },
+    "buildingthumbs/14.2.png": {
+      "sha256": "59df1f90b4268cab33eb08527a63b2f3f9c1cdf22c545893f2f559f019833a62",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/14.2.png",
+      "originalSourceSha256": "d9c4a45e10f2d18020e987814cbd86f126c0af7ac9a04e96df21702955cc349d"
+    },
+    "popups/building-townhall.png": {
+      "sha256": "c1c2e4f786d73554cc3232aab8cc7085a93b4346a9f62c715c38c7ceaf642b94",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-townhall.png",
+      "originalSourceSha256": "ce54bca065bfb9b0bb317298b057d665ccfe059643d1201bc263d82ade7e7b6f"
+    },
+    "monsters/tribe_kozu_50.jpg": {
+      "sha256": "fd2822302be99dcad281c5bf7d3c02fea7873db5118cecc6a0c17272446fd46b",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/monsters/tribe_kozu_50.jpg",
+      "originalSourceSha256": "aecae49b64be980deb696fefe031fee68333d68c778473d6cd9c3169acdab598"
+    },
+    "popups/tribe_kozu.v2.png": {
+      "sha256": "1e48dbce0ed8dd4aa0605efabf17078229fa03d5edb033a234924c5ac2e63611",
+      "width": 720,
+      "height": 720,
+      "source": "server/public/assets/popups/tribe_kozu.v2.png",
+      "originalSourceSha256": "6e0b32335d4c9c4a9a86ad546e424c7bc8df1ed18992e01de64ede50e8803d9f"
+    },
+    "buildingthumbs/8.1.png": {
+      "sha256": "453a66d75e3e9f492204054af467d436c788a26cc492f202df2718beb63d7704",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/8.1.png",
+      "originalSourceSha256": "6c62361928de692362adfd4ed6ab48a8e18c120026ec86f79fa4b272403bb3ce"
+    },
+    "popups/building-monsterlocker.v2.png": {
+      "sha256": "9f11a0768bac5a9ef557a5558d815074e18d3f88a0c0199eb4484597fec9adda",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-monsterlocker.v2.png",
+      "originalSourceSha256": "86072b351cd3b5023e2649a9f78460bffa5b977885aa3631a2375af3a2c2cbb6"
+    },
+    "monsters/C2-portrait.jpg": {
+      "sha256": "c7a1d37cb5b266f1960c924fe248462447b910a63bd29a4af4252389a0e7a8e8",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C2-portrait.jpg",
+      "originalSourceSha256": "f8c726d4243f8796501fbf58d9852da5f57b6d667808f34ed618b203afde85e2"
+    },
+    "popups/monster2.v2.png": {
+      "sha256": "fad516cb14b9f8f33b91ab235c5ad1a0e2cf94f866c8c555909504bd8b93b3da",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster2.v2.png",
+      "originalSourceSha256": "13ac819b83591f5b2490ded430f2c03c7e9791b38af0a6f40f962e1ed48f24b1"
+    },
+    "monsters/C3-portrait.jpg": {
+      "sha256": "46e2253de9b7611d94fd860f1744c2bb3bfada98ebcfda91f85bb27286459f75",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C3-portrait.jpg",
+      "originalSourceSha256": "44f7f9ce8973e4144bcada15bd9c60a04501512352a6cbb9569c55db0add6825"
+    },
+    "popups/monster3.v2.png": {
+      "sha256": "a3d446c69cb965a0cb3c3c6a95aaafb7b1ff45cd11d9069bb7e6bad2a79dfab3",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster3.v2.png",
+      "originalSourceSha256": "360ce8041a62f0bf8ff811bfe2a133112c3b047047aa94e80556c6c6d0d1a4b0"
+    },
+    "monsters/C4-portrait.jpg": {
+      "sha256": "50ec96ca8fbb000a42514fc983b164d77732ae5adc004abbfe53d8f0d4b14301",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C4-portrait.jpg",
+      "originalSourceSha256": "ad77382ff50583eada10607de1511d5e36b1ce08a0f917744a323dd43f01efc4"
+    },
+    "popups/monster4.v2.png": {
+      "sha256": "91a9f809b1d12a190bf6e4e6257d05dc5a98b57309b25e88942f2630ad61cafe",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster4.v2.png",
+      "originalSourceSha256": "5c72afcbe4f4d09398890611204ab9ef633377434239ee9ab3c74430f2f9b443"
+    },
+    "buildingthumbs/1.3.png": {
+      "sha256": "e28994002c03e411faf7b999576405aaee8ff4771f73bd593e0b3682b7472507",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/1.3.png",
+      "originalSourceSha256": "04a692d654fe8e3bcdde65d5808dcd0a7a411f90e511e6eca799d9c1cde0c576"
+    },
+    "buildingthumbs/2.3.png": {
+      "sha256": "b5e245fef4e22e771d2f3739c5b1f8eca1137ea789ac05ca14f890f0bba93a79",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/2.3.png",
+      "originalSourceSha256": "c26bdfcffcc783a9db8fea1dc9af98cc90780d5a46b515b1eb49d0e202119435"
+    },
+    "buildingthumbs/3.3.png": {
+      "sha256": "ebe70169f125ab030bb62ba37c14d71c430508394891c859af2135664cd50ae0",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/3.3.png",
+      "originalSourceSha256": "a61d70d71dbe94483aec9709263c74859ac979c3285aaa9c608179f337658e75"
+    },
+    "buildingthumbs/4.3.png": {
+      "sha256": "225a154f397a785bf5c8b36a25877bc422832ccd113a914585511b07f4a462a0",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/4.3.png",
+      "originalSourceSha256": "29c00bf907a62108c5dc4c3bf81c7918b4ed566a407c464a19011e45f60dc387"
+    },
+    "popups/gatherer.v2.png": {
+      "sha256": "0dca8a579a2f127091ce5ef582e0ed191bb5e9e4b8b12867ffaa80e771c3cfb8",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/gatherer.v2.png",
+      "originalSourceSha256": "7e5b5e01630e431c9346dfa7bc6dbc42f6c639c398cca448cf05d984620a88ce"
+    },
+    "monsters/tribe_abunakki_50.jpg": {
+      "sha256": "d7e24cd4a292cc1b3b7c50533d93c57c3e5d60343913d59421690df194cfa2ed",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/monsters/tribe_abunakki_50.jpg",
+      "originalSourceSha256": "dd979fb447e9781a345cf6b47c035aec18f70e8bb2628127a1ce7f5b2ee7237d"
+    },
+    "popups/tribe_abunakki.v2.png": {
+      "sha256": "114a18a4247214769d4642bd54e9c052060e649ba6ecd0d5af212a315f1e8089",
+      "width": 720,
+      "height": 720,
+      "source": "server/public/assets/popups/tribe_abunakki.v2.png",
+      "originalSourceSha256": "97a01d8014c4664534b4f096d167827e376dbff8dcdefed00a366db65e63b8d0"
+    },
+    "buildingthumbs/14.3.png": {
+      "sha256": "a574e97c369c345e63302154c58a8d063e7c710dc2756e6dacb8d633dc9b9ac8",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/14.3.png",
+      "originalSourceSha256": "130994befcde8f3ebe01990a8d29f7fb88c5ea3916c6c0dedaf9162685d701d9"
+    },
+    "popups/building-townhall-L3.v2.png": {
+      "sha256": "6f2fa43b0e1d4ae2dc57054543f9f9c1f3e0c202a7dc4a5373425000a3c5645a",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-townhall-L3.v2.png",
+      "originalSourceSha256": "9322d28d85999a7a47d9d845c9a6e52837d06079a84b6a1835cd0ff2cf63d9a1"
+    },
+    "buildingthumbs/51.1.png": {
+      "sha256": "bd56b40406ee03f899f6c4a09b62145d5037e672856042771edae8975ab57e9e",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/51.1.png",
+      "originalSourceSha256": "d8e78f115f65e773f0255bd53d595c2dc686e0d8156753855be85489204df0f0"
+    },
+    "popups/building-catapult.png": {
+      "sha256": "f8522103da7d6304dff7d329c84c6f3ef61b196292f572773eefc5374452c026",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-catapult.png",
+      "originalSourceSha256": "f2187a458748f9a8cebbe524f2a80076d2ac84311c1cc7d4e5bd2ac75a823fe7"
+    },
+    "monsters/C5-portrait.jpg": {
+      "sha256": "316402d2a5821b3fd374b5273ed24932209c0b1527955ea690854d977d47c8ef",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C5-portrait.jpg",
+      "originalSourceSha256": "145bdd86af49f92b62784a6cd73b6d48853e78ad98524d792b868859a053dd86"
+    },
+    "popups/monster5.v2.png": {
+      "sha256": "983a3b27c24de5fdd0d5781190731bfc65778eed30bd70de16ea39cf92deac8f",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster5.v2.png",
+      "originalSourceSha256": "614d5823476cdece270aa5bcb0ef509b272abb95b6f664e71a0fdb0c458d1295"
+    },
+    "monsters/C6-portrait.jpg": {
+      "sha256": "4927d18120018f84d4096dd70d03a1322611278c7f39ace709e1cfea2189832d",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C6-portrait.jpg",
+      "originalSourceSha256": "967e53be1072633bb054358e27462b91aa4379f11a13b86d9f1fb0605db6e8b5"
+    },
+    "popups/monster6.v2.png": {
+      "sha256": "739289cc9574d30e2f09cafba7ab854b909447eaf218486a93c8a5a2f1fb84f9",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster6.v2.png",
+      "originalSourceSha256": "212828da54a3647b01dd0f1777d5c31b1b62d689d8ff360839853ea6af2cbd28"
+    },
+    "monsters/C7-portrait.jpg": {
+      "sha256": "66855f27ed0fc15dd5baa125195fa240d0d4948044b5808de090b693c2c39080",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C7-portrait.jpg",
+      "originalSourceSha256": "4004f095f913b91372f28dbc93c4244e8edcd95762048952b1ef60dd0ea934e8"
+    },
+    "popups/monster7.v2.png": {
+      "sha256": "1147f7b261861c0e68d86e81873100a7134fb0d867f1f96d4d07cab28953aef7",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster7.v2.png",
+      "originalSourceSha256": "572461aadf16f5f944a776368e30df186a37b257ef9be0c1cc856c439cb9a0f2"
+    },
+    "monsters/C8-portrait.jpg": {
+      "sha256": "aec05bc85802e886db848ac8cb61f678bd95cb32f171c99f06644d213cfa359f",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C8-portrait.jpg",
+      "originalSourceSha256": "7f0df4a12d33a43109a28189951652c809ef8da055045a1f41bc0045e995b141"
+    },
+    "popups/monster8.v2.png": {
+      "sha256": "3b9206a75e54c50754f118877eb4e4bbda4c0922329a2ba64fa01d2afa5736a8",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster8.v2.png",
+      "originalSourceSha256": "dfefb30107b8104ea425a0367cc9623006d3f2e7f50b166c50c0e1c86c3aca21"
+    },
+    "popups/trenchcoat.v2.png": {
+      "sha256": "033ca37f4e02e3df17423d61205843954d4f3cb36442a1f96da4ce7b04a557da",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/trenchcoat.v2.png",
+      "originalSourceSha256": "c38b74bf4a0ce7896e1678bc6ecadda111f4ca83225d5e739f4560797aa643ee"
+    },
+    "missionicon/icon_monsterjuice.png": {
+      "sha256": "8dcd22abf98be89bc3e1e9294f98d0a2b2f3da4a1968e85af2ea5c25dc70e0b3",
+      "width": 120,
+      "height": 96,
+      "source": "server/public/assets/missionicon/icon_monsterjuice.png",
+      "originalSourceSha256": "fb13c1ad6e65f4718be9be3b39733f6a4783e39a4f570c33da82d804fb7cf496"
+    },
+    "popups/monsterjuice.v2.png": {
+      "sha256": "2233132078897262382ff5acc857a6336204d994d2a27f5a672f328e2b1e9605",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/monsterjuice.v2.png",
+      "originalSourceSha256": "6d865e79c039f06542d851dfeeb40b71eca6096ed9c1145721d46e8f6d8b6b34"
+    },
+    "buildingthumbs/14.4.png": {
+      "sha256": "c5ab6fd93601300f9724b4b0eed17df7bb9074a1407c3d1d056883fe58cd378b",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/14.4.png",
+      "originalSourceSha256": "78fcb114342505b809ebee9d1c3a4f226db12e608be4b9168ff6d72970395d79"
+    },
+    "popups/building-townhall-L4.v2.png": {
+      "sha256": "0019f27631ac9c157e46306048150ea1e230ec9f3a58ce0ee0312a4e32c57bfd",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-townhall-L4.v2.png",
+      "originalSourceSha256": "3a886c0e462c6dde04523246110d4d7022d1dd3d38f4a042793a197b1f07244e"
+    },
+    "buildingthumbs/25.png": {
+      "sha256": "89b77256d46f79397bd927b2227fcdf8122b4775a7cc64cdbbc95c5f3bd802d3",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/25.png",
+      "originalSourceSha256": "387d8457e3917f592ce164ba9e92a06a3441f246338a62889fa9afdb840ce717"
+    },
+    "monsters/C9-portrait.jpg": {
+      "sha256": "b6c98f0d61f7d5fe0fe4b44365245038b3f55cdf3e07d4ac24623a537a30de4e",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C9-portrait.jpg",
+      "originalSourceSha256": "87e3bdb4f51e85aa6f3882fb2a161746c4d475916acb8544011418d2a860533d"
+    },
+    "popups/monster9.v2.png": {
+      "sha256": "985a54935234f795db88cb0bcd0da907665a9f0c113d565cf7b0e01dd2333b2a",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster9.v2.png",
+      "originalSourceSha256": "5ab00498cf1c05dff23a009fe34ebc7701a0b0f4106421cb5a61130c9bcb32e9"
+    },
+    "monsters/C10-portrait.jpg": {
+      "sha256": "a3e0a32cb0d23bd7cc377d3b414632c5dd810fd5b10c2fa0ef2c1332aeb9c99c",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C10-portrait.jpg",
+      "originalSourceSha256": "a6e4a75ebe23197ceffe8e46fc4f02bd493d90d3d65dfdb3af36da83ced78085"
+    },
+    "popups/monster10.v2.png": {
+      "sha256": "737e542b0d8ead7e7037a176cb50d03257db145b5a94939d24dd53a27c9ba42c",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster10.v2.png",
+      "originalSourceSha256": "df350ac4a076d619a07884e429d1a55afc1a25c65119d887fe507b61529b515f"
+    },
+    "monsters/C11-portrait.jpg": {
+      "sha256": "23017733b270273f9e9122d03e681b461bcbf5d1cdd612a7c6e1c4604d8eea0d",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C11-portrait.jpg",
+      "originalSourceSha256": "0ca7d749826cd87bccc02a4896fd6817c565a96388ca693a22c516d037e3b9c4"
+    },
+    "popups/monster11.v2.png": {
+      "sha256": "e451e4f58be23b9c02dbd752d0c10205bcb12a2fd4866905b84358cfb068a49e",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster11.v2.png",
+      "originalSourceSha256": "068faaacd013a5b3b9bf26689022d1da484ba03116c2dd230c08d0a025af4d68"
+    },
+    "monsters/tribe_dreadnaut_50.jpg": {
+      "sha256": "ac2ed2cc4f0fa430678e8b6e0880f6ecb63156f5fac364cc82c70817868c2999",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/monsters/tribe_dreadnaut_50.jpg",
+      "originalSourceSha256": "46c67151cbd32fa7104ecca791acc267662a9cd6dcbe292fac7e7a964679ce37"
+    },
+    "popups/tribe_dreadnaut.v2.png": {
+      "sha256": "fb3ff45c4e060456590ed07cc4b2557995c637e838559f4127fa2678edfcee1d",
+      "width": 720,
+      "height": 720,
+      "source": "server/public/assets/popups/tribe_dreadnaut.v2.png",
+      "originalSourceSha256": "0ec4d0b020729e29dfdf2325ca741669fe5e336022279ccc928e85326516d06f"
+    },
+    "buildingthumbs/14.5.png": {
+      "sha256": "8897612bfeaeeeb9774e0c454642c892cf191408938ca23e2c1e878048176437",
+      "width": 320,
+      "height": 320,
+      "source": "server/public/assets/buildingthumbs/14.5.png",
+      "originalSourceSha256": "a4fbcb4f72b70c643c7a8df94ce53da980aa2e827ec609f1a5104970790dacf2"
+    },
+    "popups/building-townhall-L5.v2.png": {
+      "sha256": "c80ca9f84ed48f426081baa2b887ebddfc1e1ff04c299c61cd423f9154b3e8c0",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/building-townhall-L5.v2.png",
+      "originalSourceSha256": "8af0f16e8750e5cb43265a504cb9701021a02774b835c927ad6054dc3f48e789"
+    },
+    "monsters/C13-portrait.jpg": {
+      "sha256": "64323e0a2eb6849c274999516813c4528794f4221dae126889852740801a4f36",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C13-portrait.jpg",
+      "originalSourceSha256": "71fbea05a944dcadd6b35833860fb3bcc151aa66dd7921c83574e39af364cf6f"
+    },
+    "popups/monster13.v2.png": {
+      "sha256": "6ea2a2a1b091032d775a7cd6e7830dc7d3c366d516b355a8500659f936492fa8",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster13.v2.png",
+      "originalSourceSha256": "8ec5ea0ec1dd13d30782073608d15f81bc4ccd73529bf6ae725327bc614633e4"
+    },
+    "monsters/C12-portrait.jpg": {
+      "sha256": "c3cf6279fa0a5e267a95ebef1b6b7e813c863200e9bb3a217dc809603c8ac911",
+      "width": 576,
+      "height": 384,
+      "source": "server/public/assets/monsters/C12-portrait.jpg",
+      "originalSourceSha256": "e06937397982fc701ce7e343f19a56d3090a8e05c87666daf46e2484353482ab"
+    },
+    "popups/monster12.v2.png": {
+      "sha256": "a36e54184f5bf7c1e4c4b43794e5ee2abb6e2c49310a6ada6364ad39157edae1",
+      "width": 384,
+      "height": 384,
+      "source": "server/public/assets/popups/monster12.v2.png",
+      "originalSourceSha256": "23472249c26745b7d7540c7440eee3dff201f8da21a13ae551915fa863bedba0"
+    },
+    "popups/wallstreet.v2.png": {
+      "sha256": "4e693ceb3a5700984670a97e2e29bf8924773d6b4d3585a80c05993381c59e4e",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/wallstreet.v2.png",
+      "originalSourceSha256": "2632d85f4cfaac85705dacba62ddcebdb4f6e8f3d289de98fc6334a7d7f4add2"
+    },
+    "missionicon/icon_mogul.png": {
+      "sha256": "f10a717ae95c6052fc6aff2db9b4ffd4d937aee8b4ca010cdcfc5e101dd93a71",
+      "width": 120,
+      "height": 96,
+      "source": "server/public/assets/missionicon/icon_mogul.png",
+      "originalSourceSha256": "96342efa4e85bede5746209f2aeba3e0e57a8c6f3ceb7ee60c5be04b90bdc22e"
+    },
+    "popups/mogul.v2.png": {
+      "sha256": "360255ebfdc0b8a79ff1dd22b419e62c24551520169d6aa1518bf8ecbcab664d",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/mogul.v2.png",
+      "originalSourceSha256": "274c7903169c5b08df8c1fe48e3a42a5d8d745c3ba6157aae0532fcb088c16e4"
+    },
+    "popups/smoothie.v2.png": {
+      "sha256": "e2adb7b6e4d16d4df98e9664ce1e55c480ca2fc3cef5c3dbc055ea0b1f39d026",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/smoothie.v2.png",
+      "originalSourceSha256": "db7b9579000257bcaf4e4b0c6ad3ae4c389d79475fcf40ece84016950c95950e"
+    },
+    "popups/monstershake.v2.png": {
+      "sha256": "9b73b2a2f4b61d582fe3494c9378df074815606bba9c8526b2be81a27744e44b",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/monstershake.v2.png",
+      "originalSourceSha256": "c823c5749a8de3acb85cb55637a11ec7696b4a40c27ce54ebca9e3f0401627c0"
+    },
+    "popups/margarita.png": {
+      "sha256": "b26b5fb7aa4d81548e1df988162826f3208069e332a6c9b44f8fcff4da8946db",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/margarita.png",
+      "originalSourceSha256": "955c77893858dd55499cf2896945b9fe75fb13acda9a52988df627097834c951"
+    },
+    "popups/goldmushroom.png": {
+      "sha256": "b16d513ea47f18d9db122a91c901d852909847eb79ddbe8bbddc3d6789cf027b",
+      "width": 280,
+      "height": 280,
+      "source": "server/public/assets/popups/goldmushroom.png",
+      "originalSourceSha256": "84267674872095ea6f14bdcec4f3665468604049746f2c53bec3e0ca38b68236"
+    },
+    "popups/mushroombling.png": {
+      "sha256": "0611255ac0509c9c3d747e1b7b4805349708366c4d466a5544cfeed782ced59a",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/mushroombling.png",
+      "originalSourceSha256": "c685071d27a5fde4457c4e019777711e1638a5ad5f24bb7800c0f5eb37ea4b1b"
+    },
+    "popups/slotmachine.png": {
+      "sha256": "e56da29f70b90d8aa81578e6458c79247ec646aee9d7c8d2c03352f76f327fd9",
+      "width": 300,
+      "height": 300,
+      "source": "server/public/assets/popups/slotmachine.png",
+      "originalSourceSha256": "5905163c619143974dc68ea82052877f51d48b82abf972a91196eeda6956b5da"
+    },
+    "popups/burger.png": {
+      "sha256": "467056801c5f266498277e9c4a93ea4fac9c17ed98694606ab87bf5a8e7d44ab",
+      "width": 300,
+      "height": 262,
+      "source": "server/public/assets/popups/burger.png",
+      "originalSourceSha256": "9f846a6a7dea6de1544911cd8df353523d74dc7530a6e1329fc326ff01199356"
+    },
+    "source_client/shapes/1.png": {
+      "sha256": "1f35b015534260cc5566f200cbd534d114d7d021ace4f914fbf4601434c6b689",
+      "width": 1524,
+      "height": 1044,
+      "source": "client/shapes/1.png",
+      "originalSourceSha256": "9cdb3ee3d897afcc79aaf9547571cfb79e7791bdb31d10bb47ab6fc6812dcdeb"
+    },
+    "source_client/shapes/134.png": {
+      "sha256": "63a188fd53a50464d8a9c6e994e21f2cd9f8fd2969341dedf35e0ed1f4da29c7",
+      "width": 84,
+      "height": 68,
+      "source": "client/shapes/134.png",
+      "originalSourceSha256": "d80b4cdf272d4429b449e3e8f12162edbbfea1fb1ac18cd579ea3dfceab7d642"
+    },
+    "source_client/shapes/1911.png": {
+      "sha256": "7333f2c7c9e19548d920143d4b5c62bf4bd7b9c21e5a16481173452266d23181",
+      "width": 1053,
+      "height": 99,
+      "source": "client/shapes/1911.png",
+      "originalSourceSha256": "4189ce5bf509155f3e09bce8de7cedd9c1b910e9d26a8c94ed7e341671b8a6f3"
+    },
+    "source_client/shapes/1912.png": {
+      "sha256": "6c0ac0bb087366d776a5007e59cd1a26d973230900e6edd441c7d05f6da923c6",
+      "width": 1053,
+      "height": 723,
+      "source": "client/shapes/1912.png",
+      "originalSourceSha256": "ea3358764f03e6e7980b9ec524f3e9e546af10e8e8dce8467e75e4dbae1ca005"
+    },
+    "source_client/shapes/1914.png": {
+      "sha256": "5e5ebe7b64cf6fa78297dd756a7479211056dc8522a73015b90d2745852647e6",
+      "width": 1053,
+      "height": 720,
+      "source": "client/shapes/1914.png",
+      "originalSourceSha256": "a82a7cbafc621398b2757faf254cc27116d3423c0344138fb6da0c1a7ce9b751"
+    },
+    "source_client/shapes/1916.png": {
+      "sha256": "3ae7cf8f352992f94fd19b3eff30628cac47edfc322d660965c0ccdd45fcf6ca",
+      "width": 1056,
+      "height": 726,
+      "source": "client/shapes/1916.png",
+      "originalSourceSha256": "e0b75a6f3b6b1828e6b156fcaf65dd5692ed259e8598ab3e77043fa8e86e18f7"
+    },
+    "source_client/shapes/1919.png": {
+      "sha256": "a4a7a7ae8179a786a5e953ff22e85344a352eb46158a091af8f8d959113808c5",
+      "width": 1143,
+      "height": 831,
+      "source": "client/shapes/1919.png",
+      "originalSourceSha256": "c6d88650333898147be8d28df8b25976b277749ac0cc5f0d36a25c6be09b5e00"
+    },
+    "source_client/shapes/1926.png": {
+      "sha256": "c372b63427f9d12eb816aaf25912bb304b0dca09017a29ea7f5fe17167961716",
+      "width": 1143,
+      "height": 93,
+      "source": "client/shapes/1926.png",
+      "originalSourceSha256": "335fa4c46483c1734bf28f0e79c1059f7abc31b0f089d9f39af1ab5609de31b3"
+    },
+    "source_client/shapes/1930.png": {
+      "sha256": "fdfe08973fc7034a6514ecfdf6de73c3495361b3680ea7478eeb48518dac5e33",
+      "width": 84,
+      "height": 72,
+      "source": "client/shapes/1930.png",
+      "originalSourceSha256": "57a49a9ed05b57b29f09405dcd42401292e3a1cde0c82f4eef39e03a8a01d4ae"
+    },
+    "source_client/shapes/1931.png": {
+      "sha256": "eaa776c032d0897e97796e8592cdbfede0bab621956f2f85a805cfeb8cbeb824",
+      "width": 84,
+      "height": 72,
+      "source": "client/shapes/1931.png",
+      "originalSourceSha256": "b86fee6525b9507e8558ed66134096b8a4133668b8d64e6c8ae75625d43c9113"
+    },
+    "source_client/shapes/1935.png": {
+      "sha256": "b7bf0076c0a445ee3ec8491c9ad5760dd03189983ee2c1da1bf0e0eadd17af10",
+      "width": 76,
+      "height": 76,
+      "source": "client/shapes/1935.png",
+      "originalSourceSha256": "5cfd108b52ed47a4c897ae9a3f7a6426357e57486b927eb91d8eb65b85748672"
+    },
+    "source_client/shapes/1936.png": {
+      "sha256": "2167e25107c891f3b2c271cf7e5b2bab9fe6f10070ccd7bc0c87d554e9bfa3f9",
+      "width": 76,
+      "height": 76,
+      "source": "client/shapes/1936.png",
+      "originalSourceSha256": "d7a6e2e5472e95adcdb8b1d577cedc80785f207ea445b1b688cadfc52d62becd"
+    },
+    "source_client/shapes/1937.png": {
+      "sha256": "99785e4e03133545817a77f019cf28a6935fe3d2db4e0d18ef15636a58099e2a",
+      "width": 76,
+      "height": 76,
+      "source": "client/shapes/1937.png",
+      "originalSourceSha256": "a0168a91aa2dd850de4f156f40adca18983f11960cbe1a6ccc6e0c0d5c53e603"
+    },
+    "source_client/shapes/1938.png": {
+      "sha256": "b7bf0076c0a445ee3ec8491c9ad5760dd03189983ee2c1da1bf0e0eadd17af10",
+      "width": 76,
+      "height": 76,
+      "source": "client/shapes/1938.png",
+      "originalSourceSha256": "a932c8a14637bcc0987e34233c28202fcdbf0ea4f18f5232ce2dfb11df224170"
+    },
+    "source_client/shapes/1945.png": {
+      "sha256": "0bb83200f8f9b514d145d08fee7920844b4cb501aa7481ec9ef88e1b0633c006",
+      "width": 1143,
+      "height": 129,
+      "source": "client/shapes/1945.png",
+      "originalSourceSha256": "c985bb1fb74b632bb583d30524c4e77af9c16e5e06775139551998a9f06dc0a9"
+    },
+    "source_client/shapes/2567.png": {
+      "sha256": "966f0c468c8688518716ad1b25053943e90e5d70ee0b1016bf3664d60da78a6d",
+      "width": 1053,
+      "height": 99,
+      "source": "client/shapes/2567.png",
+      "originalSourceSha256": "f5d8a2155ebf35e65eaeb938592cffd6b07739e2eeb3654284bb7b36fc402e18"
+    },
+    "source_client/shapes/2568.png": {
+      "sha256": "7333f2c7c9e19548d920143d4b5c62bf4bd7b9c21e5a16481173452266d23181",
+      "width": 1053,
+      "height": 99,
+      "source": "client/shapes/2568.png",
+      "originalSourceSha256": "b56f36dc467db420d3559d589e03d3ad5f58cde348541662f71c531a77092227"
+    },
+    "source_client/shapes/2569.png": {
+      "sha256": "bb4a97f075a948a19cc8c2469f7285e78505f49e19f13618156527b1c5df9849",
+      "width": 1053,
+      "height": 99,
+      "source": "client/shapes/2569.png",
+      "originalSourceSha256": "33c2d656a0da10daf58f17f27699c9cbcd95fc99d205ee0e847a7863a9146dbf"
+    },
+    "source_client/shapes/2574.png": {
+      "sha256": "b6a93f62cf988ce2725d69783fae2447663b57b141cb8762a9ab1323ffa07284",
+      "width": 164,
+      "height": 132,
+      "source": "client/shapes/2574.png",
+      "originalSourceSha256": "ec874fa1165068af16afaf0c344e6bba49cf0323e0380738313ab71e1d350725"
+    },
+    "source_client/shapes/2575.png": {
+      "sha256": "34781ea32b9a419397fec99c65c176cfc278d196a428daebe3f589ff593a6d39",
+      "width": 1053,
+      "height": 99,
+      "source": "client/shapes/2575.png",
+      "originalSourceSha256": "05b20864ac89d956cc1ee2b376418d5d3c046b50406d12fe7cbcaeaa9b3676ff"
+    },
+    "source_client/shapes/2576.png": {
+      "sha256": "011b5fab5eaf5ffd610590424b13a42571cb26cc9c544fe21a42132ba44fa745",
+      "width": 1059,
+      "height": 105,
+      "source": "client/shapes/2576.png",
+      "originalSourceSha256": "d0d99646a671a94c227cbd3dc58a437183f00cbbbdb2c6a7b1e5869e3138f7e3"
+    },
+    "source_client/shapes/2026.png": {
+      "sha256": "8596f3fd105bae7b9c18f03cbb3def45b5b4a4bc40970e33547fd1ab87c693d1",
+      "width": 236,
+      "height": 172,
+      "source": "client/shapes/2026.png",
+      "originalSourceSha256": "9563a2c275052fb4365dcda463fe72334da8b440b39113d723d244b07d9bc2bf"
+    },
+    "source_client/shapes/2029.png": {
+      "sha256": "71f8a79ee90224e47539ade052f8fbb81c8e57e6981b41fca21c4ba1cebd14e1",
+      "width": 236,
+      "height": 180,
+      "source": "client/shapes/2029.png",
+      "originalSourceSha256": "aaf8f5fde35acc9f06f23b20ab291fe792f73867892c3d6d302e2db2add1fb80"
+    },
+    "source_client/shapes/2030.png": {
+      "sha256": "4b0096ca90bfd818086a3be80994a244dce9f2faa434315d1b5252506c82921b",
+      "width": 236,
+      "height": 172,
+      "source": "client/shapes/2030.png",
+      "originalSourceSha256": "3d08c57a0ce3566af539178e93a5a59186ffcaabba5d391301c1136d2471319c"
+    },
+    "source_client/shapes/2031.png": {
+      "sha256": "639c6317bd00bf2f52ae571d8f0c2329446d5f58249505c9415700d9e35ec546",
+      "width": 228,
+      "height": 180,
+      "source": "client/shapes/2031.png",
+      "originalSourceSha256": "bf2065a4b09f58429a5855a1da5efc39c3f7d1265db400d6537740d3eb8c3756"
+    },
+    "source_client/shapes/2032.png": {
+      "sha256": "b3742d1ab05999356d7c8eb1d76afa63459c449dfa97deb9bb63dd399a65d47d",
+      "width": 228,
+      "height": 136,
+      "source": "client/shapes/2032.png",
+      "originalSourceSha256": "1aeed7ba8bba3eeb89ca1d97b8b9a1934d964db4cee216fab5241411d16b02de"
+    },
+    "rehatched/quests/U1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "0445736febd3c653c527dc97db0847a69ae6fab01ae029fc8a19bf6a9a9fc0fb",
+      "master": "illustration/q13"
+    },
+    "rehatched/quests/U1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "8e74568bf8341890ab685788caf7e686f5104e83652fa204e4f4d6a6b6761e81",
+      "master": "illustration/q13"
+    },
+    "rehatched/quests/T1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "54d97b2ccc33dbc567ed073f414c98bff14f6729961604c96eb53e6224613cc8",
+      "master": "rehatched/yard/art/sniper.png"
+    },
+    "rehatched/quests/T1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "743e869aae5bc84964b0632f54303f1df97ad8a875a694bd2be2c4bb9b1c54dd",
+      "master": "rehatched/yard/art/sniper.png"
+    },
+    "rehatched/quests/CR3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "68e86bda40bfa57bee5ef466c64e44bfa53e6fec13423657d2391ff58a925792",
+      "master": "rehatched/yard/art/housing.png"
+    },
+    "rehatched/quests/CR3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "eba1846e259fd6c7e57af254575ea17cfded7dd85e5f8401f9a0281c85a5a09d",
+      "master": "rehatched/yard/art/housing.png"
+    },
+    "rehatched/quests/C18_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "72d846fa91a24cee509ad43cea61d5acc1a1ae01d8919824163c05d860b77096",
+      "master": "rehatched/yard/art/flinger.png"
+    },
+    "rehatched/quests/C18_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "25b6d4de3316716c689f152719dc17dc1404005f6efb1ebaa73f3fd0076dc640",
+      "master": "rehatched/yard/art/flinger.png"
+    },
+    "rehatched/quests/C17_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "dc31576b3849f26ba2887f70fa11520f1242bc7448587fe1aa236afb3dff4df5",
+      "master": "rehatched/yard/art/maproom.png"
+    },
+    "rehatched/quests/C17_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "282aee25640f16dad8ec5826d9151ff5c3257fe51cf2bf76a67f39bf37b67de4",
+      "master": "rehatched/yard/art/maproom.png"
+    },
+    "rehatched/quests/WM1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "781f0bc2dcf624963fa4d3ca97c3866e9920480f89f476b1be3be65379349864",
+      "master": "popups/tribe_legionnaire.v2.png"
+    },
+    "rehatched/quests/WM1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "99539d3dc0adb3c5c67871f7915549a65349c68263b7520dc0724c7c2cf8e569",
+      "master": "popups/tribe_legionnaire.v2.png"
+    },
+    "rehatched/quests/CR2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "ac1ee001e4a0557267a99585746751d8ca4f563299cf51445dab566ab8350946",
+      "master": "rehatched/yard/art/hatchery.png"
+    },
+    "rehatched/quests/CR2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "758eeeefef3421d9b61769dbc735abb0e3346b5c9e901b94fd1ab464562926be",
+      "master": "rehatched/yard/art/hatchery.png"
+    },
+    "rehatched/quests/C3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "55ac35b36eaea45a213ad66ac2c26a118e034e0cb7101fc228d3b0bf4aedf5c8",
+      "master": "illustration/new3"
+    },
+    "rehatched/quests/C3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "6dbb0286211e8ba2878594d36bdce65772a3c28bb43ea0b9a701ebf9c46aa804",
+      "master": "illustration/new3"
+    },
+    "rehatched/quests/M1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "f46a22bab13e366983ed3b525f5fe478be77a2ebc4c897d0f00d4eabb4fe10f6",
+      "master": "illustration/q7"
+    },
+    "rehatched/quests/M1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "90e35a603f0b0facf1670926ea51f1b352284c2fe6caa42754ec8d18034b9501",
+      "master": "illustration/q7"
+    },
+    "rehatched/quests/T2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "dfee141eba1153c11a6754927a073fc462174942d46154510c7d7d7284077db5",
+      "master": "rehatched/yard/art/cannon.png"
+    },
+    "rehatched/quests/T2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "d89c06cff28784f8d59f8fe403a6112875d6442923818b31e554d45f98327477",
+      "master": "rehatched/yard/art/cannon.png"
+    },
+    "rehatched/quests/S1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "2d37fce4a289e9ffc9b596a06ca5f0d83c37cd4b0bc937759897ad17472edea6",
+      "master": "rehatched/yard/art/storage.png"
+    },
+    "rehatched/quests/S1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "1ef0e993bde589002f50bdc279e79987966ab1ead3057f526f3e98c40f19ccbb",
+      "master": "rehatched/yard/art/storage.png"
+    },
+    "rehatched/quests/C13_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "8693e58563202a0a27129d31351f6b2e789950f645a8e08625fa7601e790d706",
+      "master": "rehatched/yard/art/surface_townhall_2.png"
+    },
+    "rehatched/quests/C13_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "61d48b5172a73f427c77fa25b5a603f9e4b557ab350d1045074600f6402a6cc0",
+      "master": "rehatched/yard/art/surface_townhall_2.png"
+    },
+    "rehatched/quests/WM2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "ee536aa1264385d00fa19edf1eaa37f3c577edc2e4b628b4981fa851916a6ca3",
+      "master": "popups/tribe_kozu.v2.png"
+    },
+    "rehatched/quests/WM2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "1d0e0ebf53b725b76474bacba3149664147daad0f03f3d9c0ab6fec707576689",
+      "master": "popups/tribe_kozu.v2.png"
+    },
+    "rehatched/quests/CR1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "f143fc3a3fe55b2486d3af2764bd264478f9afeb22fa82771b15474b565afdb3",
+      "master": "rehatched/yard/art/locker.png"
+    },
+    "rehatched/quests/CR1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "92519c65b99c3d9a39562575f26ebdc20ce96d4be6ddf25bc39ac516ce8f346e",
+      "master": "rehatched/yard/art/locker.png"
+    },
+    "rehatched/quests/UC2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "dc0f7d002170b429e9a3033c120bc987f2cb6c0c4091c952669bd0da9d0bb96c",
+      "master": "art/octo.png"
+    },
+    "rehatched/quests/UC2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "102947c2f42c25b19233e8256c73e0d696a9076f9d0b3e63950514eb5f75cd85",
+      "master": "art/octo.png"
+    },
+    "rehatched/quests/UC3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "8cb4d31e73878ce81957fcbe9fcd15539056ea9221f8185c1e45f1a9fbdd4739",
+      "master": "art/bolt.png"
+    },
+    "rehatched/quests/UC3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "2c4cdd50d303348b32b001be9fcfc967ef23bedb0694fa8c8caae23f6f89331b",
+      "master": "art/bolt.png"
+    },
+    "rehatched/quests/UC4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "b17f5019812d38c66b132edfc9ec7846652fd9fde7d16e91a0698a83d536a4b1",
+      "master": "art/fink.png"
+    },
+    "rehatched/quests/UC4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "b4fcafaed481ee9b1c3deb7fd99c20d3abc996499daed03c12e0ed7252dcae62",
+      "master": "art/fink.png"
+    },
+    "rehatched/quests/C9_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "a44a6ecebc09f674484d34b10d63e81e5c84c2d74071dad1132f636f877e72af",
+      "master": "rehatched/yard/art/surface_twig_2.png"
+    },
+    "rehatched/quests/C9_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "53513fa09cab934ffda84a9a10e6b604dbd5388ccccb78f7714eba43027b6c61",
+      "master": "rehatched/yard/art/surface_twig_2.png"
+    },
+    "rehatched/quests/C10_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "205caaf00db6eda7aa027ebbbced2e888380ba01536ff59e944629332728bc91",
+      "master": "rehatched/yard/art/surface_pebble_2.png"
+    },
+    "rehatched/quests/C10_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "587b9542d407947ac8b63d283fd5ea48dece901716ba1a06b2c4b95d2e3b33d7",
+      "master": "rehatched/yard/art/surface_pebble_2.png"
+    },
+    "rehatched/quests/C11_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "50c6df5dc13a353a9d99a54264e45283706b6f2b727ebdc90024b6ee9c0875ab",
+      "master": "rehatched/yard/art/surface_putty_2.png"
+    },
+    "rehatched/quests/C11_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "9427cac9faa4f6932147d452195b342263a4a096b87e32cd87b96d9c56d2abc4",
+      "master": "rehatched/yard/art/surface_putty_2.png"
+    },
+    "rehatched/quests/C12_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "a121ce5a92349df0252d2806c26f0941d736f07b26b73cf9a9f39a02a9a955e6",
+      "master": "rehatched/yard/art/surface_goo_2.png"
+    },
+    "rehatched/quests/C12_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "92edeae1a66470c7c4e1989af8e1df2e3e49c9ba47d926d941a9745232dfb7a7",
+      "master": "rehatched/yard/art/surface_goo_2.png"
+    },
+    "rehatched/quests/S2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "aa1a22602a7e8e05b39ff6424e2fbe38698e59959fc44bf5bd2edc749d1815ac",
+      "master": "rehatched/yard/upgrades/surface_6_2.png"
+    },
+    "rehatched/quests/S2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "119012c474011278a1d9f885c16f908026899499ae59f130abfb3188ae7e90d4",
+      "master": "rehatched/yard/upgrades/surface_6_2.png"
+    },
+    "rehatched/quests/BK1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "0475c9b02aef1ebe68e8c5d1fd37218ae63a2a78dfa088891946cdbc73220191",
+      "master": "illustration/q3"
+    },
+    "rehatched/quests/BK1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "8b992a629a98f9a4c48cb6b8bd6698825b683a6ac2ed2fb93e1c1a4f6803e1dc",
+      "master": "illustration/q3"
+    },
+    "rehatched/quests/C4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "88fe1d7f41722a13c1586316fd9417ecbe79f244c3a60d3194428557eea02bac",
+      "master": "rehatched/yard/upgrades/surface_1_4.png"
+    },
+    "rehatched/quests/C4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "591c4b0c3d287c1ff63ccc84b27f42079b9cfb16b23c82759fa94e13fb0afac8",
+      "master": "rehatched/yard/upgrades/surface_1_4.png"
+    },
+    "rehatched/quests/C5_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "d1ecd95bc223c72e73c093ff0d2106ccd597a22924f47168ef4b0a61c5a83688",
+      "master": "rehatched/yard/upgrades/surface_2_4.png"
+    },
+    "rehatched/quests/C5_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "1607e23651920025ec85b2efc0b962d7dedeaf1c8887e41d1209f831e15a9e69",
+      "master": "rehatched/yard/upgrades/surface_2_4.png"
+    },
+    "rehatched/quests/C6_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "df7e7e8e35187d970ef2e1d3f52c416d1ef3e9e22b2395f85f2df6c96804ddce",
+      "master": "rehatched/yard/upgrades/surface_3_4.png"
+    },
+    "rehatched/quests/C6_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "39802baa74fce71d825b855fec96686aa993dcd6770d450933822bf066f6e080",
+      "master": "rehatched/yard/upgrades/surface_3_4.png"
+    },
+    "rehatched/quests/C7_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "3160760ba6a3dc0fed151c6ffdc2501f323e7a4a565486b38e9b98ef61e3d3f8",
+      "master": "rehatched/yard/upgrades/surface_4_4.png"
+    },
+    "rehatched/quests/C7_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "573823274bf4046df80c4a13b6e37f07b1f6ea235b06053be8d2779768219001",
+      "master": "rehatched/yard/upgrades/surface_4_4.png"
+    },
+    "rehatched/quests/WM3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "86fce1960d8cebce2e4601108172765bba1046c9d58e751457ec3cc330b2b278",
+      "master": "popups/tribe_abunakki.v2.png"
+    },
+    "rehatched/quests/WM3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "63153b005d0a766a23d8efb3d94405d9b7f100f4fd8c2f01f1de6a198f28baa7",
+      "master": "popups/tribe_abunakki.v2.png"
+    },
+    "rehatched/quests/S3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "d27f287e6703db455e3c7edb127c2158a8bafbf9fba64ca13101903432c7ddc2",
+      "master": "rehatched/yard/art/surface_storage_2.png"
+    },
+    "rehatched/quests/S3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "56400c25eefdb7a97041b630190837cbd1308ae7519798af3d08878df1529269",
+      "master": "rehatched/yard/art/surface_storage_2.png"
+    },
+    "rehatched/quests/C14_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "22be5a6b2f777e2b648da005021ccab05826aad4c298c1ff73b598f591726ce8",
+      "master": "rehatched/yard/art/surface_townhall_3.png"
+    },
+    "rehatched/quests/C14_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "79ec5ace755a0228d2a6e7af42081755a5ad0e2bdb7f2d1c8d6e824850911e3f",
+      "master": "rehatched/yard/art/surface_townhall_3.png"
+    },
+    "rehatched/quests/C51_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "ef6d0182b44afc784d3743495f1fdfa777cb88cae3bb3784614078550953444b",
+      "master": "rehatched/yard/art/catapult.png"
+    },
+    "rehatched/quests/C51_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "d7da900f3f1ba0d6374c7500334bf752a850907f937625d4ce0c2fe0af77ddef",
+      "master": "rehatched/yard/art/catapult.png"
+    },
+    "rehatched/quests/S4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "3a24bb37b11bca6a412ec10ce9268e8ff6df9d99b695f7f601d43f7368a05463",
+      "master": "rehatched/yard/upgrades/surface_6_4.png"
+    },
+    "rehatched/quests/S4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "2f8d09309599945c4fac56fc9dc0cfc40af22fbfbdefcb3d44bc965dd537f219",
+      "master": "rehatched/yard/upgrades/surface_6_4.png"
+    },
+    "rehatched/quests/S5_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "7475f0e8986bbc16f58d4d57b78ddfb8891d24cfbd67c491c859798545cd9167",
+      "master": "rehatched/yard/art/surface_storage_3.png"
+    },
+    "rehatched/quests/S5_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "39cf357dc3a5915d2b1bd5e6c0d8d11aacd15ff52dc257d3ea6e2060ebf4d175",
+      "master": "rehatched/yard/art/surface_storage_3.png"
+    },
+    "rehatched/quests/UC5_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "b4a6d9a6b72b7896abd6fbf5032e116cbedfcf483b750b99d31308aa8a3231c4",
+      "master": "art/eyera.png"
+    },
+    "rehatched/quests/UC5_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "61a29ac3d6878b3c5087629d320ca0284db06d3e2a509a1064191e808df95ce6",
+      "master": "art/eyera.png"
+    },
+    "rehatched/quests/UC6_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "c7644bb0f1036e04d0dc378b8064f7295ac3a3e61e39dda85298d2ab1ed4cf5b",
+      "master": "art/ichi.png"
+    },
+    "rehatched/quests/UC6_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "93340ce902f0dfd58d99306d86834deabf23c7f14a74a0e3366755880e21e6f0",
+      "master": "art/ichi.png"
+    },
+    "rehatched/quests/UC7_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "15f87e063dfbb3e802492ad646ee6e4fec9396b15eec0c516db978f9562193b3",
+      "master": "art/bandito.png"
+    },
+    "rehatched/quests/UC7_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "e8dba8107f01e0b3e8f59c2e0f2f4ef5c456cb3160e4e1e063d58f680574fd88",
+      "master": "art/bandito.png"
+    },
+    "rehatched/quests/UC8_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "0e8ba129c0ed1fa81c2e710ac4689509c1e03a041947718ed7c009c12db885c7",
+      "master": "art/fang.png"
+    },
+    "rehatched/quests/UC8_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "c0c94bea01d93a5a1f8cf1f1c87e5954078f4881418f2c903c1eb46f80098977",
+      "master": "art/fang.png"
+    },
+    "rehatched/quests/BK2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "e9292297f1a72ca931ab05fb499cb951384490d375d7052f6d79198bfa88caa5",
+      "master": "illustration/q2"
+    },
+    "rehatched/quests/BK2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "d59a067e89b9eebc563a6a78dbe39de62920f56292effdfdc6ae2de20d511977",
+      "master": "illustration/q2"
+    },
+    "rehatched/quests/BL1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "c092601c5f7a17e1008ab899c627475b32be00f09579f30a84bd10414813130b",
+      "master": "illustration/q8"
+    },
+    "rehatched/quests/BL1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "b47fcea8125d597f79e1526d004357931c21029526859daf29ad7b91884ee30a",
+      "master": "illustration/q8"
+    },
+    "rehatched/quests/C15_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "5845f4b6438fde895e93190d8a6e432dbd80a6334dcb4a3c8f545b23f1318542",
+      "master": "rehatched/yard/art/surface_townhall_4.png"
+    },
+    "rehatched/quests/C15_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "a3ba8491b2f14638624ce3133bffdac260acce6ca31bb6b20d9a2253fe60eab5",
+      "master": "rehatched/yard/art/surface_townhall_4.png"
+    },
+    "rehatched/quests/T3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "47468573a25e4a26ff1d1a759b88d11a3aa17db22e738473d4c8aff92901490a",
+      "master": "rehatched/yard/art/tesla.png"
+    },
+    "rehatched/quests/T3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "4d6ef5247b55399dbe9d74c942a1c5c0c46c9899a6607b5952dee9275aca750b",
+      "master": "rehatched/yard/art/tesla.png"
+    },
+    "rehatched/quests/UC9_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "051da2961f9e34a06f42dcf7897e9e566171d3fac1c84217fbdc9ece7c56669b",
+      "master": "art/brain.png"
+    },
+    "rehatched/quests/UC9_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "6288bff34929e586c1c4e2c1ee65f7dc1602cb774107e9d12af9c5650949f611",
+      "master": "art/brain.png"
+    },
+    "rehatched/quests/UC10_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "36d7977aafb793f0989a640a841dddecd4ae70877b5cc3d768a4c7cbad83b691",
+      "master": "art/crabatron.png"
+    },
+    "rehatched/quests/UC10_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "4a64caefbdc56a9edfddec8a671a920d5c51e5a878471418d5be4220eed06647",
+      "master": "art/crabatron.png"
+    },
+    "rehatched/quests/UC11_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "569dbe38413aadffb1039cee92a9b6077f1078a006d3bbc2498c3ae47fc167c1",
+      "master": "art/projectx.png"
+    },
+    "rehatched/quests/UC11_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "00c97347d8fdb93f1836f930c0f50103fd1a9751fe0b633aa282b7742065c339",
+      "master": "art/projectx.png"
+    },
+    "rehatched/quests/WM4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "1e72e9fb5ec635defa040470305f7917ffaa2742c3a2364c692ca421f2e8533b",
+      "master": "popups/tribe_dreadnaut.v2.png"
+    },
+    "rehatched/quests/WM4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "25f2570356547f0f946a029b6787efb214570e5e5b8ee1263a794167cfec73e9",
+      "master": "popups/tribe_dreadnaut.v2.png"
+    },
+    "rehatched/quests/C16_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "a7015e539ba7df4ae5511d492cadff007627239c1cab6115868a69b8e697e4d7",
+      "master": "rehatched/yard/art/surface_townhall_5.png"
+    },
+    "rehatched/quests/C16_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "dbb578552a72b8afe9c834ff2b4281f19094144a886cdba3ba1c3991c8984fcc",
+      "master": "rehatched/yard/art/surface_townhall_5.png"
+    },
+    "rehatched/quests/UC13_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "f68d9733e090fea3487d8792be65a99d8bcc8949d3e35dda1b5353ba9d0f92d2",
+      "master": "art/wormzer.png"
+    },
+    "rehatched/quests/UC13_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "0c23d61e787e796889d09e9e9fa4dbf9db106e1be662b5da9eb657b81bd09468",
+      "master": "art/wormzer.png"
+    },
+    "rehatched/quests/UC12_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "0c29ce5243d8735d9669404142c90f73a17d24eac559584e248e7427b8f6c3f3",
+      "master": "art/dave.png"
+    },
+    "rehatched/quests/UC12_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "47359664318d9364a53694fdc35e61488be38c040f6835c492346389b2b64e24",
+      "master": "art/dave.png"
+    },
+    "rehatched/quests/BK3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "73f56669e93d1e268feddbf1c83dc7572a1b12d171c806eb5dde1d497889cc30",
+      "master": "illustration/q0"
+    },
+    "rehatched/quests/BK3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "4f55c6e98d2b775d9acaa8ddef1f08525224e99e68e3b05f6fb91b2b1ee2207d",
+      "master": "illustration/q0"
+    },
+    "rehatched/quests/BK4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "a70b376d1e02b044ed806a3a7ce26c5f0ef0be18f9a2f6014184c3799f89ce7c",
+      "master": "illustration/new2"
+    },
+    "rehatched/quests/BK4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "8cec9ce3c3fe6bbe07a1fdc0039100543a49bb4e89f431de79daf6190af370e5",
+      "master": "illustration/new2"
+    },
+    "rehatched/quests/BL2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "10810a20f7f6fa6f225899c0709fe1e345faab76ff3e8a64281961637700e1ad",
+      "master": "illustration/q10"
+    },
+    "rehatched/quests/BL2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "a791d984391eb3fe5d0432e7ed7b1ad1163b828e2b9f7877100d5a736ea90572",
+      "master": "illustration/q10"
+    },
+    "rehatched/quests/BL3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "59415df1f76d868c0a90bd4e3df598f5bc9121e6b2d49a226d45bb2106bf205d",
+      "master": "illustration/q9"
+    },
+    "rehatched/quests/BL3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "09f310897e3203025549ba39225df79f1ca7f04268381418e49168de4b2f0460",
+      "master": "illustration/q9"
+    },
+    "rehatched/quests/BL4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "9b23433ee9396a3f0b37a4514b923be9a810fe90ebc813ce42e49002b1e8b057",
+      "master": "illustration/q11"
+    },
+    "rehatched/quests/BL4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "ef9e05ba483f660fc7d0d37a456bcef9d47705ab005ac040cdc9cb00a74d3594",
+      "master": "illustration/q11"
+    },
+    "rehatched/quests/M4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "38c4af99da09d59a6abdb5ab08e1255f7c2bef03b85fa67b318862ec2e0383b3",
+      "master": "illustration/new1"
+    },
+    "rehatched/quests/M4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "20f8125beb9324f8ad7f04162b0596b8d3ef14c67dc3dee6a0aa3d0af0114582",
+      "master": "illustration/new1"
+    },
+    "rehatched/quests/M2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "4e6f4e31e65153559e6cb1da0ed1cd2f36296c6b264b877e4b6f72273f2fa2a1",
+      "master": "illustration/new0"
+    },
+    "rehatched/quests/M2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "76a3060fca68212ef933868a44ec5152663c1b381265d821025301e68fb5e72c",
+      "master": "illustration/new0"
+    },
+    "rehatched/quests/M5_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "93ab321df96300c7ba1f8ee001da8c4cd0dd3e55d37cb53ef0b21e899350205f",
+      "master": "illustration/q6"
+    },
+    "rehatched/quests/M5_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "a113200fa921b5b352138f525107a790b3de170294ddaf34f526f1b66e9a6304",
+      "master": "illustration/q6"
+    },
+    "rehatched/quests/M6_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "c3de2987a4b4286f17ab9671b21c04c6d9e26906439ab6572018e0fcf5fdb8fa",
+      "master": "illustration/q5"
+    },
+    "rehatched/quests/M6_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "4863072415629cf2661d93082f35663a43bfe7b5e3fedc3801a1bcc1edc76774",
+      "master": "illustration/q5"
+    },
+    "rehatched/quests/M3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "7949af46defeae1796009834d1adceb639ced2b3736f58d49c2b4693aff886c6",
+      "master": "illustration/q4"
+    },
+    "rehatched/quests/M3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "7f75153ad5921c32cb61678f3de7061848501663b4b4053a8615c3401bd81d54",
+      "master": "illustration/q4"
+    }
+  },
+  "policy": "Rehatched NXT 0.5.2. Source traces describe historical input. The installed texture hashes and dimensions are in asset-manifest.json.",
+  "fallbackCount": {
+    "icons": 0,
+    "illustrations": 0
+  },
+  "engineRenderingVerified": false,
+  "releaseArt": "Rehatched NXT 0.5.2. Source traces describe historical input. The installed texture hashes and dimensions are in asset-manifest.json.",
+  "originalPixelsModified": true
+}

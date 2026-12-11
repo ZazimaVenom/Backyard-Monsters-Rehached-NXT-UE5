@@ -1,0 +1,897 @@
+{
+  "schema": 1,
+  "resourceDomain": "inferno",
+  "missions": [
+    {
+      "id": "IT1",
+      "iconTexture": "rehatched/quests/IT1_icon.png",
+      "imageTexture": "rehatched/quests/IT1_detail.png",
+      "requestedIcon": "missionicon/icon-sharpshooter.png",
+      "requestedImage": "popups/building-sharpshooter.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_sniper.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "ICR3",
+      "iconTexture": "rehatched/quests/ICR3_icon.png",
+      "imageTexture": "rehatched/quests/ICR3_detail.png",
+      "requestedIcon": "missionicon/icon-compound.png",
+      "requestedImage": "popups/building-compound.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_housing.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "ICR2",
+      "iconTexture": "rehatched/quests/ICR2_icon.png",
+      "imageTexture": "rehatched/quests/ICR2_detail.png",
+      "requestedIcon": "missionicon/icon-incubator.png",
+      "requestedImage": "popups/building-incubator.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_hatchery.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "IC3",
+      "iconTexture": "rehatched/quests/IC3_icon.png",
+      "imageTexture": "rehatched/quests/IC3_detail.png",
+      "requestedIcon": "missionicon/icon_nextlevel.png",
+      "requestedImage": "popups/nextlevel2.v2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/new3",
+      "paintedLevel": 0
+    },
+    {
+      "id": "IT2",
+      "iconTexture": "rehatched/quests/IT2_icon.png",
+      "imageTexture": "rehatched/quests/IT2_detail.png",
+      "requestedIcon": "missionicon/icon-blast_tower.png",
+      "requestedImage": "popups/building-blast_tower.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_cannon.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "IC13",
+      "iconTexture": "rehatched/quests/IC13_icon.png",
+      "imageTexture": "rehatched/quests/IC13_detail.png",
+      "requestedIcon": "missionicon/icon-under_hall1.png",
+      "requestedImage": "popups/building-under_hall1.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_townhall_2.png",
+      "paintedLevel": 2
+    },
+    {
+      "id": "ICR1",
+      "iconTexture": "rehatched/quests/ICR1_icon.png",
+      "imageTexture": "rehatched/quests/ICR1_detail.png",
+      "requestedIcon": "missionicon/icon-strongbox.png",
+      "requestedImage": "popups/building-strongbox.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_locker.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "IUC2",
+      "iconTexture": "rehatched/quests/IUC2_icon.png",
+      "imageTexture": "rehatched/quests/IUC2_detail.png",
+      "requestedIcon": "missionicon/icon_IC2.png",
+      "requestedImage": "popups/inferno_monster2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/zagnoid.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "IUC3",
+      "iconTexture": "rehatched/quests/IUC3_icon.png",
+      "imageTexture": "rehatched/quests/IUC3_detail.png",
+      "requestedIcon": "missionicon/icon_IC3.png",
+      "requestedImage": "popups/inferno_monster3.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/malphus.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "IC9",
+      "iconTexture": "rehatched/quests/IC9_icon.png",
+      "imageTexture": "rehatched/quests/IC9_detail.png",
+      "requestedIcon": "missionicon/icon-bone_cruncher.png",
+      "requestedImage": "popups/building-bone-cruncher.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_twig_2.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "IC10",
+      "iconTexture": "rehatched/quests/IC10_icon.png",
+      "imageTexture": "rehatched/quests/IC10_detail.png",
+      "requestedIcon": "missionicon/icon-coal_extractor.png",
+      "requestedImage": "popups/building-coal-extractor.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_pebble_2.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "IC11",
+      "iconTexture": "rehatched/quests/IC11_icon.png",
+      "imageTexture": "rehatched/quests/IC11_detail.png",
+      "requestedIcon": "missionicon/icon-sulfur_swirler.png",
+      "requestedImage": "popups/building-sulfur-swirler.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_putty_2.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "IC12",
+      "iconTexture": "rehatched/quests/IC12_icon.png",
+      "imageTexture": "rehatched/quests/IC12_detail.png",
+      "requestedIcon": "missionicon/icon-magma_pump.png",
+      "requestedImage": "popups/building-magma-pump.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_goo_2.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "IBK1",
+      "iconTexture": "rehatched/quests/IBK1_icon.png",
+      "imageTexture": "rehatched/quests/IBK1_detail.png",
+      "requestedIcon": "missionicon/icon_wallstreet.png",
+      "requestedImage": "popups/gatherer.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q3",
+      "paintedLevel": 0
+    },
+    {
+      "id": "IC4",
+      "iconTexture": "rehatched/quests/IC4_icon.png",
+      "imageTexture": "rehatched/quests/IC4_detail.png",
+      "requestedIcon": "missionicon/icon-bone_cruncher.png",
+      "requestedImage": "popups/building-bone-cruncher.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/inferno_1_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "IC5",
+      "iconTexture": "rehatched/quests/IC5_icon.png",
+      "imageTexture": "rehatched/quests/IC5_detail.png",
+      "requestedIcon": "missionicon/icon-coal_extractor.png",
+      "requestedImage": "popups/building-coal-extractor.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/inferno_2_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "IC6",
+      "iconTexture": "rehatched/quests/IC6_icon.png",
+      "imageTexture": "rehatched/quests/IC6_detail.png",
+      "requestedIcon": "missionicon/icon-sulfur_swirler.png",
+      "requestedImage": "popups/building-sulfur-swirler.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/inferno_3_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "IC7",
+      "iconTexture": "rehatched/quests/IC7_icon.png",
+      "imageTexture": "rehatched/quests/IC7_detail.png",
+      "requestedIcon": "missionicon/icon-magma_pump.png",
+      "requestedImage": "popups/building-magma-pump.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/upgrades/inferno_4_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "IC14",
+      "iconTexture": "rehatched/quests/IC14_icon.png",
+      "imageTexture": "rehatched/quests/IC14_detail.png",
+      "requestedIcon": "missionicon/icon-under_hall2.png",
+      "requestedImage": "popups/building-under_hall2.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_townhall_3.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "IC17",
+      "iconTexture": "rehatched/quests/IC17_icon.png",
+      "imageTexture": "rehatched/quests/IC17_detail.png",
+      "requestedIcon": "missionicon/icon_iacademy.png",
+      "requestedImage": "popups/building_inferno_academy.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_academy.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "IUC5",
+      "iconTexture": "rehatched/quests/IUC5_icon.png",
+      "imageTexture": "rehatched/quests/IUC5_detail.png",
+      "requestedIcon": "missionicon/icon_IC4.png",
+      "requestedImage": "popups/inferno_monster4.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/valgos.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "IUC6",
+      "iconTexture": "rehatched/quests/IUC6_icon.png",
+      "imageTexture": "rehatched/quests/IUC6_detail.png",
+      "requestedIcon": "missionicon/icon_IC6.png",
+      "requestedImage": "popups/inferno_monster6.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "art/grokus.png",
+      "paintedLevel": 0
+    },
+    {
+      "id": "IT3",
+      "iconTexture": "rehatched/quests/IT3_icon.png",
+      "imageTexture": "rehatched/quests/IT3_detail.png",
+      "requestedIcon": "missionicon/icon-magma_tower.png",
+      "requestedImage": "popups/building-magma_tower.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/magmatower.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "IQT1",
+      "iconTexture": "rehatched/quests/IQT1_icon.png",
+      "imageTexture": "rehatched/quests/IQT1_detail.png",
+      "requestedIcon": "missionicon/icon-quake_tower.png",
+      "requestedImage": "popups/building-quake_tower.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/quaketower.png",
+      "paintedLevel": 1
+    },
+    {
+      "id": "IBK2",
+      "iconTexture": "rehatched/quests/IBK2_icon.png",
+      "imageTexture": "rehatched/quests/IBK2_detail.png",
+      "requestedIcon": "missionicon/icon_wallstreet.png",
+      "requestedImage": "popups/trenchcoat.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q2",
+      "paintedLevel": 0
+    },
+    {
+      "id": "IC15",
+      "iconTexture": "rehatched/quests/IC15_icon.png",
+      "imageTexture": "rehatched/quests/IC15_detail.png",
+      "requestedIcon": "missionicon/icon-under_hall3.png",
+      "requestedImage": "popups/building-under_hall3.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_townhall_4.png",
+      "paintedLevel": 4
+    },
+    {
+      "id": "IUT3",
+      "iconTexture": "rehatched/quests/IUT3_icon.png",
+      "imageTexture": "rehatched/quests/IUT3_detail.png",
+      "requestedIcon": "missionicon/icon-magma_tower.png",
+      "requestedImage": "popups/building-magma_tower.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_magmatower_3.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "IQT3",
+      "iconTexture": "rehatched/quests/IQT3_icon.png",
+      "imageTexture": "rehatched/quests/IQT3_detail.png",
+      "requestedIcon": "missionicon/icon-quake_tower.png",
+      "requestedImage": "popups/building-quake_tower.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_quaketower_3.png",
+      "paintedLevel": 3
+    },
+    {
+      "id": "IC16",
+      "iconTexture": "rehatched/quests/IC16_icon.png",
+      "imageTexture": "rehatched/quests/IC16_detail.png",
+      "requestedIcon": "missionicon/icon-under_hall3.png",
+      "requestedImage": "popups/building-under_hall3.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "rehatched/yard/art/inferno_townhall_5.png",
+      "paintedLevel": 5
+    },
+    {
+      "id": "IBK3",
+      "iconTexture": "rehatched/quests/IBK3_icon.png",
+      "imageTexture": "rehatched/quests/IBK3_detail.png",
+      "requestedIcon": "missionicon/icon_wallstreet.png",
+      "requestedImage": "popups/wallstreet.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/q0",
+      "paintedLevel": 0
+    },
+    {
+      "id": "IBK4",
+      "iconTexture": "rehatched/quests/IBK4_icon.png",
+      "imageTexture": "rehatched/quests/IBK4_detail.png",
+      "requestedIcon": "missionicon/icon_mogul.png",
+      "requestedImage": "popups/mogul.png",
+      "iconFallback": false,
+      "imageFallback": false,
+      "heroSource": "illustration/new2",
+      "paintedLevel": 0
+    }
+  ],
+  "inputs": {
+    "popups/building-sharpshooter.png": {
+      "sha256": "7aa50d349835ff317910e2585a4f5954c6f394d61d1d3d24c483b31cc7c76b05",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "b7747c8134b0a05e9615669398c21732230eb812bf0bfd43379f13a9c2a6db07"
+    },
+    "popups/building-compound.png": {
+      "sha256": "b7458359dcd660c2455e5c6af492ca1a694c3457856bbc5f0ece9f91a54d5d34",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "0cdea967f3a0b0758321c6d3be8f3a61ca7085ee920cf7def4bc2ba7e4fbe56d"
+    },
+    "popups/building-incubator.png": {
+      "sha256": "2fe295ce4b8f8d71906b1c7935e59e01985aa492ae4e43bb1f02cfce43696fc3",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "ac1ab28bd5d86b27b0f21797a9ac9195e697d960729899814604045635dca1e6"
+    },
+    "popups/nextlevel2.v2.png": {
+      "sha256": "0ef170a160e4b1a9da68244f4d5ef8f03c6078b51b8b02e59bac70a7dd502be5",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "5ee91a98eaf52c45ccf72890dab7681d0674f7234ef356f3df6f6ecc281dacef"
+    },
+    "popups/building-blast_tower.png": {
+      "sha256": "dbaa1c3c692fba863f9a0f28e16fa1cf78c8196415da66ccc0a1b52e6ee9c205",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "26ab7ba31f964c1c2e48de2bf7069ac495b6db31b5fae0c4b93f9467be1ac19a"
+    },
+    "derived/inferno/buildings/14_art2_normal.png": {
+      "sha256": "5fa174a3b1a6a18ad8f06fe794ed75eba60bef9360e2eaee5cae8210718d3369",
+      "width": 525,
+      "height": 639,
+      "originalSourceSha256": "c85370afb3b87e18998dcb681e73b995532a4d25dcff24d38e1144de52b20ca5"
+    },
+    "popups/building-strongbox.png": {
+      "sha256": "1f4939fe4b6a91702fe95b9e15fe4805dfddc85ede2253aac22c9a02bb814141",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "1c4aded18ad13e104962e45d205b5b0996f3af55ad3826658c7ca8fbbec6ef4b"
+    },
+    "monsters/zagnoid.png": {
+      "sha256": "bc94ae1385e9cad275bdc09824ea5aa3d64aceb015dcd86d69f1b1061b9ab100",
+      "width": 2176,
+      "height": 1904,
+      "originalSourceSha256": "fb49998f4c851c84cc3836832dcdc6e6b3fe451da3d7ac21497b00550143de11"
+    },
+    "derived/inferno/missions/IC2.png": {
+      "sha256": "06e33612dd7dc9216dffd0735603c3fc817e48c0229718748da835ca22dabf9a",
+      "width": 384,
+      "height": 384,
+      "originalSourceSha256": "8b20c88753088f6e17d925c7fcdfe4f099b5c078758f7a0d79294cea12556744"
+    },
+    "monsters/malphus.png": {
+      "sha256": "fa1b14bc2752798b655639743e318c654ab0cfa5f9ef6c3ba0780bfe3240f46d",
+      "width": 1920,
+      "height": 1680,
+      "originalSourceSha256": "88272c4177d43091d7c3b30dec2c1917cf4c57f5d9606ea15c97a97d5bfded4f"
+    },
+    "derived/inferno/missions/IC3.png": {
+      "sha256": "fed805917c9eec513da8559181366de0021dce8a71e3bb9f7a8c50993727621b",
+      "width": 384,
+      "height": 384,
+      "originalSourceSha256": "99de2189e8ab40218595458c7b70c1ef25dfb26040fa987f1af4d51454f35129"
+    },
+    "popups/building-bone-cruncher.png": {
+      "sha256": "8a4371278e6d5afb21ead304aba595c97dbcb69b548a5b40a84b5d9c7e8c81e6",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "21d1c292c487b75e351067f4f5ae74561eb18d2ea98183f072470c3934a28675"
+    },
+    "popups/building-coal-extractor.png": {
+      "sha256": "b3fa230b444043c3b7bb40bac60e3ca27838afdfe84727ca7e922a63888bd286",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "77c80c3220da8adc9440160e9e14fa0f3188c441baeb14c83dc7ebc14148ba65"
+    },
+    "popups/building-sulfur-swirler.png": {
+      "sha256": "4ef5e6d167a38a2fe73c4b531dfc27644cc43adf1c67da65ff5a9ffd57f331cd",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "9fb213f1d2fc1cc719046d88d59fb6c46218dadd6b3c3191c4433033983e840d"
+    },
+    "popups/building-magma-pump.png": {
+      "sha256": "6c05ac3b99cdd37dd96d7ac385faf59f76595d5ad38d9522780e4a1f95eee6f7",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "49b20e0b76e0f040551380adb3463b395dccb4ff611a3f044494aeb2bc2da4ea"
+    },
+    "popups/gatherer.png": {
+      "sha256": "0dca8a579a2f127091ce5ef582e0ed191bb5e9e4b8b12867ffaa80e771c3cfb8",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "017271266d1ee19b006f61cd71be7b700bd1bfe57a993e8a24f65273ba918453"
+    },
+    "derived/inferno/buildings/14_art3_normal.png": {
+      "sha256": "8edf593237b60a70e44bc96da5201282e218ebcf220b509d8ec68dc25934c9e5",
+      "width": 642,
+      "height": 615,
+      "originalSourceSha256": "87ce4cf700c76dc0bd138383749d418dc641d0738906358d5ac3c0776f46b554"
+    },
+    "derived/inferno/buildings/26_art1_normal.png": {
+      "sha256": "55d7178bea3520f7b673482a8941d7acb7922210ef96f35e6d0f0eea25468722",
+      "width": 525,
+      "height": 492,
+      "originalSourceSha256": "fc848a6680c7994ecdc1f1e2eb47a0a971ddd748f88146706672e194de2b7808"
+    },
+    "monsters/valgos.png": {
+      "sha256": "91574e81a42b77374c0d016767a7ebf87065cffe675a44a8eea11205a42056a6",
+      "width": 2048,
+      "height": 1792,
+      "originalSourceSha256": "bd6f7dd429ccccb8ff409d794f8c4673cd87cd8477121343d0322d8651bb2c19"
+    },
+    "derived/inferno/missions/IC4.png": {
+      "sha256": "1c23b5768b1f82fc3e8c4d81f28b99fcd2c4a89a85aa1ec81802189f4cf6e952",
+      "width": 384,
+      "height": 384,
+      "originalSourceSha256": "664c9fd748126968aca987bd58319de05f1ce5ab52aaed5e051e58fa41cd62ad"
+    },
+    "monsters/grokus.v2.png": {
+      "sha256": "67a485432923241a982e18d77ef7e38ad18c276eb7d5572f65768a74c4323e90",
+      "width": 2048,
+      "height": 1792,
+      "originalSourceSha256": "3e37837d4381177622dbc659aa261db018ed7021e0cdae9bf0c6e759f9c2a855"
+    },
+    "derived/inferno/missions/IC6.png": {
+      "sha256": "2d9efcf682ff972e63b268fbb861542dad6a24e08cae7cab86392f90fd04cf98",
+      "width": 384,
+      "height": 384,
+      "originalSourceSha256": "4a3f4a68269b6de3a22fbbdf735384687dc0c765acba311ab4460672b6faa914"
+    },
+    "derived/inferno/buildings/132_art1_normal.png": {
+      "sha256": "e58c8351c3ced7c95c3e0bee1237c6308cd415b4aba72f979722c7c3f4d118c7",
+      "width": 321,
+      "height": 324,
+      "originalSourceSha256": "a3dbff22c164a1e3dc84d6eb1e6125c465f06686915eb0c3d1a0e1fcffb4e65e"
+    },
+    "derived/inferno/buildings/129_art1_normal.png": {
+      "sha256": "cbc8dd026ce5847a82270fc44c209b03f592a7b99a4e368dfe5d4f5559a0339f",
+      "width": 462,
+      "height": 474,
+      "originalSourceSha256": "b29a7962834e28a8cc844467dd20961215e165e0f3a82559722e04ac8a59cc0a"
+    },
+    "popups/trenchcoat.png": {
+      "sha256": "033ca37f4e02e3df17423d61205843954d4f3cb36442a1f96da4ce7b04a557da",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "7b90f88f3e3d840a56a599b6f0df39678e21bcc4f6eaf8f28761cd78f61a674e"
+    },
+    "popups/wallstreet.png": {
+      "sha256": "4e693ceb3a5700984670a97e2e29bf8924773d6b4d3585a80c05993381c59e4e",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "e5c00bdb21033d68b537e4dd2731269f6d5bb7668b033beaaa6f4d4136741f9a"
+    },
+    "popups/mogul.png": {
+      "sha256": "360255ebfdc0b8a79ff1dd22b419e62c24551520169d6aa1518bf8ecbcab664d",
+      "width": 300,
+      "height": 300,
+      "originalSourceSha256": "dbd771466965f456ceb7e7f6bb79930f65c93dcb453d219f7891cf5e381b4550"
+    },
+    "missionicon/icon_mogul.png": {
+      "sha256": "f10a717ae95c6052fc6aff2db9b4ffd4d937aee8b4ca010cdcfc5e101dd93a71",
+      "width": 120,
+      "height": 96,
+      "originalSourceSha256": "96342efa4e85bede5746209f2aeba3e0e57a8c6f3ceb7ee60c5be04b90bdc22e"
+    },
+    "rehatched/quests/IT1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "a50aae6e338e9befec38b3f89af4d9913d713e9dcbaedef86d987dedeb7cf2e6",
+      "master": "rehatched/yard/art/inferno_sniper.png"
+    },
+    "rehatched/quests/IT1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "61789a29f4659b5eefa95e26a85d5888fb84c9a0d3ed2f772cb7fada5aec4d4e",
+      "master": "rehatched/yard/art/inferno_sniper.png"
+    },
+    "rehatched/quests/ICR3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "3c1e613cce47fb69d202314639f36ad19661441941cc027f01efc6b19d7a2ccc",
+      "master": "rehatched/yard/art/inferno_housing.png"
+    },
+    "rehatched/quests/ICR3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "eb5d3b98d4d0082b562abb140f86105a1a600db5b042deeaf25ac7916533e747",
+      "master": "rehatched/yard/art/inferno_housing.png"
+    },
+    "rehatched/quests/ICR2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "f6167d8d351524441850ee0c65817073784195155bf5ea96514ad6dd04dc2294",
+      "master": "rehatched/yard/art/inferno_hatchery.png"
+    },
+    "rehatched/quests/ICR2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "8143d60125ce554aa266dd25d87fa21a0399fc3c2fb448841c29cb51f770f348",
+      "master": "rehatched/yard/art/inferno_hatchery.png"
+    },
+    "rehatched/quests/IC3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "15504abf61152cf8c92bc651993641d36541dd961beeb6b28c1b1bd8236d7366",
+      "master": "illustration/new3"
+    },
+    "rehatched/quests/IC3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "bd7aea99358bc2e5f9eec755a6efb5ab063233e7b60781211bedce306fd61436",
+      "master": "illustration/new3"
+    },
+    "rehatched/quests/IT2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "8946a952d9954cda922b69fc1050e58a5efd6a2388376f46d3816f99a2cdb1a0",
+      "master": "rehatched/yard/art/inferno_cannon.png"
+    },
+    "rehatched/quests/IT2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "3e97b52d012eeb3925aa390e852a4c0dd3975ab6c6b49869d61aebb7132fe49f",
+      "master": "rehatched/yard/art/inferno_cannon.png"
+    },
+    "rehatched/quests/IC13_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "c205252619228502fb187e3cb85832fcc292c31675689f00794fd65b2a201e5b",
+      "master": "rehatched/yard/art/inferno_townhall_2.png"
+    },
+    "rehatched/quests/IC13_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "8a3062e39adb67beba31a67e1edb2478a77dc091daf51ccb8a0ba154ea531a37",
+      "master": "rehatched/yard/art/inferno_townhall_2.png"
+    },
+    "rehatched/quests/ICR1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "1cec5665b11d5cd5cb636812440f6a9c84dc33c3f8772c566bd56903236dfdec",
+      "master": "rehatched/yard/art/inferno_locker.png"
+    },
+    "rehatched/quests/ICR1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "8a4ccbc4714da99133a4892cd26a319eab6547b66085eb63a2c4f5b99abbe023",
+      "master": "rehatched/yard/art/inferno_locker.png"
+    },
+    "rehatched/quests/IUC2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "9f39cca7659482eeb53d6454c1e6fd9dd5252668f276e415e5bf58eca2238b75",
+      "master": "art/zagnoid.png"
+    },
+    "rehatched/quests/IUC2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "e8272e9595b79d72661b8c8050f9b2af8f13344522cba91032910e0b7c19face",
+      "master": "art/zagnoid.png"
+    },
+    "rehatched/quests/IUC3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "2b67b04a9d175b1f1d7ba625653646e83a463d514fb8427431c0732f1b2f5655",
+      "master": "art/malphus.png"
+    },
+    "rehatched/quests/IUC3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "3056fa01a07bd7a604a5e8a96765c32f96f11399c9ae81a7a3a1c9ea5639b925",
+      "master": "art/malphus.png"
+    },
+    "rehatched/quests/IC9_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "153f1692507c48739e3141708f3a67030c11dedac54e62843c64c5f2843f5f38",
+      "master": "rehatched/yard/art/inferno_twig_2.png"
+    },
+    "rehatched/quests/IC9_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "a233c2901afbab7fb0ebc74f34345784a0b9c3c1167fd4ca8de4e3366bb4bc18",
+      "master": "rehatched/yard/art/inferno_twig_2.png"
+    },
+    "rehatched/quests/IC10_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "d363fb5884b30f93163bee599e96cfa3759e2d1ebe2154d44aafd561858e29fd",
+      "master": "rehatched/yard/art/inferno_pebble_2.png"
+    },
+    "rehatched/quests/IC10_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "fd2eb3e28a303178bf7b71c393fb1294eaa4c68a31136e09ee00e873f8d55272",
+      "master": "rehatched/yard/art/inferno_pebble_2.png"
+    },
+    "rehatched/quests/IC11_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "84632b4dcde0bd67f7d99f00a7d067bbbb87953863596563007b33654919fb03",
+      "master": "rehatched/yard/art/inferno_putty_2.png"
+    },
+    "rehatched/quests/IC11_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "a2b47394f93311958e119cb896b010dc815617186ab468c062eada9467733536",
+      "master": "rehatched/yard/art/inferno_putty_2.png"
+    },
+    "rehatched/quests/IC12_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "48da59381bc5d4668df78e664f88767fff71ec34493e41db08f88e9a6c9e634e",
+      "master": "rehatched/yard/art/inferno_goo_2.png"
+    },
+    "rehatched/quests/IC12_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "2a048f5530eda10eaf993a9eebed0e3e4fc2afe7d1dc4fb6d0dcab9247c318cd",
+      "master": "rehatched/yard/art/inferno_goo_2.png"
+    },
+    "rehatched/quests/IBK1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "9529f0bff1b2cfb53ade3fa0a4188c0a6a2785cd6431a0da229fcaec2a370e2d",
+      "master": "illustration/q3"
+    },
+    "rehatched/quests/IBK1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "243283a6378e51d4f17bca5af85172f418bc30915b1e9e0a2c178d83cc76f2b9",
+      "master": "illustration/q3"
+    },
+    "rehatched/quests/IC4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "0cb6a043f668e1cfa409cadf0c6adcccb63708c91b5067c35d14269ef2ab9cfb",
+      "master": "rehatched/yard/upgrades/inferno_1_4.png"
+    },
+    "rehatched/quests/IC4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "49756d91e767b71ff4a6b20460fa7558bcd3effac966ed2b2ab90126d97b0b35",
+      "master": "rehatched/yard/upgrades/inferno_1_4.png"
+    },
+    "rehatched/quests/IC5_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "131037a8edae94a86b5e26e92a76d2756b95706513764470ae12e274ba037207",
+      "master": "rehatched/yard/upgrades/inferno_2_4.png"
+    },
+    "rehatched/quests/IC5_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "95b04b2ffa60a5eef02dd2e4a052de522ca8ce47fdba603a90778db4a2c7ecea",
+      "master": "rehatched/yard/upgrades/inferno_2_4.png"
+    },
+    "rehatched/quests/IC6_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "910a251378e55f03bc3d0fb27adeb100059db9100e54193fd94cd4ab1dbfa4d5",
+      "master": "rehatched/yard/upgrades/inferno_3_4.png"
+    },
+    "rehatched/quests/IC6_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "1a7c2a8d758afb22a614de0592e3ec0b156a92d5e190b4629771183fc7a61c38",
+      "master": "rehatched/yard/upgrades/inferno_3_4.png"
+    },
+    "rehatched/quests/IC7_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "40011ee9e329537737dd62cff42fbd21ef6c02c85160071761c9736f57c27113",
+      "master": "rehatched/yard/upgrades/inferno_4_4.png"
+    },
+    "rehatched/quests/IC7_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "8df0bb2e0d2d3ce412cf2ebfbd8bc671f007b82eb10e0d6bc0f1f0467d25a97a",
+      "master": "rehatched/yard/upgrades/inferno_4_4.png"
+    },
+    "rehatched/quests/IC14_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "af3939e952af4e8d9a799519b1c2cbf91d461fba95868f413a0dfc6b2e41890c",
+      "master": "rehatched/yard/art/inferno_townhall_3.png"
+    },
+    "rehatched/quests/IC14_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "acafd37d23dbf81492a9ac7eb78b0662f4477f2eea49906d411014d03df5c9bf",
+      "master": "rehatched/yard/art/inferno_townhall_3.png"
+    },
+    "rehatched/quests/IC17_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "ffc7f7f95f2f60bfe5672205e40c807aa15b88e111b5f1e5988e3154d23c4c79",
+      "master": "rehatched/yard/art/inferno_academy.png"
+    },
+    "rehatched/quests/IC17_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "17275301f645513a1f59e9b7bc629fd695075ac8356e5d63ea08d483530d2203",
+      "master": "rehatched/yard/art/inferno_academy.png"
+    },
+    "rehatched/quests/IUC5_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "8f6964cfe861d65eca82304af1384de5e1aef8c46eebeced4018dadb5a77fbd2",
+      "master": "art/valgos.png"
+    },
+    "rehatched/quests/IUC5_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "f69b778e27a02475c04dcd8d911de8e96529cbfb77dae708eacc3fd7a95efdee",
+      "master": "art/valgos.png"
+    },
+    "rehatched/quests/IUC6_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "0a9fbbe24c1930b64d30d154e1976b3ec9a05b628ad8b7eeffa6224392403dcc",
+      "master": "art/grokus.png"
+    },
+    "rehatched/quests/IUC6_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "59c5dcc1411ba8fbde83fa15bbbbe54a27d9014c83f2c9e08e70b748745be6c8",
+      "master": "art/grokus.png"
+    },
+    "rehatched/quests/IT3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "421bc433df04a2a5775ddd8c9d39ccb603a357bf723d90a0445bfad27a342735",
+      "master": "rehatched/yard/art/magmatower.png"
+    },
+    "rehatched/quests/IT3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "2679b0d602f6fd3e173394d2a6bfd83d2a5b8e7d8b20b4f15d6fc92b3bde8b92",
+      "master": "rehatched/yard/art/magmatower.png"
+    },
+    "rehatched/quests/IQT1_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "916596eef172bd10a2a48fb6e1f4cb926fb3851ae735a2aba17943ffad4c997d",
+      "master": "rehatched/yard/art/quaketower.png"
+    },
+    "rehatched/quests/IQT1_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "8442880c5a6cb461f2e343618415a3453835e7eaa410184aa9bb1eac27081f50",
+      "master": "rehatched/yard/art/quaketower.png"
+    },
+    "rehatched/quests/IBK2_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "485061ca6921eb276a6a45e287a4c0f5817584599b2540113ec8c4d39c2d1a7f",
+      "master": "illustration/q2"
+    },
+    "rehatched/quests/IBK2_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "0ae31c1091039a6a37e85efaa03c1b3b13bb17c84e808186e52461dcdf22f8f6",
+      "master": "illustration/q2"
+    },
+    "rehatched/quests/IC15_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "1b885e6a06405c83b456aeea773ad7fcc59e5b706364015c0d4f287eecb9afe3",
+      "master": "rehatched/yard/art/inferno_townhall_4.png"
+    },
+    "rehatched/quests/IC15_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "bb63244c354bd4dbe9f16321424ee37bec0aa521f0cf980bc999409f59e6e4c6",
+      "master": "rehatched/yard/art/inferno_townhall_4.png"
+    },
+    "rehatched/quests/IUT3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "98dabe1facc9916eb6eb6cab8d93f571eef404cb91b5ca997de4812df59d8d35",
+      "master": "rehatched/yard/art/inferno_magmatower_3.png"
+    },
+    "rehatched/quests/IUT3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "ab2f8afcee3c81ffe7071b7785c7060af3b2d2c3a2a0a0ca46cfdd53f441240b",
+      "master": "rehatched/yard/art/inferno_magmatower_3.png"
+    },
+    "rehatched/quests/IQT3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "7e9df648c7c6d942cd5696484a04015959bbb3e751c525b14438df0b9b3447e6",
+      "master": "rehatched/yard/art/inferno_quaketower_3.png"
+    },
+    "rehatched/quests/IQT3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "0c84247bc983110e131293dc6c0cb7bd5ce47dd6d26c3563b62cf38959686fe1",
+      "master": "rehatched/yard/art/inferno_quaketower_3.png"
+    },
+    "rehatched/quests/IC16_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "56a3c26365c0e903192caa80d7fbc28b39723967967ed4d2d800e445b365736f",
+      "master": "rehatched/yard/art/inferno_townhall_5.png"
+    },
+    "rehatched/quests/IC16_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "2ffb564cadb629fe3e212792ce18d1d3ec702a830f7206d594448fc6fb85e3ad",
+      "master": "rehatched/yard/art/inferno_townhall_5.png"
+    },
+    "rehatched/quests/IBK3_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "914d943816472a6e911abceeb5770beef149d97fd269c2689ebcf6117323ea07",
+      "master": "illustration/q0"
+    },
+    "rehatched/quests/IBK3_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "1d881093a8a6e8793f759d99d3d2ebc470b7ed8851d11722fea18b9d133a92d2",
+      "master": "illustration/q0"
+    },
+    "rehatched/quests/IBK4_detail.png": {
+      "width": 784,
+      "height": 600,
+      "sha256": "fbc7e0966afd1c98b7d5abd7dda7fcee5a9b507362e79aab2a1a1371583f890e",
+      "master": "illustration/new2"
+    },
+    "rehatched/quests/IBK4_icon.png": {
+      "width": 228,
+      "height": 180,
+      "sha256": "c7c699daf41be0c3612bb6274480563a718ca32708c6a948e51b71b36e8fbd58",
+      "master": "illustration/new2"
+    }
+  },
+  "originalPixelsModified": true,
+  "engineRenderingVerified": false,
+  "policy": "Rehatched NXT 0.5.2. Source traces describe historical input. The installed texture hashes and dimensions are in asset-manifest.json.",
+  "releaseArt": "Rehatched NXT 0.5.2. Source traces describe historical input. The installed texture hashes and dimensions are in asset-manifest.json.",
+  "fallbackCount": {
+    "icons": 0,
+    "illustrations": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "map_access_production_changes": 3,
+  "map_access_test_changes": 2,
+  "map_access_data_changes": 2,
+  "audio": 202,
+  "waves": 101,
+  "gameplay_and_network_source": 135,
+  "game_rules_and_world": 24,
+  "unchanged_gameplay_tests": 106,
+  "replaced_images": 1341,
+  "new_images": 958
+}
